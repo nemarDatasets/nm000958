@@ -1,0 +1,62 @@
+{
+  "facts": {
+    "device": {
+      "value": "Shimadzu LABNIRS (continuous wave), 40 emitter-detector pairs, 134 channels, whole head",
+      "confidence": "paper",
+      "source": "Ren et al. 2026, 'Multiscale neural signatures of long-lag repetition learning: a simultaneous fNIRS-EEG study', Neurophotonics 13(4):045001, doi:10.1117/1.NPh.13.4.045001 (PMC13673251), 2.3 fNIRS Acquisition",
+      "quote": "We recorded fNIRS signals using a continuous-wave LABNIRS system (Shimadzu Corporation, Kyoto, Japan) consisting of 40 emitter-detector pairs arranged in a matrix configuration yielding 134 measurement channels",
+      "note": "files agree: CH1..CH134 in every export; vendor header .mat syschannels 160, logicals 134"
+    },
+    "hb_unit": {
+      "value": "mM*cm",
+      "confidence": "software-convention",
+      "source": "https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/brochures/22410/c297-e089.pdf (Shimadzu brochure C297-E089C, copy R6/facts/fu1/sources/c297-e089.pdf); Noah et al. 2015 JoVE 100:e52116, doi:10.3791/52116, PMC4544944 (LABNIRS; Hirsch lab + Shimadzu co-authors)",
+      "quote": "Brochure p.4 \"the change in Hb (change in Hb concentration multiplied by the path length) is determined instead\"; p.13 axis \"Hb concentration fluctuations (mM cm)\"; Noah 2015: \"ΔoxyHb = -1.4887 × Δabs 780 + 0.5970 × Δabs 805 + 1.4847 × Δabs 830\"",
+      "note": "The release's per-run vendor header .mat (Repeat_fnirs/S05/Repeat_S05_202402_115359.mat) stores ex1k1..ex1k3 = -1.4887, 0.5970, 1.4847 and ex2k1..ex2k3 = -1.6310, 0.6831, 1.6053, the same LABNIRS conversion coefficients (goal300 lane inspection logs R6/logs/g3w2-h8-insp1-gkr7h.log and R6/logs/g3w2-h8-stats2-gkr7h.log (scripts R6/goal300/convert/insp/h8_inspect1.py, h8_stats2.py)). Same export layout and lab (Hirsch lab, Yale; co-authors Noah, Zhang, Hirsch) as dryad 10.5061/dryad.zpc866tct and 10.5061/dryad.gxd2547xn (facts_configs, mM*cm). All 123 files: max |OxyHb + DeoxyHb - TotalHb| <= 1e-6 (vendor triplet, not rescaled), median |HbO| per file 0.007-0.086, the Shimadzu mM cm scale. Noah 2015 labels the unit 'μM cm' but its coefficients are the mM^-1 cm^-1 pseudo-inverse (R6/facts/fu1/coef_check.txt); the brochure axis 'mM cm' decides. Paper: no unit."
+    },
+    "wavelengths": {
+      "value": [
+        780,
+        805,
+        830
+      ],
+      "confidence": "paper",
+      "source": "Ren et al. 2026, 'Multiscale neural signatures of long-lag repetition learning: a simultaneous fNIRS-EEG study', Neurophotonics 13(4):045001, doi:10.1117/1.NPh.13.4.045001 (PMC13673251), 2.3 fNIRS Acquisition",
+      "quote": "The fNIRS system employed three wavelengths (780, 805, and 830 nm)",
+      "note": "vendor header .mat ramdacorrection (40 lasers x 3) holds per-laser values about 777-781 / 809 / 825 (measured laser wavelengths)"
+    },
+    "sampling_frequency": {
+      "value": 8.130081300813009,
+      "confidence": "stated",
+      "source": "Ren et al. 2026, 'Multiscale neural signatures of long-lag repetition learning: a simultaneous fNIRS-EEG study', Neurophotonics 13(4):045001, doi:10.1117/1.NPh.13.4.045001 (PMC13673251), 2.3 fNIRS Acquisition; time column of all 123 exports (goal300 lane inspection logs R6/logs/g3w2-h8-insp1-gkr7h.log and R6/logs/g3w2-h8-stats2-gkr7h.log (scripts R6/goal300/convert/insp/h8_inspect1.py, h8_stats2.py))",
+      "quote": "with a sampling rate of 8.13 Hz (123 ms per sample)",
+      "note": "time column step 0.1230 s, min = max, in all 123 files; 1/0.123 = 8.1301 Hz"
+    },
+    "channel_kinds": {
+      "value": "per channel HbO, HbR, HbT (134 channels)",
+      "confidence": "stated",
+      "source": "header row 2 of every NIRS csv of the release (Shimadzu LABNIRS export)",
+      "quote": "time,flag,mark,OxyHb,DeoxyHb,TotalHb,OxyHb,DeoxyHb,TotalHb"
+    },
+    "layout": {
+      "value": "row1 CH<k> labels, row2 time,flag,mark,OxyHb,DeoxyHb,TotalHb x 134 channels; col2 trigger, col3 unused",
+      "confidence": "derived-from-data",
+      "source": "goal300 lane inspection logs R6/logs/g3w2-h8-insp1-gkr7h.log and R6/logs/g3w2-h8-stats2-gkr7h.log (scripts R6/goal300/convert/insp/h8_inspect1.py, h8_stats2.py)",
+      "quote": "rows 1667-1669 cols 405 nch 134 (200-s files: 1627-1628 rows); mark {0: all rows} in all 123 files"
+    },
+    "events": {
+      "value": "flag codes 2 = first sample, 1088 = repeated-word trial (24 per run), 4160 = novel-word trial (6 per run)",
+      "confidence": "derived-from-data",
+      "source": "goal300 lane inspection logs R6/logs/g3w2-h8-insp1-gkr7h.log and R6/logs/g3w2-h8-stats2-gkr7h.log (scripts R6/goal300/convert/insp/h8_inspect1.py, h8_stats2.py); Ren et al. 2026, 'Multiscale neural signatures of long-lag repetition learning: a simultaneous fNIRS-EEG study', Neurophotonics 13(4):045001, doi:10.1117/1.NPh.13.4.045001 (PMC13673251), 2.2 Experimental Design",
+      "quote": "flag {2: 1, 0: 1637, 1088: 24, 4160: 6} (typical run); paper: 'Each run consisted of five blocks: four repeated blocks (R1 to R4) ... and one novel block (N1 to N4)' with six words per block"
+    }
+  },
+  "confidence_classes": {
+    "stated": "stated by the data release",
+    "paper": "stated by the associated paper",
+    "device-spec": "from the device specification, not the dataset",
+    "software-convention": "from the documented export convention of the software, not the dataset",
+    "derived-from-data": "derived from the data, not stated by the release"
+  },
+  "rule": "Find missing facts in the release, paper, device specification, software convention or data; record source, quote and confidence; never invent a value"
+}

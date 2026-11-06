@@ -1,0 +1,37 @@
+{
+  "Name": "Whole-head fNIRS during long-lag repetition learning of words, simultaneous with EEG (Ren et al. 2026)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "unknown",
+  "Authors": [
+    "Ren, Jinglei",
+    "Noah, Adam",
+    "Zhang, Xian",
+    "Gracco, Vincent",
+    "Joanisse, Marc",
+    "Bajracharya, Aakash",
+    "Rueckl, Jay",
+    "Buchweitz, Augusto",
+    "Koirala, Nabin",
+    "Hirsch, Joy",
+    "Pugh, Kenneth"
+  ],
+  "ReferencesAndLinks": [
+    "https://osf.io/gkr7h/",
+    "https://doi.org/10.1117/1.NPh.13.4.045001"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "90428e4cf8",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/gkr7h/"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1117/1.NPh.13.4.045001)."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "osf_gkr7h",
+  "cid": "osf:gkr7h",
+  "format": "table",
+  "n_selected": 123,
+  "n_ok": 123,
+  "n_fail": 0,
+  "subjects": 30,
+  "hours": 7.005,
+  "rt_all": true,
+  "converter_commit": "90428e4cf8"
+}
