@@ -1,0 +1,103 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Ren, Jinglei": {},
+    "Noah, Adam": {
+      "orcid": "0000-0001-9773-2790",
+      "affiliations": [
+        {
+          "name": "Yale School of Medicine, Brain Function Laboratory, New Haven, Connecticut, United States"
+        }
+      ]
+    },
+    "Zhang, Xian": {},
+    "Gracco, Vincent": {},
+    "Joanisse, Marc": {},
+    "Bajracharya, Aakash": {
+      "orcid": "0000-0002-7361-6020",
+      "affiliations": [
+        {
+          "name": "Yale School of Medicine, Yale Child Study Center, New Haven, Connecticut, United States"
+        }
+      ]
+    },
+    "Rueckl, Jay": {},
+    "Buchweitz, Augusto": {
+      "orcid": "0000-0003-3791-7472",
+      "affiliations": [
+        {
+          "name": "University of Connecticut, Department of Psychological Sciences, Storrs, Connecticut, United States"
+        }
+      ]
+    },
+    "Koirala, Nabin": {},
+    "Hirsch, Joy": {
+      "orcid": "0000-0002-1418-6489",
+      "affiliations": [
+        {
+          "name": "Yale School of Medicine, Brain Function Laboratory, New Haven, Connecticut, United States"
+        }
+      ]
+    },
+    "Pugh, Kenneth": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.1117/1.NPh.13.4.045001",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000958",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000958",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Whole-head fNIRS during long-lag repetition learning of words, simultaneous with EEG (Ren et al. 2026)",
+  "license": "unknown",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "776 MB (124 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Whole-head functional near-infrared spectroscopy (fNIRS) recordings acquired simultaneously with EEG while 30 adults performed a long-lag word repetition learning task. The BIDS-NIRS conversion contains 123 Shimadzu LABNIRS runs (134 channels, HbO/HbR/HbT) with event triggers, covering the tasks 'repeat' and 'repeatextra'. It accompanies the Neurophotonics study of multiscale neural signatures of long-lag repetition learning.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu LABNIRS system (40 emitter-detector pairs, 134 channels, wavelengths 780, 805 and 830 nm, sampling rate about 8.13 Hz) simultaneously with 32-electrode EEG (g.USBamp). Hemoglobin exports were converted to SNIRF without filtering or resampling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "repetition learning"
+    },
+    {
+      "term": "word learning"
+    },
+    {
+      "term": "simultaneous fNIRS-EEG"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
+  "source_hash": "e7422342a5eb3f1446b609b01668ba8705119df30af02b6918996a36e514387a"
+}
