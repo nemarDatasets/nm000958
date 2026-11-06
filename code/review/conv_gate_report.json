@@ -1,0 +1,46 @@
+{
+ "id": "osf_gkr7h",
+ "cid": "osf:gkr7h",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 2485,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 2214,
+   "warning:JSON_KEY_RECOMMENDED": 271
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 123,
+  "ok": 123,
+  "data_exact": 123,
+  "n_times_ok": 123,
+  "time_equal": 123,
+  "mne_ok": 123
+ },
+ "events": {
+  "expected": 4078,
+  "tsv": 4078,
+  "src_stim_rows": 4078,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0,
+  "onsets_beyond_recording": 0,
+  "onset_unparsable": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 560,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 560,
+ "bytes": 816657885,
+ "subjects": 30,
+ "hours": 7.005,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

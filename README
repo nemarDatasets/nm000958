@@ -85,3 +85,9 @@ Acquisition facts that the recording files do not state, with where each value c
 - no source/detector pairs (channel k = k-th triplet); optode positions not converted; EEG and behaviour not converted.
 - S04, S05 and S06 each have one extra 200-s export (the first file of the folder, before the four task runs) with 120 code-1088 marks and no 4160 marks; the paper does not describe it; converted with task label repeatextra.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/osf_gkr7h/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check FLAG (hbo: declared unit implies median SD 216 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 205 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); hbr: declared unit implies median SD 195 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout CONSISTENT, 11 outlier recordings.

@@ -1,0 +1,6 @@
+path	bytes	sha256	md5	repository_checksum	repository_checksum_check	screened_as	date_strings
+DL_DONE	98	ce9cc4ea35a5d184ea9abf8f63296a0d2f1ba91b338cee05494046e4880d4f04	0732b6d2aa5eef6c23b8c6182d542f38	n/a	n/a	text	1
+MANIFEST.tsv	551	5e2a37e976a9ad9a1f21e7a2a91f543c7f82e9b23555808bb8eba80ef02474e3	52dace881dd65b31560b5e09b152b394	n/a	n/a	text	0
+RTdata.mat	220177059	87caf6b09eeb16f79c8e349cf62ebbff66cae40ec8d8e51c851e896c0b9dacbd	879f47c01abf58b940665e5cef9502b4	n/a	n/a	mat	0
+Repeat_eeg.zip	2846700068	bac75b2c8bedddde1c6f2dbd1697407d16b5025ec69df1c38b6fa974f05a2da4	48492b2c23564f5a09f1ec81a65f6420	n/a	n/a	archive	0
+Repeat_fnirs.zip	910429676	45d9a2971505e5e87b0bb9e456b80cf34956316064a461ac9a849e64b3fd817c	92f0d4f949bc6316959f53fcf303de00	n/a	n/a	archive	0

@@ -1,0 +1,157 @@
+{
+ "id": "osf_gkr7h",
+ "qc_version": "qc-1",
+ "n_recordings": 123,
+ "n_read": 123,
+ "channels_per_recording": {
+  "268": 123
+ },
+ "n_subjects": 30,
+ "recordings_per_subject": {
+  "4": 27,
+  "5": 3
+ },
+ "channels_per_subject_max": {
+  "268": 30
+ },
+ "sources_used": {
+  "134": 123
+ },
+ "detectors_used": {
+  "134": 123
+ },
+ "sd_pairs": {
+  "134": 123
+ },
+ "wavelengths": {
+  "780,805,830": 123
+ },
+ "channel_types_total": {
+  "hbo": 16482,
+  "hbr": 16482
+ },
+ "channel_type_sets": {
+  "hbo:134,hbr:134": 123
+ },
+ "short_pairs": {
+  "0": 123
+ },
+ "short_how": {
+  "3D distance < 15 mm": 123
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [
+  {
+   "file": "sub-13/nirs/sub-13_task-repeat_run-1_nirs.snirf",
+   "subject": "13",
+   "why": [
+    "low cardiac power (z=-8.24)"
+   ]
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-repeat_run-2_nirs.snirf",
+   "subject": "13",
+   "why": [
+    "low cardiac power (z=-7.62)"
+   ]
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-repeat_run-3_nirs.snirf",
+   "subject": "13",
+   "why": [
+    "low cardiac power (z=-8.52)"
+   ]
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-repeat_run-4_nirs.snirf",
+   "subject": "13",
+   "why": [
+    "low cardiac power (z=-8.63)"
+   ]
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-repeat_run-1_nirs.snirf",
+   "subject": "26",
+   "why": [
+    "low cardiac power (z=-3.61)"
+   ]
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-repeat_run-2_nirs.snirf",
+   "subject": "26",
+   "why": [
+    "low cardiac power (z=-5.0)"
+   ]
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-repeat_run-3_nirs.snirf",
+   "subject": "26",
+   "why": [
+    "low cardiac power (z=-4.61)"
+   ]
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-repeat_run-4_nirs.snirf",
+   "subject": "26",
+   "why": [
+    "low cardiac power (z=-4.89)"
+   ]
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-repeat_run-1_nirs.snirf",
+   "subject": "30",
+   "why": [
+    "low cardiac power (z=-3.77)"
+   ]
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-repeat_run-2_nirs.snirf",
+   "subject": "30",
+   "why": [
+    "low cardiac power (z=-4.25)"
+   ]
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-repeat_run-3_nirs.snirf",
+   "subject": "30",
+   "why": [
+    "low cardiac power (z=-4.37)"
+   ]
+  }
+ ],
+ "n_outlier_recordings": 11,
+ "outlier_subjects": [
+  {
+   "subject": "13",
+   "z_sci": null,
+   "z_cardiac": -8.36
+  },
+  {
+   "subject": "26",
+   "z_sci": null,
+   "z_cardiac": -4.73
+  },
+  {
+   "subject": "30",
+   "z_sci": null,
+   "z_cardiac": -3.99
+  }
+ ],
+ "channel_stats_overall": {
+  "n_channels_total": 32964,
+  "pct_channels_flat_gt50": 0.067,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 0.704,
+  "sci_median_of_recordings": null,
+  "cardiac_frac_median_of_recordings": 0.236406,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [],
+ "layout_verdict": "CONSISTENT",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}
