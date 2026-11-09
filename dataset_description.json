@@ -33,5 +33,8 @@
       "URL": "https://osf.io/gkr7h/"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1117/1.NPh.13.4.045001)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1117/1.NPh.13.4.045001).",
+  "EthicsApprovals": [
+    "This study was approved by the Institutional Review Board of Yale University."
+  ]
 }

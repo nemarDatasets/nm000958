@@ -49,6 +49,109 @@
       "confidence": "derived-from-data",
       "source": "goal300 lane inspection logs R6/logs/g3w2-h8-insp1-gkr7h.log and R6/logs/g3w2-h8-stats2-gkr7h.log (scripts R6/goal300/convert/insp/h8_inspect1.py, h8_stats2.py); Ren et al. 2026, 'Multiscale neural signatures of long-lag repetition learning: a simultaneous fNIRS-EEG study', Neurophotonics 13(4):045001, doi:10.1117/1.NPh.13.4.045001 (PMC13673251), 2.2 Experimental Design",
       "quote": "flag {2: 1, 0: 1637, 1088: 24, 4160: 6} (typical run); paper: 'Each run consisted of five blocks: four repeated blocks (R1 to R4) ... and one novel block (N1 to N4)' with six words per block"
+    },
+    "device.make": {
+      "value": "Shimadzu",
+      "confidence": "paper",
+      "source": "paper doi:10.1117/1.nph.13.4.045001, Methods > fNIRS Acquisition, paragraph 16 (paper/report match 2026-11-08)",
+      "quote": "We recorded fNIRS signals using a continuous-wave LABNIRS system (Shimadzu Corporation, Kyoto, Japan)",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "device.model": {
+      "value": "LABNIRS",
+      "confidence": "paper",
+      "source": "paper doi:10.1117/1.nph.13.4.045001, Methods > fNIRS Acquisition, paragraph 16 (paper/report match 2026-11-08)",
+      "quote": "We recorded fNIRS signals using a continuous-wave LABNIRS system (Shimadzu Corporation, Kyoto, Japan)",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "device.wavelengths_nm": {
+      "value": [
+        780,
+        805,
+        830
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.1117/1.nph.13.4.045001, Methods > fNIRS Acquisition, paragraph 16 (paper/report match 2026-11-08)",
+      "quote": "The fNIRS system employed three wavelengths (780, 805, and 830 nm)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "device.sampling_rate_hz": {
+      "value": 8.13,
+      "confidence": "paper",
+      "source": "paper doi:10.1117/1.nph.13.4.045001, Methods > fNIRS Acquisition, paragraph 16 (paper/report match 2026-11-08)",
+      "quote": "with a sampling rate of 8.13 Hz (123 ms per sample)",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "device.short_separation": {
+      "value": "no",
+      "confidence": "paper",
+      "source": "paper doi:10.1117/1.nph.13.4.045001, Discussion > Limitations and Future Directions, paragraph 59 (paper/report match 2026-11-08)",
+      "quote": "Third, because short-separation channels were not available, superficial scalp blood flow could not be directly measured or regressed out.",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.n_channels": {
+      "value": 134,
+      "confidence": "paper",
+      "source": "paper doi:10.1117/1.nph.13.4.045001, Methods > fNIRS Acquisition, paragraph 16 (paper/report match 2026-11-08)",
+      "quote": "consisting of 40 emitter–detector pairs arranged in a matrix configuration yielding 134 measurement channels",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "placement.holder": {
+      "value": "cap",
+      "confidence": "paper",
+      "source": "paper doi:10.1117/1.nph.13.4.045001, Methods > fNIRS Acquisition, paragraph 16 (paper/report match 2026-11-08)",
+      "quote": "Data acquisition and cap placement followed established protocols.",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.anchors_10_20": {
+      "value": [
+        "Cz",
+        "nasion",
+        "inion"
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.1117/1.nph.13.4.045001, Methods > fNIRS Acquisition, paragraph 16 (paper/report match 2026-11-08)",
+      "quote": "The anterior midline optode was positioned 1 cm above the nasion, the posterior midline optode aligned with the inion, and the Cz optode positioned at the anatomical Cz",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (anterior midline optode 1 cm above the nasion, posterior midline optode at the inion, Cz optode at anatomical Cz)"
+    },
+    "placement.regions": {
+      "value": [
+        "left inferior frontal gyrus",
+        "left superior temporal gyrus",
+        "left ventral occipitotemporal cortex"
+      ],
+      "confidence": "paper",
+      "source": "paper doi:10.1117/1.nph.13.4.045001, Methods > Machine Learning Analysis > ROI selection, paragraph 27 (paper/report match 2026-11-08)",
+      "quote": "left inferior frontal gyrus (IFG), left superior temporal gyrus (STG), and left ventral occipitotemporal cortex (vOT)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit (a-priori analysis ROIs; the 134-channel array covers far more than these)"
+    },
+    "placement.digitized": {
+      "value": "yes",
+      "confidence": "paper",
+      "source": "paper doi:10.1117/1.nph.13.4.045001, Methods > fNIRS Preprocessing and Statistical Analysis, paragraph 23 (paper/report match 2026-11-08)",
+      "quote": "After data collection, optode positions were digitized with a Structure Sensor 3D scanner",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "placement.digitizer": {
+      "value": "Structure Sensor 3D scanner (Structure.io); NIRS-SPM registration to MNI",
+      "confidence": "paper",
+      "source": "paper doi:10.1117/1.nph.13.4.045001, Methods > Optode and Electrode Localization, paragraph 19 (paper/report match 2026-11-08)",
+      "quote": "we recorded three-dimensional coordinates of all optodes and electrodes using a Structure Sensor 3D scanner (Structure.io, Boulder, Colorado, United States)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
+    },
+    "participants.n": {
+      "value": 30,
+      "confidence": "paper",
+      "source": "paper doi:10.1117/1.nph.13.4.045001, Methods > Participants, paragraph 13 (paper/report match 2026-11-08)",
+      "quote": "Thirty adults participated in this study.",
+      "note": "paper/report match verdict agree: the deposited data agree (RT analysis used 26 (4 with missing triggers, per the deposit README))"
+    },
+    "participants.population": {
+      "value": "adults",
+      "confidence": "paper",
+      "source": "paper doi:10.1117/1.nph.13.4.045001, Methods > Participants, paragraph 13 (paper/report match 2026-11-08)",
+      "quote": "Thirty adults participated in this study.",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
     }
   },
   "confidence_classes": {
