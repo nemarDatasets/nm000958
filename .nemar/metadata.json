@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Whole-head fNIRS during long-lag repetition learning of words, simultaneous with EEG (Ren et al. 2026)",
-  "description": "Whole-head functional near-infrared spectroscopy (fNIRS) recorded simultaneously with EEG while 30 adults performed a long-lag word repetition learning task. The fNIRS data were acquired with a Shimadzu LABNIRS continuous-wave system (134 channels, 8.13 Hz) and are provided as hemoglobin (HbO, HbR, HbT) time series converted to BIDS-NIRS (SNIRF) with event triggers. The release accompanies a study of multiscale neural signatures of repetition learning.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu LABNIRS system (40 emitter-detector pairs, 134 channels, wavelengths 780, 805 and 830 nm, sampling rate 8.13 Hz) simultaneously with 32-electrode g.USBamp EEG during repeat tasks. Hemoglobin concentration-change exports (mM·cm) were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains whole-head functional near-infrared spectroscopy (fNIRS) recordings acquired simultaneously with EEG while 30 adults performed a long-lag word repetition learning task. The fNIRS data were collected with a 134-channel continuous-wave Shimadzu LABNIRS system and are converted to BIDS-NIRS (SNIRF) as hemoglobin concentration signals (HbO, HbR, HbT) with trigger events. It accompanies a Neurophotonics study of multiscale neural signatures of repetition learning.",
+  "methods_description": "fNIRS was recorded with a continuous-wave Shimadzu LABNIRS system (40 emitter-detector pairs, 134 channels, wavelengths 780, 805 and 830 nm) at about 8.13 Hz. EEG was recorded simultaneously with a 32-electrode g.USBamp system. Participants performed a word repetition task (tasks: repeat, repeatextra).",
   "license": "unknown",
   "dataset_type": "raw",
   "authors": {
@@ -64,14 +64,7 @@
       "term": "simultaneous fNIRS-EEG"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "hemoglobin"
     }
   ],
   "related_identifiers": [
@@ -112,5 +105,15 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "28c49b3664c5546eb00ea21fac0584c11899246b6de85a852269d25d243fdd6d"
+  "funding_references": [
+    {
+      "funder_name": "National Institutes of Health",
+      "award_number": "R37 HD090153"
+    },
+    {
+      "funder_name": "National Institutes of Health",
+      "award_number": "R37–R01DC022097"
+    }
+  ],
+  "source_hash": "7cf26f58c5f2f363150d89cf803dcba147c113e496fa46bc603948a8d1fe7b0c"
 }
