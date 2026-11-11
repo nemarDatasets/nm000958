@@ -1,0 +1,52 @@
+{
+ "base": "dbc812a7937c4d425c46885cb3f4b8d5ee975529",
+ "code_version": "a17591289f1dda71b4838fa56f2f093f1352b59f manifest_sha256=ca481ff5ff41d5d956df9545dfc9539f90f2e34dd72dd1d8e2d4577ffb4e4984",
+ "inputs": {
+  "D": {
+   "base_commit": "dbc812a7937c4d425c46885cb3f4b8d5ee975529",
+   "code_manifest_sha256": "6486f7cdbba2aabb4a1b485a612bd26358109677ec6a7774200f04aba7e8c94d",
+   "code_version": "geomd0_v13",
+   "files_sha256": {
+    "derivatives/fnirs-montage/README.md": "863e4e4c5829afd2b9b7509c929e67f56052d6ff58ee66d0b0a3d2195c31f173",
+    "derivatives/fnirs-montage/dataset_description.json": "31f3f8ee75a831b4ad853e609433f345a7c121265dbcca4e0319de6d7a08a29c",
+    "derivatives/fnirs-montage/montage_recordings.tsv": "0f6459d9c06527b76c14657ad6bb72be19e164283a122a3601317c44d03acacb",
+    "derivatives/fnirs-montage/montages.tsv": "d0973758eb8fa287eceef62ee6f434661d4131b9252de97e58059f6f16c9aa2c",
+    "derivatives/fnirs-montage/paper_placements.json": "6e818ff520508e6b5ab8bb8ba39180075cc07b159cee5c5aa0f7c607cc055f9c",
+    "derivatives/fnirs-montage/paper_placements.tsv": "c03c76d0d522510fe30175d064bc2a9a9611506747b1d1849ae83ac00b33d937"
+   },
+   "manifest_sha256": "98424c083dab2aeac18fd75481ae9c42ad377a535c89ac6921d11eb6960909c7",
+   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/geom_d0_1111/prod/nm000958",
+   "qa": {
+    "detail": "PASS entry tiers ['T7p'] (entry code geomd0_v13, utc 2026-11-11T20:15:45Z, status final under the revised rule: every READY tree of this code )",
+    "pass_json": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
+    "pass_json_sha256": "d2cd6aa6fbaa80cae8c7ce454a2ecc242058ff008be531b720593b2cc4ab2904",
+    "state": "pass"
+   },
+   "ready_sha256": "771ba162178bfc34bb00400001b1c95932aea0083e8b5fbb358f25187902b4fc"
+  }
+ },
+ "payloads_added": [
+  "D"
+ ],
+ "payloads_skipped": {},
+ "results": {
+  "D": {
+   "base_commit": "dbc812a7937c4d425c46885cb3f4b8d5ee975529",
+   "bytes": 16124,
+   "code_version": "geomd0_v13",
+   "n_files": 6,
+   "qa": {
+    "detail": "PASS entry tiers ['T7p'] (entry code geomd0_v13, utc 2026-11-11T20:15:45Z, status final under the revised rule: every READY tree of this code )",
+    "pass_json": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
+    "pass_json_sha256": "d2cd6aa6fbaa80cae8c7ce454a2ecc242058ff008be531b720593b2cc4ab2904",
+    "state": "pass"
+   },
+   "status": "added",
+   "tiers_written": [
+    "T7p"
+   ]
+  }
+ },
+ "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
+ "written_by": "fnirs_bids.track2_dce build-dce (private NEMAR enrichment, Track 2 wave DCE)"
+}
