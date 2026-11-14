@@ -1,3 +1,7 @@
+1.0.7
+  - Removed an OSF view-only access key from 5 text files; the OSF project address is kept (no access keys in deposits); the copy of the published paper is kept verbatim
+  - Removed truncated fragments of an OSF view-only access key from 3 text files (no access keys in deposits)
+
 1.0.6
   - Name changed to "Whole-head fNIRS, EEG and eye tracking during long-lag repetition learning of words in adults (Ren et al. 2026)" (was "Whole-head fNIRS during long-lag repetition learning of words, simultaneous with EEG (Ren et al. 2026)"); README title updated to match
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve

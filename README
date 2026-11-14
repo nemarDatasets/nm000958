@@ -11,7 +11,7 @@ OSF project osf.io/gkr7h ('HHH'), the data release of Ren et al. 2026 (Neurophot
 ## Source
 
 - Repository: osf (osf:gkr7h)
-- URL: https://osf.io/gkr7h/
+- URL: https://osf.io/gkr7h/ (OSF view-only link withheld; see the data availability statement of the paper)
 - Creators (repository metadata): Ren, Jinglei; Noah, Adam; Zhang, Xian; Gracco, Vincent; Joanisse, Marc; Bajracharya, Aakash; Rueckl, Jay; Buchweitz, Augusto; Koirala, Nabin; Hirsch, Joy; Pugh, Kenneth
 - Publication year: 2026
 - Licence stated by the source: unknown (no licence stated; private copy, not for redistribution)
@@ -82,7 +82,7 @@ Acquisition facts that the recording files do not state, with where each value c
 ## Known gaps
 
 - licence: the OSF project (osf.io/gkr7h, title 'HHH') has no licence attached (OSF API node_license null, checked November 2026); private copy, not for redistribution; ask the authors before any reuse.
-- access: the OSF project is private; the authors share it through the view-only link printed in the article ('Code and Data Availability: All data (raw and processed EEG, fNIRS, behavioral) and analysis code are publicly available on the Open Science Framework at https://osf.io/gkr7h/overview'); that statement is the basis of this copy.
+- access: the OSF project is private; the authors share it through the view-only link printed in the article ('Code and Data Availability: All data (raw and processed EEG, fNIRS, behavioral) and analysis code are publicly available on the Open Science Framework at https://osf.io/gkr7h/overview (OSF view-only link withheld; see the data availability statement of the paper)'); that statement is the basis of this copy.
 - trigger codes are not defined by the release (mapping derived from counts and the paper's design, see Events).
 - no source/detector pairs (channel k = k-th triplet); optode positions not converted; EEG and behaviour not converted.
 - S04, S05 and S06 each have one extra 200-s export (the first file of the folder, before the four task runs) with 120 code-1088 marks and no 4160 marks; the paper does not describe it; converted with task label repeatextra.
@@ -97,7 +97,7 @@ Acquisition facts that the recording files do not state, with where each value c
 ## Paper and verification
 
 - Paper: Jinglei Ren (first author) (2026). Multiscale neural signatures of long-lag repetition learning: a simultaneous fNIRS–EEG study. Neurophotonics. https://doi.org/10.1117/1.nph.13.4.045001
-- Association with this dataset: confirmed (data statement: all data and code on OSF gkr7h (view-only link) / deposit ReferencesAndLinks https://osf.io/gkr7h/ and https://doi.org/10. [...]; N: 30 adults / deposit 30 sub-* folders, 123 snirf; task: four runs of a semantic decision task with repeated and novel words (long-lag repetition) / deposit TaskName repeat; device: Shimadzu LABNIRS, 134 channels, 780/805/830 nm, 8.13 Hz / deposit Shimadzu LABNIRS; SamplingFrequency 8.13008; 134 pairs; atlas wl 780/805/830; authors: Jinglei Ren (first author), Hirsch/Pugh labs / deposit Authors: Ren, Noah, Zhang, Gracco, Joanisse, Bajracharya, Rueckl, Buchweitz, Koirala, Hirsch, Pu [...]).
+- Association with this dataset: confirmed (data statement: all data and code on OSF gkr7h (view-only link) / deposit ReferencesAndLinks https://osf.io/gkr7h/ (OSF view-only link withheld; see the data availability statement of the paper) and https://doi.org/10. [...]; N: 30 adults / deposit 30 sub-* folders, 123 snirf; task: four runs of a semantic decision task with repeated and novel words (long-lag repetition) / deposit TaskName repeat; device: Shimadzu LABNIRS, 134 channels, 780/805/830 nm, 8.13 Hz / deposit Shimadzu LABNIRS; SamplingFrequency 8.13008; 134 pairs; atlas wl 780/805/830; authors: Jinglei Ren (first author), Hirsch/Pugh labs / deposit Authors: Ren, Noah, Zhang, Gracco, Joanisse, Bajracharya, Rueckl, Buchweitz, Koirala, Hirsch, Pu [...]).
 - Checked against this deposit at commit aab548c9d6a8 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Copy in this deposit: sourcedata/paper/10.1117_1.nph.13.4.045001.pdf, sourcedata/paper/10.1117_1.nph.13.4.045001.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
 - Agrees (5): device.make (Shimadzu); device.model (LABNIRS); device.sampling_rate_hz (8.13); placement.n_channels (134); participants.n (30).
