@@ -1,3 +1,8 @@
+1.0.6
+  - Name changed to "Whole-head fNIRS, EEG and eye tracking during long-lag repetition learning of words in adults (Ren et al. 2026)" (was "Whole-head fNIRS during long-lag repetition learning of words, simultaneous with EEG (Ren et al. 2026)"); README title updated to match
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+
 1.0.5
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 

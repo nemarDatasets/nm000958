@@ -1,4 +1,6 @@
-# Whole-head fNIRS during long-lag repetition learning of words, simultaneous with EEG (Ren et al. 2026)
+# Whole-head fNIRS, EEG and eye tracking during long-lag repetition learning of words in adults (Ren et al. 2026)
+
+[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1117%2F1.nph.13.4.045001-blue)](https://doi.org/10.1117/1.nph.13.4.045001)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
