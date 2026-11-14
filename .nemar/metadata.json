@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Whole-head fNIRS during long-lag repetition learning of words, simultaneous with EEG (Ren et al. 2026)",
-  "description": "This dataset contains whole-head functional near-infrared spectroscopy (fNIRS) recordings acquired simultaneously with EEG while 30 adults performed a long-lag word repetition learning task. The fNIRS data were collected with a 134-channel continuous-wave Shimadzu LABNIRS system and are converted to BIDS-NIRS (SNIRF) as hemoglobin concentration signals (HbO, HbR, HbT) with trigger events. It accompanies a Neurophotonics study of multiscale neural signatures of repetition learning.",
-  "methods_description": "fNIRS was recorded with a continuous-wave Shimadzu LABNIRS system (40 emitter-detector pairs, 134 channels, wavelengths 780, 805 and 830 nm) at about 8.13 Hz. EEG was recorded simultaneously with a 32-electrode g.USBamp system. Participants performed a word repetition task (tasks: repeat, repeatextra).",
+  "title": "Whole-head fNIRS, EEG and eye tracking during long-lag repetition learning of words in adults (Ren et al. 2026)",
+  "description": "Simultaneous whole-head fNIRS, EEG and eye-tracking recordings from 30 adults performing a long-lag word repetition learning task. The fNIRS data were acquired with a 134-channel continuous-wave Shimadzu LABNIRS system and are provided here as BIDS-NIRS (SNIRF) with HbO, HbR and HbT signals and event triggers. The dataset supports investigation of multiscale neural signatures of repetition learning.",
+  "methods_description": "fNIRS was recorded with a continuous-wave Shimadzu LABNIRS system (40 emitter-detector pairs, 134 channels, wavelengths 780, 805 and 830 nm, about 8.13 Hz sampling) simultaneously with 32-electrode g.USBamp EEG, during repeat tasks. Hemoglobin exports were converted to SNIRF without filtering or resampling.",
   "license": "unknown",
   "dataset_type": "raw",
   "authors": {
@@ -55,16 +55,23 @@
       "term": "EEG"
     },
     {
+      "term": "eye tracking"
+    },
+    {
       "term": "repetition learning"
     },
     {
       "term": "word learning"
     },
     {
-      "term": "simultaneous fNIRS-EEG"
+      "term": "Hemoglobins",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006454"
     },
     {
-      "term": "hemoglobin"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -82,6 +89,19 @@
       "identifier": "https://nemar.org/dataset/nm000958",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "National Institutes of Health, NIH R37–R01DC022097"
+    },
+    {
+      "funder_name": "National Institutes of Health",
+      "award_number": "R37 HD090153"
+    },
+    {
+      "funder_name": "National Institutes of Health",
+      "award_number": "R37-R01DC022097"
     }
   ],
   "resource_type_general": "Dataset",
@@ -105,15 +125,5 @@
     ".txt",
     ".zip"
   ],
-  "funding_references": [
-    {
-      "funder_name": "National Institutes of Health",
-      "award_number": "R37 HD090153"
-    },
-    {
-      "funder_name": "National Institutes of Health",
-      "award_number": "R37–R01DC022097"
-    }
-  ],
-  "source_hash": "7cf26f58c5f2f363150d89cf803dcba147c113e496fa46bc603948a8d1fe7b0c"
+  "source_hash": "546df6fdaecb9f7535a4b9491674ece8f3ee7ecac8ac1e76aca0d0f49c09f0d0"
 }
