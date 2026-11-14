@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Whole-head fNIRS, EEG and eye tracking during long-lag repetition learning of words in adults (Ren et al. 2026)",
-  "description": "Simultaneous whole-head fNIRS, EEG and eye-tracking recordings from 30 adults performing a long-lag word repetition learning task. The fNIRS data were acquired with a 134-channel continuous-wave Shimadzu LABNIRS system and are provided here as BIDS-NIRS (SNIRF) with HbO, HbR and HbT signals and event triggers. The dataset supports investigation of multiscale neural signatures of repetition learning.",
-  "methods_description": "fNIRS was recorded with a continuous-wave Shimadzu LABNIRS system (40 emitter-detector pairs, 134 channels, wavelengths 780, 805 and 830 nm, about 8.13 Hz sampling) simultaneously with 32-electrode g.USBamp EEG, during repeat tasks. Hemoglobin exports were converted to SNIRF without filtering or resampling.",
+  "description": "Simultaneous whole-head fNIRS, EEG and eye-tracking recordings from 30 adults performing a long-lag word repetition learning task. The fNIRS data were acquired with a 134-channel continuous-wave Shimadzu LABNIRS system, and this BIDS-NIRS copy converts the hemoglobin (HbO, HbR, HbT) exports to SNIRF. The data accompany a study of multiscale neural signatures of repetition learning.",
+  "methods_description": "fNIRS was recorded with a continuous-wave Shimadzu LABNIRS system (40 emitter-detector pairs, 134 channels, wavelengths 780, 805 and 830 nm) simultaneously with 32-electrode EEG (g.USBamp). Participants performed repeated word presentations across runs, and the Hb exports were converted to SNIRF without filtering or resampling.",
   "license": "unknown",
   "dataset_type": "raw",
   "authors": {
@@ -64,14 +64,14 @@
       "term": "word learning"
     },
     {
-      "term": "Hemoglobins",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006454"
-    },
-    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -125,5 +125,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "546df6fdaecb9f7535a4b9491674ece8f3ee7ecac8ac1e76aca0d0f49c09f0d0"
+  "source_hash": "75adce67f97420cb9d43328e4977ec5edff457c09c0ca9bbd3e5168c642420a0"
 }
