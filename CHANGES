@@ -1,3 +1,9 @@
+1.0.9 2026-11-26
+  - Updated License to CC-BY-4.0 following explicit publication permission granted by first/corresponding author Jinglei Ren (2026-11-26, CC support@nemar.org).
+  - Removed trailing citation slug '(Ren et al. 2026)' from Name and synchronized .nemar/metadata.json title and license.
+  - Removed private-copy banners from README, dataset_description.json GeneratedBy, and sourcedata/LICENCE-source.txt.
+  - Added standard NEMAR GitHub Actions workflows (bids-validation.yml, pr-merge.yml, version-check.yml).
+
 1.0.8
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 

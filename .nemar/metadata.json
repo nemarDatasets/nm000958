@@ -1,10 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Whole-head fNIRS, EEG and eye tracking during long-lag repetition learning of words in adults (Ren et al. 2026)",
+  "title": "Whole-head fNIRS, EEG and eye tracking during long-lag repetition learning of words in adults",
   "description": "Simultaneous whole-head fNIRS, EEG and eye-tracking recordings from 30 adults performing a long-lag repetition learning task with words. The fNIRS data were acquired with a 134-channel continuous-wave Shimadzu LABNIRS system. This BIDS-NIRS copy contains the converted HbO, HbR and HbT signals with event triggers. It accompanies a study of multiscale neural signatures of repetition learning.",
   "methods_description": "fNIRS was recorded with a continuous-wave Shimadzu LABNIRS system (40 emitter-detector pairs, 134 channels, wavelengths 780, 805 and 830 nm, sampling rate about 8.13 Hz) simultaneously with 32-electrode EEG (g.USBamp). Hemoglobin concentration exports were converted to SNIRF with flag triggers stored as events.",
-  "license": "unknown",
+  "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
     "Ren, Jinglei": {},

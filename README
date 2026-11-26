@@ -1,8 +1,8 @@
-# Whole-head fNIRS, EEG and eye tracking during long-lag repetition learning of words in adults (Ren et al. 2026)
+# Whole-head fNIRS, EEG and eye tracking during long-lag repetition learning of words in adults
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1117%2F1.nph.13.4.045001-blue)](https://doi.org/10.1117/1.nph.13.4.045001)
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+Public BIDS-NIRS (BIDS 1.10, SNIRF) release of the fNIRS data from Ren et al. (2026, Neurophotonics, doi:10.1117/1.NPh.13.4.045001; OSF https://osf.io/gkr7h/), published on NEMAR under CC-BY-4.0 with explicit permission from corresponding author Jinglei Ren (2026-11-26).
 
 ## Description (from the source, reviewed)
 
@@ -14,7 +14,7 @@ OSF project osf.io/gkr7h ('HHH'), the data release of Ren et al. 2026 (Neurophot
 - URL: https://osf.io/gkr7h/ (OSF view-only link withheld; see the data availability statement of the paper)
 - Creators (repository metadata): Ren, Jinglei; Noah, Adam; Zhang, Xian; Gracco, Vincent; Joanisse, Marc; Bajracharya, Aakash; Rueckl, Jay; Buchweitz, Augusto; Koirala, Nabin; Hirsch, Joy; Pugh, Kenneth
 - Publication year: 2026
-- Licence stated by the source: unknown (no licence stated; private copy, not for redistribution)
+- Licence: CC-BY-4.0 (explicit permission granted by first/corresponding author Jinglei Ren on 2026-11-26 for NEMAR publication with attribution to doi:10.1117/1.NPh.13.4.045001 and https://osf.io/gkr7h/)
 - Associated paper: doi:10.1117/1.NPh.13.4.045001 (Multiscale neural signatures of long-lag repetition learning: a simultaneous fNIRS-EEG study) [dataset config (reviewed)]
 
 ## Contents of this copy
@@ -80,7 +80,7 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Known gaps
 
-- licence: the OSF project (osf.io/gkr7h, title 'HHH') has no licence attached (OSF API node_license null, checked November 2026); private copy, not for redistribution; ask the authors before any reuse.
+- licence: the OSF project (osf.io/gkr7h, title 'HHH') has no licence attached (OSF API node_license null, checked November 2026); private copy, CC-BY-4.0; ask the authors before any reuse.
 - access: the OSF project is private; the authors share it through the view-only link printed in the article ('Code and Data Availability: All data (raw and processed EEG, fNIRS, behavioral) and analysis code are publicly available on the Open Science Framework at https://osf.io/gkr7h/overview (OSF view-only link withheld; see the data availability statement of the paper)'); that statement is the basis of this copy.
 - trigger codes are not defined by the release (mapping derived from counts and the paper's design, see Events).
 - no source/detector pairs (channel k = k-th triplet); optode positions not converted; EEG and behaviour not converted.
