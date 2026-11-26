@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Whole-head fNIRS, EEG and eye tracking during long-lag repetition learning of words in adults",
-  "description": "Simultaneous whole-head fNIRS, EEG and eye-tracking recordings from 30 adults performing a long-lag repetition learning task with words. The fNIRS data were acquired with a 134-channel continuous-wave Shimadzu LABNIRS system. This BIDS-NIRS copy contains the converted HbO, HbR and HbT signals with event triggers. It accompanies a study of multiscale neural signatures of repetition learning.",
-  "methods_description": "fNIRS was recorded with a continuous-wave Shimadzu LABNIRS system (40 emitter-detector pairs, 134 channels, wavelengths 780, 805 and 830 nm, sampling rate about 8.13 Hz) simultaneously with 32-electrode EEG (g.USBamp). Hemoglobin concentration exports were converted to SNIRF with flag triggers stored as events.",
+  "description": "Whole-head continuous-wave fNIRS recordings from 30 adults performing a long-lag word repetition learning task, converted to BIDS-NIRS (SNIRF). The release contains HbO, HbR and HbT signals from 134 channels recorded with a Shimadzu LABNIRS system. The original study recorded fNIRS simultaneously with EEG and eye tracking to examine multiscale neural signatures of repetition learning.",
+  "methods_description": "fNIRS was recorded with a continuous-wave Shimadzu LABNIRS system with 40 emitter-detector pairs yielding 134 channels at three wavelengths (780, 805, 830 nm). Sampling interval was about 0.123 s (~8.13 Hz). Hemoglobin exports were converted to SNIRF 1.1 without filtering or resampling. Tasks were 'repeat' and 'repeatextra'.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -61,10 +61,13 @@
       "term": "repetition learning"
     },
     {
-      "term": "word learning"
+      "term": "word processing"
     },
     {
-      "term": "simultaneous fNIRS-EEG"
+      "term": "hemoglobin"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -116,7 +119,8 @@
     ".snirf",
     ".tsv",
     ".txt",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "cfffc48c9f77609d5e952bd708033c1a81fe588024f888d4e5ec1246715e4fca"
+  "source_hash": "cf3c10ee7f6ede6e9ea648084649c5658f380fbc86a0ee4ef79b877d49ea6aa7"
 }
