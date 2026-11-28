@@ -1,3 +1,6 @@
+1.0.12 2026-11-28
+  - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
+  - No data value was changed; README and *_nirs.json sidecars document the above.
 1.0.11
   - README: removed a stale 'private copy … ask the authors before any reuse' note; the CC-BY-4.0 licence of this copy rests on the written permission of Jinglei Ren (2026-11-26), as stated elsewhere in the README; no data file changed.
 

@@ -61,5 +61,6 @@
       "Source": "goal300 lane inspection logs R6/logs/g3w2-h8-insp1-gkr7h.log and R6/logs/g3w2-h8-stats2-gkr7h.log (scripts R6/goal300/convert/insp/h8_inspect1.py, h8_stats2.py); Ren et al. 2026, 'Multiscale neural signatures of long-lag repetition learning: a simultaneous fNIRS-EEG study', Neurophotonics 13(4):045001, doi:10.1117/1.NPh.13.4.045001 (PMC13673251), 2.2 Experimental Design",
       "Quote": "flag {2: 1, 0: 1637, 1088: 24, 4160: 6} (typical run); paper: 'Each run consisted of five blocks: four repeated blocks (R1 to R4) ... and one novel block (N1 to N4)' with six words per block"
     }
-  }
+  },
+  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
 }
