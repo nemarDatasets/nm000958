@@ -82,7 +82,7 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Known gaps
 
-- licence: the OSF project (osf.io/gkr7h, title 'HHH') has no licence attached (OSF API node_license null, checked November 2026); private copy, CC-BY-4.0; ask the authors before any reuse.
+- licence: the OSF project (osf.io/gkr7h, title 'HHH') has no licence attached (OSF API node_license null, checked November 2026); this copy is CC-BY-4.0 by explicit permission of the first and corresponding author, Jinglei Ren (2026-11-26).
 - access: the OSF project is private; the authors share it through the view-only link printed in the article ('Code and Data Availability: All data (raw and processed EEG, fNIRS, behavioral) and analysis code are publicly available on the Open Science Framework at https://osf.io/gkr7h/overview (OSF view-only link withheld; see the data availability statement of the paper)'); that statement is the basis of this copy.
 - trigger codes are not defined by the release (mapping derived from counts and the paper's design, see Events).
 - no source/detector pairs (channel k = k-th triplet); optode positions not converted; EEG and behaviour not converted.

@@ -1,3 +1,6 @@
+1.0.11
+  - README: removed a stale 'private copy … ask the authors before any reuse' note; the CC-BY-4.0 licence of this copy rests on the written permission of Jinglei Ren (2026-11-26), as stated elsewhere in the README; no data file changed.
+
 1.0.10 2026-11-28
   - DatasetType set to derivative: the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. GeneratedBy now states what the source says about how the values were produced; README section 'Dataset type: derivative' added. No data file changed.
 1.0.9 2026-11-26
