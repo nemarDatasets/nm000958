@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Whole-head fNIRS, EEG and eye tracking during long-lag repetition learning of words in adults",
-  "description": "Whole-head functional near-infrared spectroscopy (fNIRS) recordings from 30 adults performing a long-lag repetition learning task with words, acquired simultaneously with EEG and eye tracking. This BIDS-NIRS (SNIRF) release contains oxygenated, deoxygenated and total haemoglobin concentration changes from a Shimadzu LABNIRS system with 134 channels. It supports study of multiscale neural signatures of repetition learning.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu LABNIRS system (40 emitter-detector pairs, 134 channels, wavelengths 780, 805 and 830 nm) while participants performed a word repetition learning task. EEG was recorded simultaneously with a g.USBamp 32-electrode system. Released haemoglobin concentration changes were derived from optical density using the modified Beer-Lambert law and converted to SNIRF unchanged.",
+  "description": "Whole-head fNIRS recordings, converted to BIDS-NIRS (SNIRF), from 30 adults performing a long-lag word repetition learning task. The recordings were acquired with a Shimadzu LABNIRS continuous-wave system (134 channels) simultaneously with EEG and eye tracking. The release contains oxygenated, deoxygenated and total haemoglobin concentration changes. It supports study of multiscale neural signatures of repetition learning.",
+  "methods_description": "fNIRS was recorded with a continuous-wave Shimadzu LABNIRS system with 40 emitter-detector pairs yielding 134 measurement channels at about 0.123 s sampling step, simultaneously with 32-electrode g.USBamp EEG. Hemoglobin concentration changes (HbO, HbR, HbT) were derived with the modified Beer-Lambert law. The csv exports were converted to SNIRF without further filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -55,7 +55,7 @@
       "term": "EEG"
     },
     {
-      "term": "Eye tracking"
+      "term": "eye tracking"
     },
     {
       "term": "repetition learning"
@@ -64,10 +64,7 @@
       "term": "word learning"
     },
     {
-      "term": "Fetal Hemoglobin",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005319"
+      "term": "hemoglobin"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -127,5 +124,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "4a3b57eb5f9d25149a89b14c274071c48bb2f93b822ab4f2db32881a42a54bae"
+  "source_hash": "216b5cb7bd55bcffbb9327ea10974e4210ba4d04a84aa24260b6985393a67ed6"
 }
