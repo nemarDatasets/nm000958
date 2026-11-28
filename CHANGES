@@ -1,3 +1,5 @@
+1.0.10 2026-11-28
+  - DatasetType set to derivative: the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. GeneratedBy now states what the source says about how the values were produced; README section 'Dataset type: derivative' added. No data file changed.
 1.0.9 2026-11-26
   - Updated License to CC-BY-4.0 following explicit publication permission granted by first/corresponding author Jinglei Ren (2026-11-26, CC support@nemar.org).
   - Removed trailing citation slug '(Ren et al. 2026)' from Name and synchronized .nemar/metadata.json title and license.

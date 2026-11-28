@@ -3,7 +3,9 @@
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1117%2F1.nph.13.4.045001-blue)](https://doi.org/10.1117/1.nph.13.4.045001)
 
 Public BIDS-NIRS (BIDS 1.10, SNIRF) release of the fNIRS data from Ren et al. (2026, Neurophotonics, doi:10.1117/1.NPh.13.4.045001; OSF https://osf.io/gkr7h/), published on NEMAR under CC-BY-4.0 with explicit permission from corresponding author Jinglei Ren (2026-11-26).
-
+## Dataset type: derivative
+- dataset_description.json says DatasetType "derivative" because the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. The values are those of the release, unchanged.
+- The associated paper (text copy in sourcedata/paper/10.1117_1.nph.13.4.045001.txt) says: "Raw optical density signals were converted to relative oxyhemoglobin (OxyHb) and deoxyhemoglobin (deOxyHb) concentration changes using the modified Beer–Lambert law." Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables.
 ## Description (from the source, reviewed)
 
 OSF project osf.io/gkr7h ('HHH'), the data release of Ren et al. 2026 (Neurophotonics). The fNIRS part (Repeat_fnirs.zip) holds per subject S01..S30 the Shimadzu LABNIRS Hb exports of each run (csv), vendor header and filtered .mat files and optode position files; Repeat_eeg.zip holds the simultaneous EEG and RTdata.mat the behaviour. This copy converts the fNIRS csv exports.

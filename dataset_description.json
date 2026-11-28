@@ -1,7 +1,7 @@
 {
   "Name": "Whole-head fNIRS, EEG and eye tracking during long-lag repetition learning of words in adults",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Ren, Jinglei",
@@ -22,6 +22,10 @@
   ],
   "GeneratedBy": [
     {
+      "Name": "Depositor processing (as released)",
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The associated paper (text copy in sourcedata/paper/10.1117_1.nph.13.4.045001.txt) says: \"Raw optical density signals were converted to relative oxyhemoglobin (OxyHb) and deoxyhemoglobin (deOxyHb) concentration changes using the modified Beer–Lambert law.\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables."
+    },
+    {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "90428e4cf8",
       "CodeURL": "https://github.com/nemarDatasets/nm000958/tree/main/code",
@@ -41,5 +45,5 @@
     "National Institutes of Health, NIH/NICHD R37 HD090153",
     "National Institutes of Health, NIH R37–R01DC022097"
   ],
-  "Version": "1.0.9"
+  "Version": "1.0.10"
 }
