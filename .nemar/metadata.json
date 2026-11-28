@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Whole-head fNIRS, EEG and eye tracking during long-lag repetition learning of words in adults",
-  "description": "Whole-head fNIRS recordings, converted to BIDS-NIRS (SNIRF), from 30 adults performing a long-lag word repetition learning task. The recordings were acquired with a Shimadzu LABNIRS continuous-wave system (134 channels) simultaneously with EEG and eye tracking. The release contains oxygenated, deoxygenated and total haemoglobin concentration changes. It supports study of multiscale neural signatures of repetition learning.",
-  "methods_description": "fNIRS was recorded with a continuous-wave Shimadzu LABNIRS system with 40 emitter-detector pairs yielding 134 measurement channels at about 0.123 s sampling step, simultaneously with 32-electrode g.USBamp EEG. Hemoglobin concentration changes (HbO, HbR, HbT) were derived with the modified Beer-Lambert law. The csv exports were converted to SNIRF without further filtering or resampling.",
+  "description": "This dataset provides whole-head functional near-infrared spectroscopy (fNIRS) recordings from 30 adults performing a long-lag word repetition learning task, acquired simultaneously with EEG and eye tracking. The BIDS-NIRS release contains oxygenated, deoxygenated and total haemoglobin concentration changes across 134 channels recorded with a Shimadzu LABNIRS continuous-wave system. It is a conversion of the public OSF release accompanying a Neurophotonics study of multiscale neural signatures of repetition learning.",
+  "methods_description": "fNIRS was recorded with a continuous-wave Shimadzu LABNIRS system using 40 emitter-detector pairs, giving 134 channels, at three wavelengths (780, 805, 830 nm) and a sampling rate of 8.13 Hz. Raw optical density signals were converted to relative HbO and HbR concentration changes with the modified Beer-Lambert law. The released LABNIRS csv exports were converted to SNIRF without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -64,7 +64,10 @@
       "term": "word learning"
     },
     {
-      "term": "hemoglobin"
+      "term": "Fetal Hemoglobin",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005319"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -124,5 +127,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "216b5cb7bd55bcffbb9327ea10974e4210ba4d04a84aa24260b6985393a67ed6"
+  "source_hash": "bb5b023be6871957d217c26b5ae9b650f6d77a1da1af8aeaf4ee9077a2a2a61a"
 }
