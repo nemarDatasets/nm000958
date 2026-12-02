@@ -1,3 +1,12 @@
+1.0.13 2026-12-02
+  - Enrichment: Name 'Whole-head fNIRS, EEG and eye tracking during long-lag repetition learning of words in adults' -> author title.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Enrichment: removed 4 doc/image files.
+  - Enrichment: removed stale file reference sourcedata/paper/10.1117_1.nph.13.4.045001.pdf from README.
+  - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
+
 1.0.12 2026-11-28
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
   - No data value was changed; README and *_nirs.json sidecars document the above.

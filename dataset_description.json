@@ -1,5 +1,5 @@
 {
-  "Name": "Whole-head fNIRS, EEG and eye tracking during long-lag repetition learning of words in adults",
+  "Name": "HHH",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
@@ -45,5 +45,5 @@
     "National Institutes of Health, NIH/NICHD R37 HD090153",
     "National Institutes of Health, NIH R37–R01DC022097"
   ],
-  "Version": "1.0.12"
+  "Version": "1.0.13"
 }
