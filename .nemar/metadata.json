@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "HHH",
-  "description": "A BIDS-NIRS (SNIRF) conversion of the fNIRS data from a simultaneous fNIRS–EEG study of long-lag repetition learning in 30 adults. It contains oxygenated, deoxygenated and total haemoglobin concentration changes recorded with a Shimadzu LABNIRS continuous-wave system (134 channels) across 123 runs of the repeat and repeatextra tasks. The values are those of the original OSF release, unchanged.",
-  "methods_description": "fNIRS signals were recorded with a continuous-wave Shimadzu LABNIRS system with 40 emitter-detector pairs, giving 134 measurement channels, at about 8.13 Hz. Raw optical density was converted to relative oxy- and deoxyhaemoglobin concentration changes with the modified Beer–Lambert law. Simultaneous EEG was recorded in the original study but is not part of this conversion.",
+  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of the fNIRS data from a simultaneous fNIRS–EEG study of long-lag repetition learning. It contains oxygenated, deoxygenated and total haemoglobin concentration changes recorded with a Shimadzu LABNIRS continuous-wave system from 30 adults across 123 runs of a repetition task. The values are those of the original OSF release, unchanged, and are labelled as a derivative dataset.",
+  "methods_description": "fNIRS was recorded with a continuous-wave Shimadzu LABNIRS system with 40 emitter-detector pairs yielding 134 channels, at about 8.13 Hz, simultaneously with 32-electrode EEG. Raw optical density was converted to relative oxy- and deoxyhaemoglobin concentration changes using the modified Beer–Lambert law. The released CSV exports were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -58,15 +58,18 @@
       "term": "repetition learning"
     },
     {
-      "term": "hemoglobin"
+      "term": "Hemoglobins",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006454"
+    },
+    {
+      "term": "simultaneous fNIRS-EEG"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -102,19 +105,17 @@
     "nirs"
   ],
   "sizes": [
-    "5.22 GB (252 files)"
+    "1.52 GB (248 files)"
   ],
   "formats": [
     ".json",
-    ".mat",
     ".md",
     ".py",
     ".sh",
     ".snirf",
     ".tsv",
     ".txt",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "9ea3aafd3c142a50147ca2a55689823dd740f1dfaee3e36ed9e69fef7d54eb2e"
+  "source_hash": "b8be7cc3c504eee9113d994287229e6313161d020f31e5f369e87ecbb0512c7e"
 }
