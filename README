@@ -1,5 +1,7 @@
 # HHH
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1117%2F1.nph.13.4.045001-blue)](https://doi.org/10.1117/1.nph.13.4.045001)
 
 Public BIDS-NIRS (BIDS 1.10, SNIRF) release of the fNIRS data from Ren et al. (2026, Neurophotonics, doi:10.1117/1.NPh.13.4.045001; OSF https://osf.io/gkr7h/), published on NEMAR under CC-BY-4.0 with explicit permission from corresponding author Jinglei Ren (2026-11-26).

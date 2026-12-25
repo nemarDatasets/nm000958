@@ -1,9 +1,0 @@
-Paper: Multiscale neural signatures of long-lag repetition learning: a simultaneous fNIRS–EEG study
-DOI: https://doi.org/10.1117/1.nph.13.4.045001
-Journal / year: Neurophotonics 2026
-File: 10.1117_1.nph.13.4.045001.pdf (sha256 9930c7e24fb6bd9e05430ce67776f61d59a3e0cfb43b31ae8cc192890979a567, 4147847 bytes), included unchanged.
-PDF downloaded from: https://pmc-oa-opendata.s3.amazonaws.com/PMC13673251.1/PMC13673251.1.pdf (publishedVersion (PMC)).
-PDF licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: NCBI PMC Article Datasets on AWS, metadata s3://pmc-oa-opendata/PMC13673251.1/PMC13673251.1.json field "license_code" = 'CC BY' (is_pmc_openaccess true).
-File: 10.1117_1.nph.13.4.045001.txt: plain text of the copy at https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13673251 (publishedVersion (PMC)); spans flagged by the privacy screen replaced by "[screened]".
-Text licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: text/nm000958.meta.json (licence_of_this_copy); text record text/nm000958.txt; retrieved 2026-11-08T15:33:47Z.
-Please cite the paper; the licence terms above apply to these files.

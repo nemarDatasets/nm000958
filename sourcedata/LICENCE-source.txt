@@ -1,3 +1,0 @@
-Dataset: nm000958 (OSF https://osf.io/gkr7h/; Ren et al., Neurophotonics 2026, doi:10.1117/1.NPh.13.4.045001)
-Licence: CC-BY-4.0
-Provenance: Explicit permission granted via email by first/corresponding author Jinglei Ren (j64ren@gmail.com) on 2026-11-26 (CC: support@nemar.org, joy.hirsch@yale.edu, kenneth.pugh@yale.edu) to publish this BIDS-NIRS dataset on NEMAR under the Creative Commons Attribution 4.0 International (CC-BY-4.0) licence with attribution to the original publication and OSF repository.

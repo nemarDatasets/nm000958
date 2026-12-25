@@ -1,4 +1,5 @@
 1.0.13 2026-12-02
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Enrichment: Name 'Whole-head fNIRS, EEG and eye tracking during long-lag repetition learning of words in adults' -> author title.
   - Enrichment: README citation section.
   - Enrichment: README licence/ethics status.
