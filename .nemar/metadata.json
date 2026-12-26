@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "HHH: Functional near-infrared spectroscopy (fNIRS) dataset (Ren et al., 2026)",
-  "description": "This derivative dataset provides 123 fNIRS recordings from 30 adults performing a visual word judgment task (living vs. nonliving) designed to probe long-lag repetition learning. It contains oxygenated and deoxygenated haemoglobin concentration changes from a Shimadzu LABNIRS system, along with trigger-based event tables, in BIDS-NIRS/SNIRF format. Simultaneous EEG, behavioural data and original archives are not included.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu LABNIRS system (40 emitter-detector pairs, 134 measurement channels, wavelengths 780, 805 and 830 nm) at 8.13 Hz. Participants judged whether visually presented English words were living or nonliving across four runs, each with five blocks of six words (four repeated blocks and one novel block). Optical density was converted to HbO and HbR concentration changes using the modified Beer-Lambert law, and the LABNIRS text exports were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "A derivative BIDS-NIRS conversion of a simultaneous fNIRS-EEG study of long-lag repetition learning, containing 123 Shimadzu LABNIRS fNIRS recordings from 30 adults. Participants judged whether visually presented English words were living or nonliving, with repeated and novel word blocks across four runs. The release provides haemoglobin concentration changes (HbO, HbR, HbT) in SNIRF format, trigger events, and an automated signal quality report; EEG and behavioural data are excluded.",
+  "methods_description": "Data were recorded with a Shimadzu LABNIRS continuous-wave system (40 emitter-detector pairs, 134 measurement channels, wavelengths 780, 805 and 830 nm) at about 8.13 Hz. Participants performed a living/nonliving word judgement task in four runs of five six-word blocks. Concentration changes were computed with the modified Beer-Lambert law and the LABNIRS text exports were converted unchanged to SNIRF 1.1 and BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -60,7 +60,7 @@
       "term": "repetition learning"
     },
     {
-      "term": "word processing"
+      "term": "word judgement task"
     },
     {
       "term": "hemoglobin concentration"
@@ -88,15 +88,12 @@
   ],
   "funding_references": [
     {
-      "funder_name": "National Institutes of Health, NIH R37–R01DC022097"
-    },
-    {
       "funder_name": "National Institutes of Health",
       "award_number": "R37 HD090153"
     },
     {
       "funder_name": "National Institutes of Health",
-      "award_number": "R37-R01DC022097"
+      "award_number": "R37–R01DC022097"
     }
   ],
   "resource_type_general": "Dataset",
@@ -118,5 +115,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "5d49903283673fce65eaef635d81666d3bc390d39a2cb40d157a76d13a47bfb0"
+  "source_hash": "c31eca6cbf349425e43bc63b3191aff050d21aada83736740ed034c62ab2e8ee"
 }
