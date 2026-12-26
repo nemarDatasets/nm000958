@@ -20,9 +20,9 @@
  "subject_regex": "^Repeat_fnirs/S(\\d+)/",
  "task": "repeat",
  "task_map": {
-  "Repeat_fnirs/S04/Repeat_S04_20240131_123055\\.csv$": "repeatextra",
-  "Repeat_fnirs/S05/Repeat_S05_20240202_114005\\.csv$": "repeatextra",
-  "Repeat_fnirs/S06/Repeat06_20240206_114147\\.csv$": "repeatextra"
+  "Repeat_fnirs/S04/Repeat_S04_[datetime]\\.csv$": "repeatextra",
+  "Repeat_fnirs/S05/Repeat_S05_[datetime]\\.csv$": "repeatextra",
+  "Repeat_fnirs/S06/Repeat06_[datetime]\\.csv$": "repeatextra"
  },
  "trial_type_map": {
   "2": "recording_start",
@@ -32,7 +32,7 @@
  "subjects_expected": 30,
  "subjects_evidence": "Repeat_fnirs.zip holds 30 subject folders S01..S30, each with 4 LABNIRS csv exports (S04, S05 and S06: 5); paper (2.1 Participants): 'Thirty adults participated in this study.'",
  "table_note": "Shimadzu LABNIRS Hb export per run: row 1 'CH<k>' labels (CH1..CH134), row 2 'time,flag,mark' then OxyHb/DeoxyHb/TotalHb per channel from the 4th column; time in s (step 0.123 s); column 'flag' holds the triggers, column 'mark' is 0 in every file.",
- "events_note": "Events come from column 2 ('flag') of the NIRS csv exports (onsets only, durations n/a). Codes: 2 at the first sample of every file (trial_type recording_start); 1088, 24 per task run (trial_type repeated_word); 4160, 6 per task run (trial_type novel_word). The release does not define the codes; the mapping is derived from the counts and the paper's design (2.2 Experimental Design: 'Each run consisted of five blocks: four repeated blocks (R1 to R4) that reappeared across all four runs, and one novel block (N1 to N4) unique to that run', six words per block, i.e. 24 repeated-word and 6 novel-word trials per run). Each mark is one trial (fixation 500 ms, word 2 s, jittered ISI 0.5-1 s); the release does not say whether the mark is at fixation or word onset. Five runs have 23 instead of 24 code-1088 marks (S02 Repeat02_20240111_130333, S05 Repeat_S05_20240202_114835, S09 Repeat09_20240222_161028 and _161503, S26 repeat_s26_20250218_135404: one mark missing). Behaviour (responses, RT) is in RTdata.mat of the release (not converted).",
+ "events_note": "Events come from column 2 ('flag') of the NIRS csv exports (onsets only, durations n/a). Codes: 2 at the first sample of every file (trial_type recording_start); 1088, 24 per task run (trial_type repeated_word); 4160, 6 per task run (trial_type novel_word). The release does not define the codes; the mapping is derived from the counts and the paper's design (2.2 Experimental Design: 'Each run consisted of five blocks: four repeated blocks (R1 to R4) that reappeared across all four runs, and one novel block (N1 to N4) unique to that run', six words per block, i.e. 24 repeated-word and 6 novel-word trials per run). Each mark is one trial (fixation 500 ms, word 2 s, jittered ISI 0.5-1 s); the release does not say whether the mark is at fixation or word onset. Five runs have 23 instead of 24 code-1088 marks (S02 Repeat02_[datetime], S05 Repeat_S05_[datetime], S09 Repeat09_[datetime] and _161503, S26 repeat_s26_[datetime]: one mark missing). Behaviour (responses, RT) is in RTdata.mat of the release (not converted).",
  "participants_note": [
   "Paper (2.1 Participants), scope as stated there: 'Thirty adults participated in this study.' No per-subject demographics are in the release.",
   "Paper (3.1): RT data were analysed for 26 participants ('four participants were excluded due to missing triggers: subjects 4, 8, 19, and 27'); the fNIRS exports of these subjects carry the same flag codes as the others and are converted."
@@ -46,7 +46,7 @@
   "S04, S05 and S06 each have one extra 200-s export (the first file of the folder, before the four task runs) with 120 code-1088 marks and no 4160 marks; the paper does not describe it; converted with task label repeatextra"
  ],
  "hbt_separate_block": true,
- "hbt_separate_block_evidence": "LABNIRS export triplet: max |OxyHb + DeoxyHb - TotalHb| <= 1e-6 in all 123 files (goal300 lane inspection logs R6/logs/g3w2-h8-insp1-gkr7h.log and R6/logs/g3w2-h8-stats2-gkr7h.log (scripts R6/goal300/convert/insp/h8_inspect1.py, h8_stats2.py)); MNE read_raw_snirf reads data1 only, so HbT is kept losslessly in /nirs/data2",
+ "hbt_separate_block_evidence": "LABNIRS export triplet: max |OxyHb + DeoxyHb - TotalHb| <= 1e-6 in all 123 files (inspection of all 123 exports during conversion); MNE read_raw_snirf reads data1 only, so HbT is kept losslessly in /nirs/data2",
  "known_issues": [
   "Trigger codes 1088 / 4160 are mapped to repeated_word / novel_word from their counts per run (24 and 6) and the paper's design; the release does not define them",
   "S04, S05, S06: an extra 200-s recording (task repeatextra) not described in the paper",

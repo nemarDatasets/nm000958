@@ -1,5 +1,5 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "Participant label (sub-01 to sub-30), one per person. No demographic data are in the source release."
   }
 }

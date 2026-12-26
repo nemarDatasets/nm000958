@@ -13,6 +13,6 @@
  "size_gb": "",
  "n_files": "",
  "bids_compliant": "no",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/raw/osf_gkr7h",
+ "local_path": "/path/to/workspace/fnirs-bids-20261104/raw/osf_gkr7h",
  "title": "HHH"
 }

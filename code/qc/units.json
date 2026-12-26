@@ -1,7 +1,7 @@
 {
  "id": "osf_gkr7h",
  "qc_version": "qc-1",
- "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/osf_gkr7h/bids",
+ "tree": ".",
  "n_recordings": 123,
  "n_read": 123,
  "read_errors": [],

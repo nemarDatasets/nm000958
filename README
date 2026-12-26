@@ -1,125 +1,67 @@
-# HHH
+# HHH: Multiscale neural signatures of long-lag repetition learning (simultaneous fNIRS–EEG study)
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+"HHH" is the title the authors registered for their OSF project (https://osf.io/gkr7h). It is very short, so the title of the paper is added after it here. The dataset holds functional near-infrared spectroscopy (fNIRS) recordings of 30 adults who made living/nonliving judgements on repeated and novel written words. It accompanies the paper "Multiscale neural signatures of long-lag repetition learning: a simultaneous fNIRS–EEG study" (Ren et al., 2026, Neurophotonics 13(4):045001, https://doi.org/10.1117/1.NPh.13.4.045001).
 
-[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1117%2F1.nph.13.4.045001-blue)](https://doi.org/10.1117/1.nph.13.4.045001)
-
-Public BIDS-NIRS (BIDS 1.10, SNIRF) release of the fNIRS data from Ren et al. (2026, Neurophotonics, doi:10.1117/1.NPh.13.4.045001; OSF https://osf.io/gkr7h/), published on NEMAR under CC-BY-4.0 with explicit permission from corresponding author Jinglei Ren (2026-11-26).
-## Dataset type: derivative
-- dataset_description.json says DatasetType "derivative" because the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. The values are those of the release, unchanged.
-- The associated paper (text copy in sourcedata/paper/10.1117_1.nph.13.4.045001.txt) says: "Raw optical density signals were converted to relative oxyhemoglobin (OxyHb) and deoxyhemoglobin (deOxyHb) concentration changes using the modified Beer–Lambert law." Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables.
-## Description (from the source, reviewed)
-
-OSF project osf.io/gkr7h ('HHH'), the data release of Ren et al. 2026 (Neurophotonics). The fNIRS part (Repeat_fnirs.zip) holds per subject S01..S30 the Shimadzu LABNIRS Hb exports of each run (csv), vendor header and filtered .mat files and optode position files; Repeat_eeg.zip holds the simultaneous EEG and RTdata.mat the behaviour. This copy converts the fNIRS csv exports.
-
-
-## Citation and contact
-
-Ren, Jinglei, Noah, Adam, Zhang, Xian, Gracco, Vincent, Joanisse, Marc, Bajracharya, Aakash, Rueckl, Jay, Buchweitz, Augusto, Koirala, Nabin, Hirsch, Joy, Pugh, Kenneth. "HHH". https://osf.io/gkr7h/. This deposit is a signal-identical BIDS conversion of that release.
+This is a derivative dataset (`DatasetType: derivative`): the source files hold haemoglobin concentration changes, not measured light intensities.
 
 ## Source
 
-- Repository: osf (osf:gkr7h)
-- URL: https://osf.io/gkr7h/ (OSF view-only link withheld; see the data availability statement of the paper)
-- Creators (repository metadata): Ren, Jinglei; Noah, Adam; Zhang, Xian; Gracco, Vincent; Joanisse, Marc; Bajracharya, Aakash; Rueckl, Jay; Buchweitz, Augusto; Koirala, Nabin; Hirsch, Joy; Pugh, Kenneth
-- Publication year: 2026
-- Licence: CC-BY-4.0 (explicit permission granted by first/corresponding author Jinglei Ren on 2026-11-26 for NEMAR publication with attribution to doi:10.1117/1.NPh.13.4.045001 and https://osf.io/gkr7h/)
-- Associated paper: doi:10.1117/1.NPh.13.4.045001 (Multiscale neural signatures of long-lag repetition learning: a simultaneous fNIRS-EEG study) [dataset config (reviewed)]
+- Repository: OSF project gkr7h, title "HHH", https://osf.io/gkr7h
+- Version converted: the project files as last modified on 2026-04-23. OSF assigns no version number, and the project has no registered dataset DOI.
+- Access: the OSF project is not public. The article's data availability statement gives readers a view-only link to it; that link is not repeated here. The statement reads: "All data (raw and processed EEG, fNIRS, behavioral) and analysis code are publicly available on the Open Science Framework".
+- Paper: https://doi.org/10.1117/1.NPh.13.4.045001 (open access, CC BY 4.0)
 
+## Licence and permission
 
-## Licence and ethics status (2026-12-01)
+- Licence of this dataset: CC-BY-4.0 (see `LICENSE`).
+- The OSF project itself has no licence attached. The licence here rests on written permission from Jinglei Ren, first and corresponding author, sent by email on 2026-11-26: "I am happy to grant permission to publish the dataset on NEMAR under the CC BY 4.0 licence, with appropriate attribution to our original publication and OSF repository."
+- When reusing the data, cite the paper and the OSF project above.
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: This study was approved by the Institutional Review Board of Yale University..
+## Ethics
 
+The paper states: "This study was approved by the Institutional Review Board of Yale University. Written informed consent was obtained from all participants prior to participation."
 
-## At a glance
+## What is included
 
-- 30 participant(s); 123 SNIRF recording(s); task(s): repeat, repeatextra; device (sidecar): Shimadzu LABNIRS; sampling 8.13008 Hz (conversion is signal-identical; details in Conversion below).
+- 30 participants (`sub-01` to `sub-30`), 123 SNIRF recordings, 7.0 hours in total.
+- `task-repeat`: 120 recordings, four runs per participant.
+- `task-repeatextra`: 3 recordings, one each for sub-04, sub-05 and sub-06. The paper does not describe these extra runs. They carry only repeated-word trigger codes.
+- `derivatives/fnirs-montage/`: optode placement statements quoted from the paper.
+- `derivatives/neuralreport/`: an automated signal quality report.
+- `code/`: the conversion and quality-check scripts.
 
-## Contents of this copy
+Not converted from the OSF project: the simultaneous 32-channel EEG, the behavioural file with reaction times, the filtered and SPM versions of the fNIRS runs, the vendor header files, and the optode and channel position files. The original source files are not in this dataset.
 
-- Recordings converted: 123 of 123 selected (table files in the release); subjects: 30; total duration: 7.005 h.
-- fNIRS recording files found by the census, by format: {'table': 123}. Only the table files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'mat': 310, 'png': 120, 'set': 76, 'fdt': 76, 'csv': 66, '': 1, 'm': 1}. They stay available from the source repository.
-- Converted: the 123 LABNIRS csv exports of Repeat_fnirs.zip (HbO, HbR, HbT per channel, flag triggers). Not converted: the simultaneous EEG (Repeat_eeg.zip, EEGLAB .set/.fdt, g.USBamp 32 electrodes), behaviour (RTdata.mat), the per-run vendor header .mat files, the *_filter.mat files (filtered derivative of each run), the *_spm.mat files, and the optode/channel position files (*_origin.csv landmarks, *_other.csv channel coordinates; folders S15-S22 hold position files named for other subjects, so their assignment is not certain). The raw .OMM recordings are not in the release.
-- Tasks (BIDS task labels): repeat, repeatextra.
-- Device (census): Shimadzu LABNIRS.
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 16482, 'NIRSCWHBR': 16482, 'MISC': 16482}. channels.tsv units are n/a unless the SNIRF file states a dataUnit or the Data provenance section below gives the unit.
+The release contains no demographic data, so `participants.tsv` lists only `participant_id`. The paper analysed reaction times for 26 of the 30 participants because of missing triggers; the fNIRS recordings of all 30 are included.
 
-## Participants
+## Task and events
 
-- participants.tsv lists the 30 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
-- Paper (2.1 Participants), scope as stated there: 'Thirty adults participated in this study.' No per-subject demographics are in the release.
-- Paper (3.1): RT data were analysed for 26 participants ('four participants were excluded due to missing triggers: subjects 4, 8, 19, and 27'); the fNIRS exports of these subjects carry the same flag codes as the others and are converted.
+Participants judged whether visually presented English words were living or nonliving. Each run has five blocks of six words: four repeated blocks that return in all four runs, and one novel block unique to the run. Each trial has a 500 ms fixation, a 2 s word and a jittered interval of 0.5 to 1 s.
+
+The 4078 events have these `trial_type` values:
+
+| trial_type | Source trigger code | Count | Meaning |
+|---|---|---|---|
+| repeated_word | 1088 | 3235 | trial from a repeated block |
+| novel_word | 4160 | 720 | trial from a novel block |
+| recording_start | 2 | 123 | first sample of the recording |
+
+The source does not define its trigger codes. The meanings were derived from the counts per run (24 and 6) and the design in the paper. The source also does not say whether a trigger marks the fixation or the word. Durations are `n/a` because the source marks onsets only. Five `task-repeat` runs have 23 repeated-word events instead of 24.
+
+## Recording
+
+- Device: Shimadzu LABNIRS, continuous wave, 40 emitter-detector pairs, 134 measurement channels, wavelengths 780, 805 and 830 nm (from the paper).
+- Sampling rate: 8.13 Hz (0.123 s per sample), the same in the source files and here.
+- Each recording has 402 channels: 134 of oxygenated haemoglobin (HbO), 134 of deoxygenated haemoglobin (HbR) and 134 of total haemoglobin (HbT). HbT has the BIDS type `MISC`.
+- Units are given as `mM.cm`. The source does not state a unit; this one comes from the manufacturer's documentation.
 
 ## Conversion
 
-- signal tables were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR/HbT; BIDS types NIRSCWHBO/NIRSCWHBR, HbT as MISC); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
-- Shimadzu LABNIRS Hb export per run: row 1 'CH<k>' labels (CH1..CH134), row 2 'time,flag,mark' then OxyHb/DeoxyHb/TotalHb per channel from the 4th column; time in s (step 0.123 s); column 'flag' holds the triggers, column 'mark' is 0 in every file.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+The LABNIRS text exports were written to SNIRF 1.1. Signal values were not filtered, resampled, cropped or rescaled. The paper says "Raw optical density signals were converted to relative oxyhemoglobin (OxyHb) and deoxyhemoglobin (deOxyHb) concentration changes using the modified Beer–Lambert law." The source does not say whether any further processing was applied to the exports.
 
-## Data provenance
+## Known limitations
 
-Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
-
-| Fact | Value | Source | Quote | Confidence |
-|---|---|---|---|---|
-| Device | Shimadzu LABNIRS (continuous wave), 40 emitter-detector pairs, 134 channels, ... | Ren et al. 2026, 'Multiscale neural signatures of long-lag repetition learning: a simultaneous fNIRS-EEG study', Neurophotonics 13(4):045001, doi:10.1117/1.N... | We recorded fNIRS signals using a continuous-wave LABNIRS system (Shimadzu Corporation, Kyoto, Japan) consisting of 40 emitter-detector pairs arranged in a matrix configuration yielding 134 measurement channels | paper |
-| Hemoglobin unit | mM*cm | https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/brochures/22410/c297-e089.pdf (Shimadzu brochure C297-E089C, copy R6/facts/fu1/... | Brochure p.4 "the change in Hb (change in Hb concentration multiplied by the path length) is determined instead"; p.13 axis "Hb concentration fluctuations (mM cm)"; Noah 2015: "ΔoxyHb = -1.4887 × Δabs 780 + 0.5970 × Δabs 805 + 1.4847 × Δabs 830" | software-convention |
-| Wavelengths (nm) | 780, 805, 830 | Ren et al. 2026, 'Multiscale neural signatures of long-lag repetition learning: a simultaneous fNIRS-EEG study', Neurophotonics 13(4):045001, doi:10.1117/1.N... | The fNIRS system employed three wavelengths (780, 805, and 830 nm) | paper |
-| Sampling frequency (Hz) | 8.130081300813009 | Ren et al. 2026, 'Multiscale neural signatures of long-lag repetition learning: a simultaneous fNIRS-EEG study', Neurophotonics 13(4):045001, doi:10.1117/1.N... | with a sampling rate of 8.13 Hz (123 ms per sample) | stated |
-| Channel kinds | per channel HbO, HbR, HbT (134 channels) | header row 2 of every NIRS csv of the release (Shimadzu LABNIRS export) | time,flag,mark,OxyHb,DeoxyHb,TotalHb,OxyHb,DeoxyHb,TotalHb | stated |
-| Channel layout | row1 CH<k> labels, row2 time,flag,mark,OxyHb,DeoxyHb,TotalHb x 134 channels; ... | goal300 lane inspection logs R6/logs/g3w2-h8-insp1-gkr7h.log and R6/logs/g3w2-h8-stats2-gkr7h.log (scripts R6/goal300/convert/insp/h8_inspect1.py, h8_stats2.py) | rows 1667-1669 cols 405 nch 134 (200-s files: 1627-1628 rows); mark {0: all rows} in all 123 files | derived-from-data |
-| events | flag codes 2 = first sample, 1088 = repeated-word trial (24 per run), 4160 = ... | goal300 lane inspection logs R6/logs/g3w2-h8-insp1-gkr7h.log and R6/logs/g3w2-h8-stats2-gkr7h.log (scripts R6/goal300/convert/insp/h8_inspect1.py, h8_stats2.... | flag {2: 1, 0: 1637, 1088: 24, 4160: 6} (typical run); paper: 'Each run consisted of five blocks: four repeated blocks (R1 to R4) ... and one novel block (N1 to N4)' with six words per block | derived-from-data |
-
-- Flag: Hemoglobin unit, Channel layout, events not stated by the release or its paper; the value comes from the device specification, a software convention or a test on the data (see Confidence), not from the dataset.
-- Device: files agree: CH1..CH134 in every export; vendor header .mat syschannels 160, logicals 134
-- Wavelengths (nm): vendor header .mat ramdacorrection (40 lasers x 3) holds per-laser values about 777-781 / 809 / 825 (measured laser wavelengths)
-- Sampling frequency (Hz): time column step 0.1230 s, min = max, in all 123 files; 1/0.123 = 8.1301 Hz
-
-## Known issues
-
-- Trigger codes 1088 / 4160 are mapped to repeated_word / novel_word from their counts per run (24 and 6) and the paper's design; the release does not define them.
-- S04, S05, S06: an extra 200-s recording (task repeatextra) not described in the paper.
-- Many channels hold values pinned or repeated over several samples and magnitudes up to about 17 (saturated or poor-contact channels; median |HbO| per file 0.007-0.086); converted as exported.
-- HbT is kept in a second SNIRF data block (/nirs/data2); MNE-Python reads HbO/HbR only.
-
-## Optode positions
-
-- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
-
-## Events
-
-- 4078 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- Events come from column 2 ('flag') of the NIRS csv exports (onsets only, durations n/a). Codes: 2 at the first sample of every file (trial_type recording_start); 1088, 24 per task run (trial_type repeated_word); 4160, 6 per task run (trial_type novel_word). The release does not define the codes; the mapping is derived from the counts and the paper's design (2.2 Experimental Design: 'Each run consisted of five blocks: four repeated blocks (R1 to R4) that reappeared across all four runs, and one novel block (N1 to N4) unique to that run', six words per block, i.e. 24 repeated-word and 6 novel-word trials per run). Each mark is one trial (fixation 500 ms, word 2 s, jittered ISI 0.5-1 s); the release does not say whether the mark is at fixation or word onset. Five runs have 23 instead of 24 code-1088 marks (S02 Repeat02_202401_130333, S05 Repeat_S05_202402_114835, S09 Repeat09_202402_161028 and _161503, S26 repeat_s26_202502_135404: one mark missing). Behaviour (responses, RT) is in RTdata.mat of the release (not converted).
-
-## Known gaps
-
-- licence: the OSF project (osf.io/gkr7h, title 'HHH') has no licence attached (OSF API node_license null, checked November 2026); this copy is CC-BY-4.0 by explicit permission of the first and corresponding author, Jinglei Ren (2026-11-26).
-- access: the OSF project is private; the authors share it through the view-only link printed in the article ('Code and Data Availability: All data (raw and processed EEG, fNIRS, behavioral) and analysis code are publicly available on the Open Science Framework at https://osf.io/gkr7h/overview (OSF view-only link withheld; see the data availability statement of the paper)'); that statement is the basis of this copy.
-- trigger codes are not defined by the release (mapping derived from counts and the paper's design, see Events).
-- no source/detector pairs (channel k = k-th triplet); optode positions not converted; EEG and behaviour not converted.
-- S04, S05 and S06 each have one extra 200-s export (the first file of the folder, before the four task runs) with 120 code-1088 marks and no 4160 marks; the paper does not describe it; converted with task label repeatextra.
-
-## Source data, code and quality checks (version 1.0.1)
-
-- sourcedata/osf_gkr7h/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check FLAG (hbo: declared unit implies median SD 216 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 205 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); hbr: declared unit implies median SD 195 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout CONSISTENT, 11 outlier recordings.
-
-## Paper and verification
-
-- Paper: Jinglei Ren (first author) (2026). Multiscale neural signatures of long-lag repetition learning: a simultaneous fNIRS–EEG study. Neurophotonics. https://doi.org/10.1117/1.nph.13.4.045001
-- Association with this dataset: confirmed (data statement: all data and code on OSF gkr7h (view-only link) / deposit ReferencesAndLinks https://osf.io/gkr7h/ (OSF view-only link withheld; see the data availability statement of the paper) and https://doi.org/10. [...]; N: 30 adults / deposit 30 sub-* folders, 123 snirf; task: four runs of a semantic decision task with repeated and novel words (long-lag repetition) / deposit TaskName repeat; device: Shimadzu LABNIRS, 134 channels, 780/805/830 nm, 8.13 Hz / deposit Shimadzu LABNIRS; SamplingFrequency 8.13008; 134 pairs; atlas wl 780/805/830; authors: Jinglei Ren (first author), Hirsch/Pugh labs / deposit Authors: Ren, Noah, Zhang, Gracco, Joanisse, Bajracharya, Rueckl, Buchweitz, Koirala, Hirsch, Pu [...]).
-- Checked against this deposit at commit aab548c9d6a8 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Agrees (5): device.make (Shimadzu); device.model (LABNIRS); device.sampling_rate_hz (8.13); placement.n_channels (134); participants.n (30).
-- Filled in from the paper (1): EthicsApprovals = This study was approved by the Institutional Review Board of Yale University. in dataset_description.json (doi:10.1117/1.nph.13.4.045001, back > Ethics Approval, paragraph 75).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (8): device.wavelengths_nm (780, 805, 830); device.short_separation (no); placement.holder (cap); placement.anchors_10_20 (Cz, nasion, inion); placement.regions (left inferior frontal gyrus, left superior temporal gyrus, left ventral occipito [...]); placement.digitized (yes); placement.digitizer (Structure Sensor 3D scanner (Structure.io); NIRS-SPM registration to MNI); participants.population (adults).
-- Disagrees (0): nothing.
-- Ethics (paper): "This study was approved by the Institutional Review Board of Yale University." (doi:10.1117/1.nph.13.4.045001, back > Ethics Approval, paragraph 75); consent: "Written informed consent was obtained from all participants prior to participation.".
-## SNIRF container notes
-- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
-- All 123 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
+- The recordings carry no optode positions: coordinates are `n/a` in the optodes files and NaN in the SNIRF files.
+- The exports do not list source-detector pairs. Source and detector numbers here are the channel number (channel k is `S<k>_D<k>`), not real optode identities.
+- Many channels have constant or repeated values, or values up to about 17, which suggests saturated or poorly coupled channels. They are kept as exported, and `status` in the channels files does not flag them.
+- HbT is stored in a second SNIRF data block. MNE-Python reads only HbO and HbR.

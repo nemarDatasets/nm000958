@@ -45,8 +45,8 @@ import zipfile
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
-R5 = '/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103'
-R6 = '/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104'
+R5 = '/path/to/workspace/fnirs500-20261103'
+R6 = '/path/to/workspace/fnirs-bids-20261104'
 CENSUS = f'{R5}/census/fnirs_datasets_papers.csv'
 RECDIR = f'{R5}/census/measure3/rec'
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -651,7 +651,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
         annex_rows.append((f'sourcedata/paper/{paper["pdf"]}', pdf, annex_key(sha, size, paper['pdf']), size, sha, md5))
         with open(os.path.join(stage, 'annex.tsv'), 'a') as fh:
             fh.write('\t'.join(map(str, annex_rows[-1])) + '\n')
-        wfile(files_dir, 'sourcedata/paper/LICENSE.txt', open(os.path.join(pdir, 'LICENSE.txt')).read())
+        wfile(files_dir, 'paper licence note', open(os.path.join(pdir, 'LICENSE.txt')).read())
     rep['paper'] = {k: paper.get(k) for k in ('decision', 'paper_doi', 'confidence', 'licence', 'licences_seen', 'pdf', 'non_commercial', 'title', 'journal', 'year')}
     # ---- sourcedata README
     url = row.get('url') or ''

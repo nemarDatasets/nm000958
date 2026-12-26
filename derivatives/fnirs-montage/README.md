@@ -16,6 +16,6 @@ fsaverage MRI (FreeSurfer surface RAS) coordinates in millimetres. fsaverage's t
 
 ## This dataset
 
-- Text files read: 3 (sourcedata/paper/10.1117_1.nph.13.4.045001.txt, sourcedata/paper/LICENSE.txt, README); unread: 0.
+- Text files read: 3 (paper text (doi:10.1117/1.nph.13.4.045001), paper licence note, README); unread: 0.
 - Evidence rows: 4 ({'label:probe-region': 4}); distinct 10-05 names: Cz.
 - Explicitly numbered optodes: 0 sources, 0 detectors.

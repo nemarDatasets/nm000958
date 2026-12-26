@@ -1,62 +1,56 @@
-1.0.13 2026-12-02
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-  - Enrichment: Name 'Whole-head fNIRS, EEG and eye tracking during long-lag repetition learning of words in adults' -> author title.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Enrichment: removed 4 doc/image files.
-  - Enrichment: removed stale file reference sourcedata/paper/10.1117_1.nph.13.4.045001.pdf from README.
-  - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
+1.0.14	2026-12-26
+  - Name: title of the paper added after the registered title "HHH".
+  - README: rewritten to describe only the files that are present; removed statements about files no longer in the dataset.
+  - README: added the source record, its registered title and access status, and the written permission of the corresponding author for CC-BY-4.0.
+  - README: added the informed consent statement from the paper.
+  - Added the LICENSE file for CC-BY-4.0 and a quality report in derivatives/neuralreport.
+  - dataset_description.json: canonical source URL and source version added.
+  - Sidecars and code: removed acquisition timestamps contained in source file names, and local file paths; removed the FactsProvenance block (the README gives these facts and their sources).
+  - Event sidecars: described each trial_type value.
+  - No signal value, event or channel was changed.
 
-1.0.12 2026-11-28
-  - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
-  - No data value was changed; README and *_nirs.json sidecars document the above.
-1.0.11
-  - README: removed a stale 'private copy … ask the authors before any reuse' note; the CC-BY-4.0 licence of this copy rests on the written permission of Jinglei Ren (2026-11-26), as stated elsewhere in the README; no data file changed.
+1.0.13	2026-12-02
+  - Name changed to the title registered by the authors.
+  - Removed 4 document and image files.
+  - On 2026-12-25 a NEMAR administrator removed the original source files; no recording, channel or event file changed.
 
-1.0.10 2026-11-28
-  - DatasetType set to derivative: the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. GeneratedBy now states what the source says about how the values were produced; README section 'Dataset type: derivative' added. No data file changed.
-1.0.9 2026-11-26
-  - Updated License to CC-BY-4.0 following explicit publication permission granted by first/corresponding author Jinglei Ren (2026-11-26, CC support@nemar.org).
-  - Removed trailing citation slug '(Ren et al. 2026)' from Name and synchronized .nemar/metadata.json title and license.
-  - Removed private-copy banners from README, dataset_description.json GeneratedBy, and sourcedata/LICENCE-source.txt.
-  - Added standard NEMAR GitHub Actions workflows (bids-validation.yml, pr-merge.yml, version-check.yml).
+1.0.12	2026-11-28
+  - SNIRF files: unknown optode positions stored as NaN instead of placeholder zeros; no data value changed.
 
-1.0.8
-  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+1.0.11	2026-11-28
+  - README: removed an outdated note about reuse.
 
-1.0.7
-  - Removed an OSF view-only access key from 5 text files; the OSF project address is kept (no access keys in deposits); the copy of the published paper is kept verbatim
-  - Removed truncated fragments of an OSF view-only access key from 3 text files (no access keys in deposits)
+1.0.10	2026-11-28
+  - DatasetType set to derivative, because the source holds haemoglobin concentration changes.
 
-1.0.6
-  - Name changed to "Whole-head fNIRS, EEG and eye tracking during long-lag repetition learning of words in adults (Ren et al. 2026)" (was "Whole-head fNIRS during long-lag repetition learning of words, simultaneous with EEG (Ren et al. 2026)"); README title updated to match
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
-  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+1.0.9	2026-11-26
+  - License set to CC-BY-4.0 after written permission from the corresponding author.
+  - Added the validation workflows.
 
-1.0.5
-  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+1.0.8	2026-11-17
+  - README: removed an outdated note about the original files.
 
-1.0.4
-  - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
-  - derivatives/fnirs-montage/: fNIRS montage derivative added (6 text file(s), checked against its MANIFEST.sha256 and the montage QA).
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
+1.0.7	2026-11-14
+  - Removed an OSF view-only access key from text files.
 
-1.0.3
-  - Track 2 enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
-  - dataset_description.json: Funding added (2 entries), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1117/1.nph.13.4.045001).
+1.0.6	2026-11-14
+  - Name and README title updated; conversion code link corrected; paper DOI added to the README.
 
-1.0.2
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit aab548c9d6a8; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
-  - sourcedata/paper/ added: 10.1117_1.nph.13.4.045001.pdf, 10.1117_1.nph.13.4.045001.txt, LICENSE.txt (CC-BY).
-  - dataset_description.json: EthicsApprovals added (only fields that were missing).
-  - code/facts.json: facts from the paper/report appended with their provenance.
+1.0.5	2026-11-13
+  - Paper comparison notes: wording changed; no fact changed.
 
-1.0.1
-  - sourcedata/ added: the original release files exactly as downloaded (5 files, 3,977,307,452 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
-  - code/ added: converter snapshot 90428e4cf8, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - code/qc/ added: unit check FLAG (hbo: declared unit implies median SD 216 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 205 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); hbr: declared unit implies median SD 195 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout CONSISTENT, 11 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
+1.0.4	2026-11-11
+  - Added optode placement statements from the paper in derivatives/fnirs-montage.
 
-1.0.0
-  - Initial private NEMAR copy.
+1.0.3	2026-11-10
+  - dataset_description.json: Funding added from the Crossref record of the paper.
+
+1.0.2	2026-11-09
+  - dataset_description.json: EthicsApprovals added from the paper.
+  - Added a comparison of the dataset with the paper in code/paper_match.
+
+1.0.1	2026-11-06
+  - Added conversion, processing and quality-check code in code/.
+
+1.0.0	2026-11-06
+  - Initial NEMAR version.

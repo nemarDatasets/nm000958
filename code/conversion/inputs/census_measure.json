@@ -1,12 +1,12 @@
 {
  "cid": "osf:gkr7h",
  "code": "census-2026-11-04c",
- "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/raw/osf_gkr7h",
+ "target_dir": "/path/to/workspace/fnirs-bids-20261104/raw/osf_gkr7h",
  "time": "2026-11-06T13:13:27Z",
  "recordings": [
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S05/Repeat_S05_20240202_114835.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S05/Repeat_S05_[datetime].csv",
    "size": 6404711,
    "n_samples": 1670,
    "fs": 8.1301,
@@ -17,7 +17,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S05/Repeat_S05_20240202_115848.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S05/Repeat_S05_[datetime].csv",
    "size": 6428955,
    "n_samples": 1680,
    "fs": 8.1301,
@@ -28,7 +28,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S05/Repeat_S05_20240202_114005_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S05/Repeat_S05_[datetime]_filter.mat",
    "size": 4979189,
    "n_samples": 1628,
    "fs": null,
@@ -39,7 +39,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S05/Repeat_S05_20240202_114005.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S05/Repeat_S05_[datetime].csv",
    "size": 6191840,
    "n_samples": 1632,
    "fs": 8.1301,
@@ -50,7 +50,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S05/Repeat_S05_20240202_120342_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S05/Repeat_S05_[datetime]_filter.mat",
    "size": 5065495,
    "n_samples": 1668,
    "fs": null,
@@ -61,7 +61,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S05/Repeat_S05_20240202_115359_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S05/Repeat_S05_[datetime]_filter.mat",
    "size": 5078973,
    "n_samples": 1668,
    "fs": null,
@@ -72,7 +72,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S05/Repeat_S05_20240202_115359.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S05/Repeat_S05_[datetime].csv",
    "size": 6339493,
    "n_samples": 1654,
    "fs": 8.1301,
@@ -83,7 +83,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S05/Repeat_S05_20240202_115848_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S05/Repeat_S05_[datetime]_filter.mat",
    "size": 5052319,
    "n_samples": 1667,
    "fs": null,
@@ -94,7 +94,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S05/Repeat_S05_20240202_114835_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S05/Repeat_S05_[datetime]_filter.mat",
    "size": 5070235,
    "n_samples": 1668,
    "fs": null,
@@ -105,7 +105,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S05/Repeat_S05_20240202_120342.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S05/Repeat_S05_[datetime].csv",
    "size": 6352898,
    "n_samples": 1651,
    "fs": 8.1301,
@@ -116,7 +116,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S02/Repeat02_20240111_125350.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S02/Repeat02_[datetime].csv",
    "size": 6379240,
    "n_samples": 1678,
    "fs": 8.1301,
@@ -127,7 +127,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S02/Repeat02_20240111_125858.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S02/Repeat02_[datetime].csv",
    "size": 6473296,
    "n_samples": 1675,
    "fs": 8.1301,
@@ -138,7 +138,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S02/Repeat02_20240111_124118_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S02/Repeat02_[datetime]_filter.mat",
    "size": 5078564,
    "n_samples": 1668,
    "fs": null,
@@ -149,7 +149,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S02/Repeat02_20240111_130333.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S02/Repeat02_[datetime].csv",
    "size": 6399018,
    "n_samples": 1675,
    "fs": 8.1301,
@@ -160,7 +160,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S02/Repeat02_20240111_130333_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S02/Repeat02_[datetime]_filter.mat",
    "size": 5083862,
    "n_samples": 1667,
    "fs": null,
@@ -171,7 +171,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S02/Repeat02_20240111_125858_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S02/Repeat02_[datetime]_filter.mat",
    "size": 5071553,
    "n_samples": 1668,
    "fs": null,
@@ -182,7 +182,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S02/Repeat02_20240111_125350_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S02/Repeat02_[datetime]_filter.mat",
    "size": 5056824,
    "n_samples": 1667,
    "fs": null,
@@ -193,7 +193,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S02/Repeat02_20240111_124118.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S02/Repeat02_[datetime].csv",
    "size": 6402282,
    "n_samples": 1686,
    "fs": 8.1301,
@@ -204,7 +204,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S03/Repeat03_20240119_115445.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S03/Repeat03_[datetime].csv",
    "size": 6406967,
    "n_samples": 1669,
    "fs": 8.1301,
@@ -215,7 +215,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S03/Repeat03_20240119_114915_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S03/Repeat03_[datetime]_filter.mat",
    "size": 5063410,
    "n_samples": 1668,
    "fs": null,
@@ -226,7 +226,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S03/Repeat03_20240119_115919_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S03/Repeat03_[datetime]_filter.mat",
    "size": 5072028,
    "n_samples": 1668,
    "fs": null,
@@ -237,7 +237,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S03/Repeat03_20240119_113931_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S03/Repeat03_[datetime]_filter.mat",
    "size": 5058267,
    "n_samples": 1668,
    "fs": null,
@@ -248,7 +248,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S03/Repeat03_20240119_114915.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S03/Repeat03_[datetime].csv",
    "size": 6383534,
    "n_samples": 1667,
    "fs": 8.1301,
@@ -259,7 +259,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S03/Repeat03_20240119_113931.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S03/Repeat03_[datetime].csv",
    "size": 6414177,
    "n_samples": 1669,
    "fs": 8.1301,
@@ -270,7 +270,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S03/Repeat03_20240119_115445_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S03/Repeat03_[datetime]_filter.mat",
    "size": 5066667,
    "n_samples": 1668,
    "fs": null,
@@ -281,7 +281,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S03/Repeat03_20240119_115919.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S03/Repeat03_[datetime].csv",
    "size": 6374126,
    "n_samples": 1669,
    "fs": 8.1301,
@@ -292,7 +292,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S04/Repeat_S04_20240131_124202.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S04/Repeat_S04_[datetime].csv",
    "size": 6367170,
    "n_samples": 1666,
    "fs": 8.1301,
@@ -303,7 +303,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S04/Repeat_S04_20240131_123055_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S04/Repeat_S04_[datetime]_filter.mat",
    "size": 4956873,
    "n_samples": 1628,
    "fs": null,
@@ -314,7 +314,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S04/Repeat_S04_20240131_125630.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S04/Repeat_S04_[datetime].csv",
    "size": 6336888,
    "n_samples": 1665,
    "fs": 8.1301,
@@ -325,7 +325,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S04/Repeat_S04_20240131_123055.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S04/Repeat_S04_[datetime].csv",
    "size": 6257503,
    "n_samples": 1633,
    "fs": 8.1301,
@@ -336,7 +336,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S04/Repeat_S04_20240131_124641_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S04/Repeat_S04_[datetime]_filter.mat",
    "size": 5037112,
    "n_samples": 1667,
    "fs": null,
@@ -347,7 +347,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S04/Repeat_S04_20240131_125200_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S04/Repeat_S04_[datetime]_filter.mat",
    "size": 5047535,
    "n_samples": 1668,
    "fs": null,
@@ -358,7 +358,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S04/Repeat_S04_20240131_125200.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S04/Repeat_S04_[datetime].csv",
    "size": 6359748,
    "n_samples": 1676,
    "fs": 8.1301,
@@ -369,7 +369,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S04/Repeat_S04_20240131_124641.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S04/Repeat_S04_[datetime].csv",
    "size": 6350853,
    "n_samples": 1668,
    "fs": 8.1301,
@@ -380,7 +380,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S04/Repeat_S04_20240131_125630_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S04/Repeat_S04_[datetime]_filter.mat",
    "size": 5043989,
    "n_samples": 1668,
    "fs": null,
@@ -391,7 +391,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S04/Repeat_S04_20240131_124202_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S04/Repeat_S04_[datetime]_filter.mat",
    "size": 5052846,
    "n_samples": 1668,
    "fs": null,
@@ -402,7 +402,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S26/repeat_s26_20250218_133958.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S26/repeat_s26_[datetime].csv",
    "size": 6400245,
    "n_samples": 1681,
    "fs": 8.1301,
@@ -413,7 +413,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S26/repeat_s26_20250218_133958_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S26/repeat_s26_[datetime]_filter.mat",
    "size": 5108728,
    "n_samples": 1668,
    "fs": null,
@@ -424,7 +424,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S26/repeat_s26_20250218_135404_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S26/repeat_s26_[datetime]_filter.mat",
    "size": 5108047,
    "n_samples": 1668,
    "fs": null,
@@ -435,7 +435,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S26/repeat_s26_20250218_134449_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S26/repeat_s26_[datetime]_filter.mat",
    "size": 5111159,
    "n_samples": 1668,
    "fs": null,
@@ -446,7 +446,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S26/repeat_s26_20250218_134449.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S26/repeat_s26_[datetime].csv",
    "size": 6245223,
    "n_samples": 1668,
    "fs": 8.1301,
@@ -457,7 +457,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S26/repeat_s26_20250218_134909.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S26/repeat_s26_[datetime].csv",
    "size": 6547715,
    "n_samples": 1666,
    "fs": 8.1301,
@@ -468,7 +468,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S26/repeat_s26_20250218_135404.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S26/repeat_s26_[datetime].csv",
    "size": 6569042,
    "n_samples": 1668,
    "fs": 8.1301,
@@ -479,7 +479,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S26/repeat_s26_20250218_134909_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S26/repeat_s26_[datetime]_filter.mat",
    "size": 5114655,
    "n_samples": 1668,
    "fs": null,
@@ -490,7 +490,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S19/Repeat_S19_20240926_121040.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S19/Repeat_S19_[datetime].csv",
    "size": 6422693,
    "n_samples": 1674,
    "fs": 8.1301,
@@ -501,7 +501,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S19/Repeat_S19_20240926_120558.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S19/Repeat_S19_[datetime].csv",
    "size": 6354890,
    "n_samples": 1665,
    "fs": 8.1301,
@@ -512,7 +512,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S19/Repeat_S19_20240926_120136_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S19/Repeat_S19_[datetime]_filter.mat",
    "size": 5080463,
    "n_samples": 1667,
    "fs": null,
@@ -523,7 +523,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S19/Repeat_S19_20240926_115501_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S19/Repeat_S19_[datetime]_filter.mat",
    "size": 5083888,
    "n_samples": 1668,
    "fs": null,
@@ -534,7 +534,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S19/Repeat_S19_20240926_120558_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S19/Repeat_S19_[datetime]_filter.mat",
    "size": 5095331,
    "n_samples": 1667,
    "fs": null,
@@ -545,7 +545,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S19/Repeat_S19_20240926_120136.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S19/Repeat_S19_[datetime].csv",
    "size": 6379316,
    "n_samples": 1665,
    "fs": 8.1301,
@@ -556,7 +556,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S19/Repeat_S19_20240926_121040_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S19/Repeat_S19_[datetime]_filter.mat",
    "size": 5082665,
    "n_samples": 1667,
    "fs": null,
@@ -567,7 +567,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S19/Repeat_S19_20240926_115501.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S19/Repeat_S19_[datetime].csv",
    "size": 6411983,
    "n_samples": 1670,
    "fs": 8.1301,
@@ -578,7 +578,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S21/Repeat_s21_20241031_152133_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S21/Repeat_s21_[datetime]_filter.mat",
    "size": 5091222,
    "n_samples": 1668,
    "fs": null,
@@ -589,7 +589,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S21/Repeat_s21_20241031_151651_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S21/Repeat_s21_[datetime]_filter.mat",
    "size": 5095808,
    "n_samples": 1668,
    "fs": null,
@@ -600,7 +600,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S21/Repeat_s21_20241031_152133.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S21/Repeat_s21_[datetime].csv",
    "size": 6359130,
    "n_samples": 1666,
    "fs": 8.1301,
@@ -611,7 +611,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S21/Repeat_s21_20241031_152608.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S21/Repeat_s21_[datetime].csv",
    "size": 6416707,
    "n_samples": 1666,
    "fs": 8.1301,
@@ -622,7 +622,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S21/Repeat_s21_20241031_151225_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S21/Repeat_s21_[datetime]_filter.mat",
    "size": 5096162,
    "n_samples": 1667,
    "fs": null,
@@ -633,7 +633,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S21/Repeat_s21_20241031_151651.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S21/Repeat_s21_[datetime].csv",
    "size": 6428001,
    "n_samples": 1668,
    "fs": 8.1301,
@@ -644,7 +644,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S21/Repeat_s21_20241031_152608_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S21/Repeat_s21_[datetime]_filter.mat",
    "size": 5092989,
    "n_samples": 1668,
    "fs": null,
@@ -655,7 +655,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S21/Repeat_s21_20241031_151225.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S21/Repeat_s21_[datetime].csv",
    "size": 6395100,
    "n_samples": 1671,
    "fs": 8.1301,
@@ -666,7 +666,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S17/RepeatS17_20240919_124402_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S17/RepeatS17_[datetime]_filter.mat",
    "size": 5079535,
    "n_samples": 1667,
    "fs": null,
@@ -677,7 +677,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S17/RepeatS17_20240919_125302.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S17/RepeatS17_[datetime].csv",
    "size": 6345804,
    "n_samples": 1667,
    "fs": 8.1301,
@@ -688,7 +688,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S17/RepeatS17_20240919_124839.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S17/RepeatS17_[datetime].csv",
    "size": 6311596,
    "n_samples": 1666,
    "fs": 8.1301,
@@ -699,7 +699,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S17/RepeatS17_20240919_123141.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S17/RepeatS17_[datetime].csv",
    "size": 6441281,
    "n_samples": 1667,
    "fs": 8.1301,
@@ -710,7 +710,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S17/RepeatS17_20240919_124402.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S17/RepeatS17_[datetime].csv",
    "size": 6425157,
    "n_samples": 1664,
    "fs": 8.1301,
@@ -721,7 +721,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S17/RepeatS17_20240919_123141_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S17/RepeatS17_[datetime]_filter.mat",
    "size": 5069390,
    "n_samples": 1668,
    "fs": null,
@@ -732,7 +732,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S17/RepeatS17_20240919_124839_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S17/RepeatS17_[datetime]_filter.mat",
    "size": 5086539,
    "n_samples": 1668,
    "fs": null,
@@ -743,7 +743,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S17/RepeatS17_20240919_125302_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S17/RepeatS17_[datetime]_filter.mat",
    "size": 5098250,
    "n_samples": 1668,
    "fs": null,
@@ -754,7 +754,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S28/Repeat_s28_20250313_134938_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S28/Repeat_s28_[datetime]_filter.mat",
    "size": 5057159,
    "n_samples": 1668,
    "fs": null,
@@ -765,7 +765,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S28/Repeat_s28_20250313_134938.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S28/Repeat_s28_[datetime].csv",
    "size": 6374041,
    "n_samples": 1667,
    "fs": 8.1301,
@@ -776,7 +776,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S28/Repeat_s28_20250313_134102_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S28/Repeat_s28_[datetime]_filter.mat",
    "size": 5052206,
    "n_samples": 1668,
    "fs": null,
@@ -787,7 +787,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S28/Repeat_s28_20250313_135337.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S28/Repeat_s28_[datetime].csv",
    "size": 6393962,
    "n_samples": 1666,
    "fs": 8.1301,
@@ -798,7 +798,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S28/Repeat_s28_20250313_135337_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S28/Repeat_s28_[datetime]_filter.mat",
    "size": 5052746,
    "n_samples": 1668,
    "fs": null,
@@ -809,7 +809,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S28/Repeat_s28_20250313_134539.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S28/Repeat_s28_[datetime].csv",
    "size": 6404173,
    "n_samples": 1664,
    "fs": 8.1301,
@@ -820,7 +820,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S28/Repeat_s28_20250313_134539_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S28/Repeat_s28_[datetime]_filter.mat",
    "size": 5062268,
    "n_samples": 1668,
    "fs": null,
@@ -831,7 +831,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S28/Repeat_s28_20250313_134102.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S28/Repeat_s28_[datetime].csv",
    "size": 6401259,
    "n_samples": 1676,
    "fs": 8.1301,
@@ -842,7 +842,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S10/Repeat10_20240227_115343_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S10/Repeat10_[datetime]_filter.mat",
    "size": 5102149,
    "n_samples": 1667,
    "fs": null,
@@ -853,7 +853,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S10/Repeat10_20240227_115343.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S10/Repeat10_[datetime].csv",
    "size": 6349703,
    "n_samples": 1661,
    "fs": 8.1301,
@@ -864,7 +864,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S10/Repeat10_20240227_114846.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S10/Repeat10_[datetime].csv",
    "size": 6394074,
    "n_samples": 1663,
    "fs": 8.1301,
@@ -875,7 +875,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S10/Repeat10_20240227_115827_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S10/Repeat10_[datetime]_filter.mat",
    "size": 5101062,
    "n_samples": 1667,
    "fs": null,
@@ -886,7 +886,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S10/Repeat10_20240227_114846_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S10/Repeat10_[datetime]_filter.mat",
    "size": 5098540,
    "n_samples": 1668,
    "fs": null,
@@ -897,7 +897,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S10/Repeat10_20240227_115827.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S10/Repeat10_[datetime].csv",
    "size": 6357198,
    "n_samples": 1656,
    "fs": 8.1301,
@@ -908,7 +908,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S10/Repeat10_20240227_114330.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S10/Repeat10_[datetime].csv",
    "size": 6419814,
    "n_samples": 1656,
    "fs": 8.1301,
@@ -919,7 +919,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S10/Repeat10_20240227_114330_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S10/Repeat10_[datetime]_filter.mat",
    "size": 5105382,
    "n_samples": 1668,
    "fs": null,
@@ -930,7 +930,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S11/Repeat_s11_20240313_113650.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S11/Repeat_s11_[datetime].csv",
    "size": 6376466,
    "n_samples": 1664,
    "fs": 8.1301,
@@ -941,7 +941,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S11/Repeat_s11_20240313_115150.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S11/Repeat_s11_[datetime].csv",
    "size": 6420811,
    "n_samples": 1669,
    "fs": 8.1301,
@@ -952,7 +952,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S11/Repeat_s11_20240313_114714_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S11/Repeat_s11_[datetime]_filter.mat",
    "size": 5069841,
    "n_samples": 1668,
    "fs": null,
@@ -963,7 +963,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S11/Repeat_s11_20240313_113650_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S11/Repeat_s11_[datetime]_filter.mat",
    "size": 5068509,
    "n_samples": 1668,
    "fs": null,
@@ -974,7 +974,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S11/Repeat_s11_20240313_114714.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S11/Repeat_s11_[datetime].csv",
    "size": 6386824,
    "n_samples": 1666,
    "fs": 8.1301,
@@ -985,7 +985,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S11/Repeat_s11_20240313_114215.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S11/Repeat_s11_[datetime].csv",
    "size": 6418820,
    "n_samples": 1667,
    "fs": 8.1301,
@@ -996,7 +996,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S11/Repeat_s11_20240313_114215_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S11/Repeat_s11_[datetime]_filter.mat",
    "size": 5070896,
    "n_samples": 1668,
    "fs": null,
@@ -1007,7 +1007,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S11/Repeat_s11_20240313_115150_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S11/Repeat_s11_[datetime]_filter.mat",
    "size": 5069379,
    "n_samples": 1668,
    "fs": null,
@@ -1018,7 +1018,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S16/Repeat_s16_20240612_122348.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S16/Repeat_s16_[datetime].csv",
    "size": 6524194,
    "n_samples": 1668,
    "fs": 8.1301,
@@ -1029,7 +1029,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S16/Repeat_s16_20240612_123411_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S16/Repeat_s16_[datetime]_filter.mat",
    "size": 5087639,
    "n_samples": 1668,
    "fs": null,
@@ -1040,7 +1040,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S16/Repeat_s16_20240612_123411.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S16/Repeat_s16_[datetime].csv",
    "size": 6394179,
    "n_samples": 1655,
    "fs": 8.1301,
@@ -1051,7 +1051,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S16/Repeat_s16_20240612_122959_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S16/Repeat_s16_[datetime]_filter.mat",
    "size": 5088681,
    "n_samples": 1667,
    "fs": null,
@@ -1062,7 +1062,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S16/Repeat_s16_20240612_122959.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S16/Repeat_s16_[datetime].csv",
    "size": 6539634,
    "n_samples": 1666,
    "fs": 8.1301,
@@ -1073,7 +1073,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S16/Repeat_s16_20240612_123844.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S16/Repeat_s16_[datetime].csv",
    "size": 6310024,
    "n_samples": 1665,
    "fs": 8.1301,
@@ -1084,7 +1084,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S16/Repeat_s16_20240612_123844_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S16/Repeat_s16_[datetime]_filter.mat",
    "size": 5108422,
    "n_samples": 1667,
    "fs": null,
@@ -1095,7 +1095,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S16/Repeat_s16_20240612_122348_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S16/Repeat_s16_[datetime]_filter.mat",
    "size": 5086528,
    "n_samples": 1667,
    "fs": null,
@@ -1106,7 +1106,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S29/Repeat29_20250409_133924_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S29/Repeat29_[datetime]_filter.mat",
    "size": 5117199,
    "n_samples": 1668,
    "fs": null,
@@ -1117,7 +1117,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S29/Repeat29_20250409_133924.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S29/Repeat29_[datetime].csv",
    "size": 6391536,
    "n_samples": 1662,
    "fs": 8.1301,
@@ -1128,7 +1128,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S29/Repeat29_20250409_134443.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S29/Repeat29_[datetime].csv",
    "size": 6372872,
    "n_samples": 1666,
    "fs": 8.1301,
@@ -1139,7 +1139,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S29/Repeat29_20250409_134443_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S29/Repeat29_[datetime]_filter.mat",
    "size": 5102358,
    "n_samples": 1668,
    "fs": null,
@@ -1150,7 +1150,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S29/Repeat29_20250409_134926_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S29/Repeat29_[datetime]_filter.mat",
    "size": 5103518,
    "n_samples": 1668,
    "fs": null,
@@ -1161,7 +1161,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S29/Repeat29_20250409_134926.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S29/Repeat29_[datetime].csv",
    "size": 6490555,
    "n_samples": 1667,
    "fs": 8.1301,
@@ -1172,7 +1172,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S29/Repeat29_20250409_135419.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S29/Repeat29_[datetime].csv",
    "size": 6309417,
    "n_samples": 1671,
    "fs": 8.1301,
@@ -1183,7 +1183,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S29/Repeat29_20250409_135419_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S29/Repeat29_[datetime]_filter.mat",
    "size": 5113166,
    "n_samples": 1668,
    "fs": null,
@@ -1194,7 +1194,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S20/Repeat_s20_20241029_115413.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S20/Repeat_s20_[datetime].csv",
    "size": 6445839,
    "n_samples": 1674,
    "fs": 8.1301,
@@ -1205,7 +1205,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S20/Repeat_s20_20241029_115413_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S20/Repeat_s20_[datetime]_filter.mat",
    "size": 5093315,
    "n_samples": 1667,
    "fs": null,
@@ -1216,7 +1216,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S20/Repeat_s20_20241029_120344.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S20/Repeat_s20_[datetime].csv",
    "size": 6398027,
    "n_samples": 1673,
    "fs": 8.1301,
@@ -1227,7 +1227,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S20/Repeat_s20_20241029_114826.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S20/Repeat_s20_[datetime].csv",
    "size": 6358414,
    "n_samples": 1666,
    "fs": 8.1301,
@@ -1238,7 +1238,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S20/Repeat_s20_20241029_115859_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S20/Repeat_s20_[datetime]_filter.mat",
    "size": 5100834,
    "n_samples": 1667,
    "fs": null,
@@ -1249,7 +1249,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S20/Repeat_s20_20241029_115859.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S20/Repeat_s20_[datetime].csv",
    "size": 6340886,
    "n_samples": 1676,
    "fs": 8.1301,
@@ -1260,7 +1260,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S20/Repeat_s20_20241029_114826_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S20/Repeat_s20_[datetime]_filter.mat",
    "size": 5091891,
    "n_samples": 1667,
    "fs": null,
@@ -1271,7 +1271,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S20/Repeat_s20_20241029_120344_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S20/Repeat_s20_[datetime]_filter.mat",
    "size": 5096871,
    "n_samples": 1667,
    "fs": null,
@@ -1282,7 +1282,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S27/Repeat_s27_20250313_122907.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S27/Repeat_s27_[datetime].csv",
    "size": 6444913,
    "n_samples": 1667,
    "fs": 8.1301,
@@ -1293,7 +1293,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S27/Repeat_s27_20250313_123924.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S27/Repeat_s27_[datetime].csv",
    "size": 6518942,
    "n_samples": 1669,
    "fs": 8.1301,
@@ -1304,7 +1304,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S27/Repeat_s27_20250313_122907_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S27/Repeat_s27_[datetime]_filter.mat",
    "size": 5096545,
    "n_samples": 1668,
    "fs": null,
@@ -1315,7 +1315,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S27/Repeat_s27_20250313_124337.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S27/Repeat_s27_[datetime].csv",
    "size": 6526750,
    "n_samples": 1687,
    "fs": 8.1301,
@@ -1326,7 +1326,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S27/Repeat_s27_20250313_123316.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S27/Repeat_s27_[datetime].csv",
    "size": 6293696,
    "n_samples": 1661,
    "fs": 8.1301,
@@ -1337,7 +1337,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S27/Repeat_s27_20250313_124337_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S27/Repeat_s27_[datetime]_filter.mat",
    "size": 5103751,
    "n_samples": 1668,
    "fs": null,
@@ -1348,7 +1348,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S27/Repeat_s27_20250313_123924_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S27/Repeat_s27_[datetime]_filter.mat",
    "size": 5105161,
    "n_samples": 1668,
    "fs": null,
@@ -1359,7 +1359,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S27/Repeat_s27_20250313_123316_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S27/Repeat_s27_[datetime]_filter.mat",
    "size": 5093775,
    "n_samples": 1667,
    "fs": null,
@@ -1370,7 +1370,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S18/Repeat_S18_20240926_103241_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S18/Repeat_S18_[datetime]_filter.mat",
    "size": 5085318,
    "n_samples": 1668,
    "fs": null,
@@ -1381,7 +1381,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S18/Repeat_S18_20240926_104303.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S18/Repeat_S18_[datetime].csv",
    "size": 6426181,
    "n_samples": 1676,
    "fs": 8.1301,
@@ -1392,7 +1392,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S18/Repeat_S18_20240926_103241.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S18/Repeat_S18_[datetime].csv",
    "size": 6424999,
    "n_samples": 1679,
    "fs": 8.1301,
@@ -1403,7 +1403,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S18/Repeat_S18_20240926_104303_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S18/Repeat_S18_[datetime]_filter.mat",
    "size": 5103426,
    "n_samples": 1668,
    "fs": null,
@@ -1414,7 +1414,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S18/Repeat_S18_20240926_102733.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S18/Repeat_S18_[datetime].csv",
    "size": 6422350,
    "n_samples": 1670,
    "fs": 8.1301,
@@ -1425,7 +1425,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S18/Repeat_S18_20240926_103820_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S18/Repeat_S18_[datetime]_filter.mat",
    "size": 5100587,
    "n_samples": 1668,
    "fs": null,
@@ -1436,7 +1436,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S18/Repeat_S18_20240926_103820.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S18/Repeat_S18_[datetime].csv",
    "size": 6368664,
    "n_samples": 1672,
    "fs": 8.1301,
@@ -1447,7 +1447,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S18/Repeat_S18_20240926_102733_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S18/Repeat_S18_[datetime]_filter.mat",
    "size": 5115621,
    "n_samples": 1667,
    "fs": null,
@@ -1458,7 +1458,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S01/Repeat01_20231219_151532_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S01/Repeat01_[datetime]_filter.mat",
    "size": 5056572,
    "n_samples": 1667,
    "fs": null,
@@ -1469,7 +1469,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S01/Repeat01_20231219_150611_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S01/Repeat01_[datetime]_filter.mat",
    "size": 5070784,
    "n_samples": 1667,
    "fs": null,
@@ -1480,7 +1480,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S01/Repeat01_20231219_152018.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S01/Repeat01_[datetime].csv",
    "size": 6389607,
    "n_samples": 1677,
    "fs": 8.1301,
@@ -1491,7 +1491,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S01/Repeat01_20231219_152018_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S01/Repeat01_[datetime]_filter.mat",
    "size": 5040727,
    "n_samples": 1668,
    "fs": null,
@@ -1502,7 +1502,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S01/Repeat01_20231219_150611.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S01/Repeat01_[datetime].csv",
    "size": 6290267,
    "n_samples": 1663,
    "fs": 8.1301,
@@ -1513,7 +1513,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S01/Repeat01_20231219_151021_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S01/Repeat01_[datetime]_filter.mat",
    "size": 5072916,
    "n_samples": 1668,
    "fs": null,
@@ -1524,7 +1524,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S01/Repeat01_20231219_151532.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S01/Repeat01_[datetime].csv",
    "size": 6458972,
    "n_samples": 1678,
    "fs": 8.1301,
@@ -1535,7 +1535,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S01/Repeat01_20231219_151021.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S01/Repeat01_[datetime].csv",
    "size": 6357588,
    "n_samples": 1676,
    "fs": 8.1301,
@@ -1546,7 +1546,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S06/Repeat06_20240206_114921.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S06/Repeat06_[datetime].csv",
    "size": 6429498,
    "n_samples": 1669,
    "fs": 8.1301,
@@ -1557,7 +1557,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S06/Repeat06_20240206_120528.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S06/Repeat06_[datetime].csv",
    "size": 6412167,
    "n_samples": 1666,
    "fs": 8.1301,
@@ -1568,7 +1568,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S06/Repeat06_20240206_114921_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S06/Repeat06_[datetime]_filter.mat",
    "size": 5071280,
    "n_samples": 1668,
    "fs": null,
@@ -1579,7 +1579,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S06/Repeat06_20240206_114147_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S06/Repeat06_[datetime]_filter.mat",
    "size": 4986467,
    "n_samples": 1627,
    "fs": null,
@@ -1590,7 +1590,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S06/Repeat06_20240206_120021_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S06/Repeat06_[datetime]_filter.mat",
    "size": 5063519,
    "n_samples": 1668,
    "fs": null,
@@ -1601,7 +1601,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S06/Repeat06_20240206_115549.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S06/Repeat06_[datetime].csv",
    "size": 6420679,
    "n_samples": 1668,
    "fs": 8.1301,
@@ -1612,7 +1612,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S06/Repeat06_20240206_115549_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S06/Repeat06_[datetime]_filter.mat",
    "size": 5064787,
    "n_samples": 1668,
    "fs": null,
@@ -1623,7 +1623,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S06/Repeat06_20240206_120528_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S06/Repeat06_[datetime]_filter.mat",
    "size": 5072080,
    "n_samples": 1668,
    "fs": null,
@@ -1634,7 +1634,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S06/Repeat06_20240206_114147.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S06/Repeat06_[datetime].csv",
    "size": 6287446,
    "n_samples": 1631,
    "fs": 8.1301,
@@ -1645,7 +1645,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S06/Repeat06_20240206_120021.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S06/Repeat06_[datetime].csv",
    "size": 6396730,
    "n_samples": 1674,
    "fs": 8.1301,
@@ -1656,7 +1656,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S30/Repeat_s30_20250417_143741_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S30/Repeat_s30_[datetime]_filter.mat",
    "size": 5093582,
    "n_samples": 1668,
    "fs": null,
@@ -1667,7 +1667,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S30/Repeat_s30_20250417_144807.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S30/Repeat_s30_[datetime].csv",
    "size": 6315828,
    "n_samples": 1658,
    "fs": 8.1301,
@@ -1678,7 +1678,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S30/Repeat_s30_20250417_145257_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S30/Repeat_s30_[datetime]_filter.mat",
    "size": 5079885,
    "n_samples": 1668,
    "fs": null,
@@ -1689,7 +1689,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S30/Repeat_s30_20250417_143741.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S30/Repeat_s30_[datetime].csv",
    "size": 6426241,
    "n_samples": 1676,
    "fs": 8.1301,
@@ -1700,7 +1700,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S30/Repeat_s30_20250417_145257.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S30/Repeat_s30_[datetime].csv",
    "size": 6432263,
    "n_samples": 1667,
    "fs": 8.1301,
@@ -1711,7 +1711,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S30/Repeat_s30_20250417_144807_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S30/Repeat_s30_[datetime]_filter.mat",
    "size": 5099176,
    "n_samples": 1667,
    "fs": null,
@@ -1722,7 +1722,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S30/Repeat_s30_20250417_144300_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S30/Repeat_s30_[datetime]_filter.mat",
    "size": 5089952,
    "n_samples": 1668,
    "fs": null,
@@ -1733,7 +1733,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S30/Repeat_s30_20250417_144300.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S30/Repeat_s30_[datetime].csv",
    "size": 6489982,
    "n_samples": 1663,
    "fs": 8.1301,
@@ -1744,7 +1744,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S08/Repeat08_20240220_121241.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S08/Repeat08_[datetime].csv",
    "size": 6413826,
    "n_samples": 1668,
    "fs": 8.1301,
@@ -1755,7 +1755,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S08/Repeat08_20240220_120319_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S08/Repeat08_[datetime]_filter.mat",
    "size": 5084094,
    "n_samples": 1668,
    "fs": null,
@@ -1766,7 +1766,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S08/Repeat08_20240220_120755_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S08/Repeat08_[datetime]_filter.mat",
    "size": 5106908,
    "n_samples": 1668,
    "fs": null,
@@ -1777,7 +1777,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S08/Repeat08_20240220_121241_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S08/Repeat08_[datetime]_filter.mat",
    "size": 5070477,
    "n_samples": 1667,
    "fs": null,
@@ -1788,7 +1788,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S08/Repeat08_20240220_121701.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S08/Repeat08_[datetime].csv",
    "size": 6351851,
    "n_samples": 1668,
    "fs": 8.1301,
@@ -1799,7 +1799,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S08/Repeat08_20240220_120755.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S08/Repeat08_[datetime].csv",
    "size": 6335166,
    "n_samples": 1662,
    "fs": 8.1301,
@@ -1810,7 +1810,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S08/Repeat08_20240220_121701_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S08/Repeat08_[datetime]_filter.mat",
    "size": 5089559,
    "n_samples": 1668,
    "fs": null,
@@ -1821,7 +1821,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S08/Repeat08_20240220_120319.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S08/Repeat08_[datetime].csv",
    "size": 6433989,
    "n_samples": 1671,
    "fs": 8.1301,
@@ -1832,7 +1832,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S09/Repeat09_20240222_161503_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S09/Repeat09_[datetime]_filter.mat",
    "size": 5092883,
    "n_samples": 1668,
    "fs": null,
@@ -1843,7 +1843,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S09/Repeat09_20240222_161503.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S09/Repeat09_[datetime].csv",
    "size": 6425153,
    "n_samples": 1670,
    "fs": 8.1301,
@@ -1854,7 +1854,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S09/Repeat09_20240222_160030.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S09/Repeat09_[datetime].csv",
    "size": 6388817,
    "n_samples": 1667,
    "fs": 8.1301,
@@ -1865,7 +1865,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S09/Repeat09_20240222_160541.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S09/Repeat09_[datetime].csv",
    "size": 6305452,
    "n_samples": 1660,
    "fs": 8.1301,
@@ -1876,7 +1876,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S09/Repeat09_20240222_160541_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S09/Repeat09_[datetime]_filter.mat",
    "size": 5104715,
    "n_samples": 1668,
    "fs": null,
@@ -1887,7 +1887,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S09/Repeat09_20240222_161028.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S09/Repeat09_[datetime].csv",
    "size": 6439941,
    "n_samples": 1666,
    "fs": 8.1301,
@@ -1898,7 +1898,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S09/Repeat09_20240222_160030_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S09/Repeat09_[datetime]_filter.mat",
    "size": 5111361,
    "n_samples": 1668,
    "fs": null,
@@ -1909,7 +1909,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S09/Repeat09_20240222_161028_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S09/Repeat09_[datetime]_filter.mat",
    "size": 5109349,
    "n_samples": 1668,
    "fs": null,
@@ -1920,7 +1920,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S07/Repeat07_20240212_150130_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S07/Repeat07_[datetime]_filter.mat",
    "size": 5083171,
    "n_samples": 1668,
    "fs": null,
@@ -1931,7 +1931,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S07/Repeat07_20240212_150130.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S07/Repeat07_[datetime].csv",
    "size": 6426723,
    "n_samples": 1670,
    "fs": 8.1301,
@@ -1942,7 +1942,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S07/Repeat07_20240212_150623_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S07/Repeat07_[datetime]_filter.mat",
    "size": 5068898,
    "n_samples": 1668,
    "fs": null,
@@ -1953,7 +1953,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S07/Repeat07_20240212_151106_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S07/Repeat07_[datetime]_filter.mat",
    "size": 5092799,
    "n_samples": 1668,
    "fs": null,
@@ -1964,7 +1964,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S07/Repeat07_20240212_151106.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S07/Repeat07_[datetime].csv",
    "size": 6367625,
    "n_samples": 1680,
    "fs": 8.1301,
@@ -1975,7 +1975,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S07/Repeat07_20240212_150623.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S07/Repeat07_[datetime].csv",
    "size": 6441802,
    "n_samples": 1661,
    "fs": 8.1301,
@@ -1986,7 +1986,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S07/Repeat07_20240212_145425.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S07/Repeat07_[datetime].csv",
    "size": 6440692,
    "n_samples": 1668,
    "fs": 8.1301,
@@ -1997,7 +1997,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S07/Repeat07_20240212_145425_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S07/Repeat07_[datetime]_filter.mat",
    "size": 5091632,
    "n_samples": 1668,
    "fs": null,
@@ -2008,7 +2008,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S22/Repeat_s22_20241209_154312_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S22/Repeat_s22_[datetime]_filter.mat",
    "size": 5106709,
    "n_samples": 1667,
    "fs": null,
@@ -2019,7 +2019,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S22/Repeat_s22_20241209_154312.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S22/Repeat_s22_[datetime].csv",
    "size": 6524608,
    "n_samples": 1680,
    "fs": 8.1301,
@@ -2030,7 +2030,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S22/Repeat_s22_20241209_154803_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S22/Repeat_s22_[datetime]_filter.mat",
    "size": 5104133,
    "n_samples": 1669,
    "fs": null,
@@ -2041,7 +2041,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S22/Repeat_s22_20241209_155329_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S22/Repeat_s22_[datetime]_filter.mat",
    "size": 5097571,
    "n_samples": 1668,
    "fs": null,
@@ -2052,7 +2052,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S22/Repeat_s22_20241209_154803.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S22/Repeat_s22_[datetime].csv",
    "size": 6403849,
    "n_samples": 1674,
    "fs": 8.1301,
@@ -2063,7 +2063,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S22/Repeat_s22_20241209_155329.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S22/Repeat_s22_[datetime].csv",
    "size": 6343935,
    "n_samples": 1671,
    "fs": 8.1301,
@@ -2074,7 +2074,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S22/Repeat_s22_20241209_153850_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S22/Repeat_s22_[datetime]_filter.mat",
    "size": 5094205,
    "n_samples": 1668,
    "fs": null,
@@ -2085,7 +2085,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S22/Repeat_s22_20241209_153850.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S22/Repeat_s22_[datetime].csv",
    "size": 6363982,
    "n_samples": 1671,
    "fs": 8.1301,
@@ -2096,7 +2096,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S25/Repeat_s25_20250214_113158.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S25/Repeat_s25_[datetime].csv",
    "size": 6420180,
    "n_samples": 1671,
    "fs": 8.1301,
@@ -2107,7 +2107,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S25/Repeat_s25_20250214_112227_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S25/Repeat_s25_[datetime]_filter.mat",
    "size": 5083093,
    "n_samples": 1668,
    "fs": null,
@@ -2118,7 +2118,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S25/Repeat_s25_20250214_112227.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S25/Repeat_s25_[datetime].csv",
    "size": 6470398,
    "n_samples": 1675,
    "fs": 8.1301,
@@ -2129,7 +2129,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S25/Repeat_s25_20250214_112700_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S25/Repeat_s25_[datetime]_filter.mat",
    "size": 5085369,
    "n_samples": 1669,
    "fs": null,
@@ -2140,7 +2140,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S25/Repeat_s25_20250214_113158_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S25/Repeat_s25_[datetime]_filter.mat",
    "size": 5083693,
    "n_samples": 1667,
    "fs": null,
@@ -2151,7 +2151,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S25/Repeat_s25_20250214_112700.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S25/Repeat_s25_[datetime].csv",
    "size": 6442868,
    "n_samples": 1675,
    "fs": 8.1301,
@@ -2162,7 +2162,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S25/Repeat_s25_20250214_111421_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S25/Repeat_s25_[datetime]_filter.mat",
    "size": 5092619,
    "n_samples": 1668,
    "fs": null,
@@ -2173,7 +2173,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S25/Repeat_s25_20250214_111421.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S25/Repeat_s25_[datetime].csv",
    "size": 6443528,
    "n_samples": 1686,
    "fs": 8.1301,
@@ -2184,7 +2184,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S13/Repeat_s13_20240507_123607_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S13/Repeat_s13_[datetime]_filter.mat",
    "size": 5105777,
    "n_samples": 1669,
    "fs": null,
@@ -2195,7 +2195,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S13/Repeat_s13_20240507_125015_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S13/Repeat_s13_[datetime]_filter.mat",
    "size": 5095695,
    "n_samples": 1668,
    "fs": null,
@@ -2206,7 +2206,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S13/Repeat_s13_20240507_124525_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S13/Repeat_s13_[datetime]_filter.mat",
    "size": 5085094,
    "n_samples": 1667,
    "fs": null,
@@ -2217,7 +2217,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S13/Repeat_s13_20240507_124034_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S13/Repeat_s13_[datetime]_filter.mat",
    "size": 5110787,
    "n_samples": 1668,
    "fs": null,
@@ -2228,7 +2228,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S13/Repeat_s13_20240507_125015.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S13/Repeat_s13_[datetime].csv",
    "size": 6225738,
    "n_samples": 1665,
    "fs": 8.1301,
@@ -2239,7 +2239,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S13/Repeat_s13_20240507_124525.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S13/Repeat_s13_[datetime].csv",
    "size": 6350705,
    "n_samples": 1669,
    "fs": 8.1301,
@@ -2250,7 +2250,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S13/Repeat_s13_20240507_124034.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S13/Repeat_s13_[datetime].csv",
    "size": 6219416,
    "n_samples": 1662,
    "fs": 8.1301,
@@ -2261,7 +2261,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S13/Repeat_s13_20240507_123607.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S13/Repeat_s13_[datetime].csv",
    "size": 6334418,
    "n_samples": 1658,
    "fs": 8.1301,
@@ -2272,7 +2272,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S14/Repeat_s14_20240522_123949_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S14/Repeat_s14_[datetime]_filter.mat",
    "size": 5082852,
    "n_samples": 1668,
    "fs": null,
@@ -2283,7 +2283,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S14/Repeat_s14_20240522_123411.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S14/Repeat_s14_[datetime].csv",
    "size": 6392266,
    "n_samples": 1669,
    "fs": 8.1301,
@@ -2294,7 +2294,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S14/Repeat_s14_20240522_124419.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S14/Repeat_s14_[datetime].csv",
    "size": 6339351,
    "n_samples": 1663,
    "fs": 8.1301,
@@ -2305,7 +2305,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S14/Repeat_s14_20240522_123411_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S14/Repeat_s14_[datetime]_filter.mat",
    "size": 5073086,
    "n_samples": 1667,
    "fs": null,
@@ -2316,7 +2316,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S14/Repeat_s14_20240522_124419_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S14/Repeat_s14_[datetime]_filter.mat",
    "size": 5091219,
    "n_samples": 1668,
    "fs": null,
@@ -2327,7 +2327,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S14/Repeat_s14_20240522_124906.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S14/Repeat_s14_[datetime].csv",
    "size": 6329701,
    "n_samples": 1663,
    "fs": 8.1301,
@@ -2338,7 +2338,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S14/Repeat_s14_20240522_123949.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S14/Repeat_s14_[datetime].csv",
    "size": 6418970,
    "n_samples": 1663,
    "fs": 8.1301,
@@ -2349,7 +2349,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S14/Repeat_s14_20240522_124906_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S14/Repeat_s14_[datetime]_filter.mat",
    "size": 5089968,
    "n_samples": 1668,
    "fs": null,
@@ -2360,7 +2360,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S15/Repeat_S15_20240610_135242.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S15/Repeat_S15_[datetime].csv",
    "size": 6334168,
    "n_samples": 1671,
    "fs": 8.1301,
@@ -2371,7 +2371,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S15/Repeat_S15_20240610_134243_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S15/Repeat_S15_[datetime]_filter.mat",
    "size": 5069270,
    "n_samples": 1667,
    "fs": null,
@@ -2382,7 +2382,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S15/Repeat_S15_20240610_133742.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S15/Repeat_S15_[datetime].csv",
    "size": 6350107,
    "n_samples": 1667,
    "fs": 8.1301,
@@ -2393,7 +2393,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S15/Repeat_S15_20240610_133742_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S15/Repeat_S15_[datetime]_filter.mat",
    "size": 5061080,
    "n_samples": 1667,
    "fs": null,
@@ -2404,7 +2404,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S15/Repeat_S15_20240610_134753_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S15/Repeat_S15_[datetime]_filter.mat",
    "size": 5058763,
    "n_samples": 1669,
    "fs": null,
@@ -2415,7 +2415,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S15/Repeat_S15_20240610_135242_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S15/Repeat_S15_[datetime]_filter.mat",
    "size": 5080951,
    "n_samples": 1669,
    "fs": null,
@@ -2426,7 +2426,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S15/Repeat_S15_20240610_134243.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S15/Repeat_S15_[datetime].csv",
    "size": 6306583,
    "n_samples": 1664,
    "fs": 8.1301,
@@ -2437,7 +2437,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S15/Repeat_S15_20240610_134753.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S15/Repeat_S15_[datetime].csv",
    "size": 6449706,
    "n_samples": 1668,
    "fs": 8.1301,
@@ -2448,7 +2448,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S12/Repeat_s12_20240403_162216_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S12/Repeat_s12_[datetime]_filter.mat",
    "size": 5052419,
    "n_samples": 1667,
    "fs": null,
@@ -2459,7 +2459,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S12/Repeat_s12_20240403_162216.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S12/Repeat_s12_[datetime].csv",
    "size": 6330547,
    "n_samples": 1659,
    "fs": 8.1301,
@@ -2470,7 +2470,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S12/Repeat_s12_20240403_160908.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S12/Repeat_s12_[datetime].csv",
    "size": 6500503,
    "n_samples": 1668,
    "fs": 8.1301,
@@ -2481,7 +2481,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S12/Repeat_s12_20240403_161812.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S12/Repeat_s12_[datetime].csv",
    "size": 6387996,
    "n_samples": 1646,
    "fs": 8.1301,
@@ -2492,7 +2492,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S12/Repeat_s12_20240403_161409.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S12/Repeat_s12_[datetime].csv",
    "size": 6444138,
    "n_samples": 1680,
    "fs": 8.1301,
@@ -2503,7 +2503,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S12/Repeat_s12_20240403_161409_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S12/Repeat_s12_[datetime]_filter.mat",
    "size": 5072571,
    "n_samples": 1668,
    "fs": null,
@@ -2514,7 +2514,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S12/Repeat_s12_20240403_160908_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S12/Repeat_s12_[datetime]_filter.mat",
    "size": 5069656,
    "n_samples": 1667,
    "fs": null,
@@ -2525,7 +2525,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S12/Repeat_s12_20240403_161812_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S12/Repeat_s12_[datetime]_filter.mat",
    "size": 5057896,
    "n_samples": 1666,
    "fs": null,
@@ -2536,7 +2536,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S24/Repeat_S24_20250204_132700.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S24/Repeat_S24_[datetime].csv",
    "size": 6330254,
    "n_samples": 1662,
    "fs": 8.1301,
@@ -2547,7 +2547,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S24/Repeat_S24_20250204_133152.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S24/Repeat_S24_[datetime].csv",
    "size": 6362854,
    "n_samples": 1659,
    "fs": 8.1301,
@@ -2558,7 +2558,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S24/Repeat_S24_20250204_133152_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S24/Repeat_S24_[datetime]_filter.mat",
    "size": 5098430,
    "n_samples": 1668,
    "fs": null,
@@ -2569,7 +2569,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S24/Repeat_S24_20250204_133630_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S24/Repeat_S24_[datetime]_filter.mat",
    "size": 5102716,
    "n_samples": 1667,
    "fs": null,
@@ -2580,7 +2580,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S24/Repeat_S24_20250204_133630.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S24/Repeat_S24_[datetime].csv",
    "size": 6319324,
    "n_samples": 1666,
    "fs": 8.1301,
@@ -2591,7 +2591,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S24/Repeat_S24_20250204_134108_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S24/Repeat_S24_[datetime]_filter.mat",
    "size": 5113287,
    "n_samples": 1668,
    "fs": null,
@@ -2602,7 +2602,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S24/Repeat_S24_20250204_132700_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S24/Repeat_S24_[datetime]_filter.mat",
    "size": 5112528,
    "n_samples": 1667,
    "fs": null,
@@ -2613,7 +2613,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S24/Repeat_S24_20250204_134108.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S24/Repeat_S24_[datetime].csv",
    "size": 6329731,
    "n_samples": 1661,
    "fs": 8.1301,
@@ -2624,7 +2624,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S23/Repeat_S23_20250115_150638.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S23/Repeat_S23_[datetime].csv",
    "size": 6344373,
    "n_samples": 1676,
    "fs": 8.1301,
@@ -2635,7 +2635,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S23/Repeat_S23_20250115_151132.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S23/Repeat_S23_[datetime].csv",
    "size": 6450873,
    "n_samples": 1669,
    "fs": 8.1301,
@@ -2646,7 +2646,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S23/Repeat_S23_20250115_145521.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S23/Repeat_S23_[datetime].csv",
    "size": 6323512,
    "n_samples": 1672,
    "fs": 8.1301,
@@ -2657,7 +2657,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S23/Repeat_S23_20250115_151132_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S23/Repeat_S23_[datetime]_filter.mat",
    "size": 5106331,
    "n_samples": 1668,
    "fs": null,
@@ -2668,7 +2668,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S23/Repeat_S23_20250115_150152_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S23/Repeat_S23_[datetime]_filter.mat",
    "size": 5086970,
    "n_samples": 1667,
    "fs": null,
@@ -2679,7 +2679,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S23/Repeat_S23_20250115_145521_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S23/Repeat_S23_[datetime]_filter.mat",
    "size": 5073667,
    "n_samples": 1668,
    "fs": null,
@@ -2690,7 +2690,7 @@
   },
   {
    "format": "generic:csv",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S23/Repeat_S23_20250115_150152.csv",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S23/Repeat_S23_[datetime].csv",
    "size": 6385016,
    "n_samples": 1660,
    "fs": 8.1301,
@@ -2701,7 +2701,7 @@
   },
   {
    "format": "generic:mat",
-   "path": "Repeat_fnirs.zip!Repeat_fnirs/S23/Repeat_S23_20250115_150638_filter.mat",
+   "path": "Repeat_fnirs.zip!Repeat_fnirs/S23/Repeat_S23_[datetime]_filter.mat",
    "size": 5080269,
    "n_samples": 1667,
    "fs": null,

@@ -8,7 +8,11 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Trial type derived from the source trigger code",
+    "Levels": {
+      "recording_start": "First sample of the recording (source trigger code 2)",
+      "repeated_word": "Trial from a repeated block (source trigger code 1088; meaning derived from counts per run and the design in the paper)"
+    }
   },
   "value": {
     "Description": "Stimulus amplitude / marker value as stored in the source file"
