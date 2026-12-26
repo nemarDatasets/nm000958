@@ -118,5 +118,6 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "54efd40ab1ed3c0f50ac6591ad513ec293d0a0eb6477b8c6ada057936ac7df09"
+  "source_hash": "54efd40ab1ed3c0f50ac6591ad513ec293d0a0eb6477b8c6ada057936ac7df09",
+  "name": "HHH: Functional near-infrared spectroscopy (fNIRS) dataset (Ren et al., 2026)"
 }
