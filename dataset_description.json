@@ -1,5 +1,5 @@
 {
-  "Name": "HHH",
+  "Name": "HHH: Functional near-infrared spectroscopy (fNIRS) dataset (Ren et al., 2026)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
