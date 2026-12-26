@@ -1,3 +1,8 @@
+1.0.17	2026-12-26
+  - Rebuild the fNIRS file list from the original archive and classify extra runs by trigger counts without storing source participant paths.
+  - Document acquisition and optode limitations in code/study and clarify the units and archive access in the README.
+  - Regenerated NeuralReport for all 123 recordings.
+
 1.0.16	2026-12-26
   - Aligned the catalog author list with the study byline and documented the file layout, rounded rate and channel counts.
 

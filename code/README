@@ -1,12 +1,9 @@
-# code/ of this NEMAR copy
+# Reproducing the fNIRS conversion
 
-The original source files are not in this dataset, so conversion/run.sh needs a separately obtained copy of the release (https://osf.io/gkr7h). Acquisition timestamps in source file names were replaced by [datetime], and local paths by /path/to/workspace; restore both to re-run the conversion.
+Use Python 3.12 with conversion/requirements.txt. Obtain Repeat_fnirs.zip through the paper as described in the dataset README. Keep that archive, intermediate files and output outside this repository.
 
-- conversion/scripts/: the fnirs_bids converter based on commit 90428e4cf8 (the commit that wrote this tree; GeneratedBy in dataset_description.json), with redacted paths and timestamps and the updated dataset config (conversion/scripts/fnirs_bids/configs/osf_gkr7h.json when one was used).
-- conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
-- conversion/run.sh: re-runs the conversion from a local copy of the release into a new directory (python + requirements.txt).
-- pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
-- review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
-- qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv); see qc/README.
-- processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.
-- summary.json: conversion summary written by the converter.
+From the dataset root run `bash code/conversion/run.sh SOURCE_DIRECTORY OUTPUT_DIRECTORY PRIVATE_WORK_DIRECTORY`. The first directory must contain the original ZIP. Use empty output and work directories. The work directory may contain sensitive filenames.
+
+The script checks the archive against conversion/inputs/archive_summary.json, reads marker counts to distinguish standard runs from extra exports and builds the file list in memory. The converter is based on revision 90428e4cf8. Its output precedes subsequent metadata edits, privacy checks and quality reporting. See CHANGES for that history.
+
+The study directory documents acquisition and localization. The qc and review directories contain earlier quality checks. The processing directory provides an example analysis. Historical pipeline scripts are included for provenance and are not required for conversion.

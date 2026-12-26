@@ -1,0 +1,82 @@
+{
+  "article": "https://doi.org/10.1117/1.NPh.13.4.045001",
+  "methods": {
+    "device.make": {
+      "value": "Shimadzu",
+      "quote": "We recorded fNIRS signals using a continuous-wave LABNIRS system (Shimadzu Corporation, Kyoto, Japan)",
+      "location": "Methods > fNIRS Acquisition"
+    },
+    "device.model": {
+      "value": "LABNIRS",
+      "quote": "We recorded fNIRS signals using a continuous-wave LABNIRS system (Shimadzu Corporation, Kyoto, Japan)",
+      "location": "Methods > fNIRS Acquisition"
+    },
+    "device.wavelengths_nm": {
+      "value": [
+        780,
+        805,
+        830
+      ],
+      "quote": "The fNIRS system employed three wavelengths (780, 805, and 830 nm)",
+      "location": "Methods > fNIRS Acquisition"
+    },
+    "device.sampling_rate_hz": {
+      "value": 8.13,
+      "quote": "with a sampling rate of 8.13 Hz (123 ms per sample)",
+      "location": "Methods > fNIRS Acquisition"
+    },
+    "device.short_separation": {
+      "value": "no",
+      "quote": "Third, because short-separation channels were not available, superficial scalp blood flow could not be directly measured or regressed out.",
+      "location": "Discussion > Limitations and Future Directions"
+    },
+    "placement.n_channels": {
+      "value": 134,
+      "quote": "consisting of 40 emitter–detector pairs arranged in a matrix configuration yielding 134 measurement channels",
+      "location": "Methods > fNIRS Acquisition"
+    },
+    "placement.holder": {
+      "value": "cap",
+      "quote": "Data acquisition and cap placement followed established protocols.",
+      "location": "Methods > fNIRS Acquisition"
+    },
+    "placement.anchors_10_20": {
+      "value": [
+        "Cz",
+        "nasion",
+        "inion"
+      ],
+      "quote": "The anterior midline optode was positioned 1 cm above the nasion, the posterior midline optode aligned with the inion, and the Cz optode positioned at the anatomical Cz",
+      "location": "Methods > fNIRS Acquisition"
+    },
+    "placement.regions": {
+      "value": [
+        "left inferior frontal gyrus",
+        "left superior temporal gyrus",
+        "left ventral occipitotemporal cortex"
+      ],
+      "quote": "left inferior frontal gyrus (IFG), left superior temporal gyrus (STG), and left ventral occipitotemporal cortex (vOT)",
+      "location": "Methods > Machine Learning Analysis > ROI selection"
+    },
+    "placement.digitized": {
+      "value": "yes",
+      "quote": "After data collection, optode positions were digitized with a Structure Sensor 3D scanner",
+      "location": "Methods > fNIRS Preprocessing and Statistical Analysis"
+    },
+    "placement.digitizer": {
+      "value": "Structure Sensor 3D scanner (Structure.io); NIRS-SPM registration to MNI",
+      "quote": "we recorded three-dimensional coordinates of all optodes and electrodes using a Structure Sensor 3D scanner (Structure.io, Boulder, Colorado, United States)",
+      "location": "Methods > Optode and Electrode Localization"
+    },
+    "participants.n": {
+      "value": 30,
+      "quote": "Thirty adults participated in this study.",
+      "location": "Methods > Participants"
+    },
+    "participants.population": {
+      "value": "adults",
+      "quote": "Thirty adults participated in this study.",
+      "location": "Methods > Participants"
+    }
+  }
+}

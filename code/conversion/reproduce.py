@@ -1,4 +1,4 @@
-"""Run fnirs_bids.convert with the bundled census inputs and sourcedata/ as the release root (enrich lane)."""
+"""Run fnirs_bids.convert on an external copy of the pinned archive (enrich lane)."""
 import argparse, json, os, sys
 ap = argparse.ArgumentParser()
 for k in ('--id', '--source', '--inputs', '--out', '--work', '--config', '--commit'):
@@ -19,7 +19,11 @@ def reroot(x):
         return {k: reroot(v) for k, v in x.items()}
     return x
 plan = reroot(plan); row = reroot(row)
-meas = reroot(json.load(open(os.path.join(a.inputs, 'census_measure.json'))))
+from pathlib import Path
+from archive import inventory
+summary = json.loads((Path(a.inputs) / 'archive_summary.json').read_text())
+pattern = json.loads(Path(a.config).read_text())['include_regex']
+meas = inventory(Path(src) / summary['archive'], summary, pattern)
 C.load_plan = lambda pid: plan
 C.load_row = lambda cid: row
 C.load_measure = lambda cid: meas

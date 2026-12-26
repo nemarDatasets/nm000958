@@ -1694,9 +1694,6 @@ def main(argv=None):
     with open(tf, 'w', encoding='utf-8') as f:
         f.write('\n'.join(sorted(lab.tokens)) + ('\n' if lab.tokens else ''))
     os.chmod(tf, 0o600)
-    with open(os.path.join(a.work, 'subject_map.tsv'), 'w', encoding='utf-8') as f:
-        f.write('source_code\tbids_label\n' + ''.join(f'{k}\t{v}\n' for k, v in sorted(lab.map.items())))
-    os.chmod(os.path.join(a.work, 'subject_map.tsv'), 0o600)
     print(f"converted ok={n_ok}/{len(planned)} subjects={len(subs)} hours={report['hours']} "
           f"errors={len(report['errors'])} seconds={report['seconds']}")
     if report['rt_all']:

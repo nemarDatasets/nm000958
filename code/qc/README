@@ -7,9 +7,9 @@
 - hbr: FLAG in 123 recordings; declared units channels.tsv {"mM.cm": 16482}, SNIRF {"none": 16482}; median channel SD 0.0271386; magnitudes suggest {"uM": 97, "mM": 26}; declared unit implies median SD 195 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 188 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4)
 - Sampling: sidecar SamplingFrequency {"8.13008": 123}; 0 recordings differ >1% from the SNIRF time vector; time unit {"s": 123}.
 - Events: 4078 events in 123 events.tsv; 0 after the end, 0 before the start; onset units suspect: {}.
-- Declared units are kept as released: a unit is only corrected when the source states it; otherwise "unit as released, not stated".
+- The channel tables use the LABNIRS concentration times path length convention. This numerical check alone cannot establish a different unit.
 
-## Channels (channels.json, recordings.tsv, PNG)
+## Channels (channels.json, recordings.tsv)
 
 - Channels per recording: {"268": 123}; subjects 30; recordings per subject {"4": 27, "5": 3}.
 - Sources used {"134": 123}, detectors used {"134": 123}, S-D pairs {"134": 123}, wavelengths {"780,805,830": 123}.

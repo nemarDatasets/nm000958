@@ -1,0 +1,7 @@
+{
+  "archive": "Repeat_fnirs.zip",
+  "version": 1,
+  "date": "2026-04-06",
+  "sha256": "45d9a2971505e5e87b0bb9e456b80cf34956316064a461ac9a849e64b3fd817c",
+  "runs": {"repeat": 120, "repeatextra": 3}
+}

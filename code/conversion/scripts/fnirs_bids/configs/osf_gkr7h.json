@@ -1,69 +1,79 @@
 {
- "reader": "table",
- "include_regex": "^Repeat_fnirs\\.zip!Repeat_fnirs/S\\d+/[^/]*_\\d{8}_\\d{6}\\.csv$",
- "exclude_regex": "^Repeat_eeg\\.zip|^RTdata\\.mat$|_(origin|other)\\.csv$|_filter\\.mat$|_spm\\.mat$",
- "table": {
-  "kind": "csv",
-  "sep": ",",
-  "skiprows": 1,
-  "header": true,
-  "time_col": "time",
-  "time_scale": 1,
-  "marker_col": "flag",
-  "columns": "^(OxyHb|DeoxyHb|TotalHb)$",
-  "kind_map": {
-   "HbO": "^OxyHb$",
-   "HbR": "^DeoxyHb$",
-   "HbT": "^TotalHb$"
+  "reader": "table",
+  "include_regex": "^Repeat_fnirs\\.zip!Repeat_fnirs/S\\d+/[^/]*_\\d{8}_\\d{6}\\.csv$",
+  "exclude_regex": "^Repeat_eeg\\.zip|^RTdata\\.mat$|_(origin|other)\\.csv$|_filter\\.mat$|_spm\\.mat$",
+  "table": {
+    "kind": "csv",
+    "sep": ",",
+    "skiprows": 1,
+    "header": true,
+    "time_col": "time",
+    "time_scale": 1,
+    "marker_col": "flag",
+    "columns": "^(OxyHb|DeoxyHb|TotalHb)$",
+    "kind_map": {
+      "HbO": "^OxyHb$",
+      "HbR": "^DeoxyHb$",
+      "HbT": "^TotalHb$"
+    }
+  },
+  "subject_regex": "^Repeat_fnirs/S(\\d+)/",
+  "task": "repeat",
+  "trial_type_map": {
+    "2": "recording_start",
+    "1088": "repeated_word",
+    "4160": "novel_word"
+  },
+  "subjects_expected": 30,
+  "subjects_evidence": "The archive has 30 participant folders. Each contains four standard runs and three folders have one additional export each.",
+  "table_note": "Shimadzu LABNIRS Hb export per run: row 1 'CH<k>' labels (CH1..CH134), row 2 'time,flag,mark' then OxyHb/DeoxyHb/TotalHb per channel from the 4th column; time in s (step 0.123 s); column 'flag' holds the triggers, column 'mark' is 0 in every file.",
+  "events_note": "Events come from column 2 ('flag') of the NIRS csv exports (onsets only, durations n/a). Codes: 2 at the first sample of every file (trial_type recording_start); 1088, 24 per task run (trial_type repeated_word); 4160, 6 per task run (trial_type novel_word). The release does not define the codes; the mapping is derived from the counts and the paper's design (2.2 Experimental Design: 'Each run consisted of five blocks: four repeated blocks (R1 to R4) that reappeared across all four runs, and one novel block (N1 to N4) unique to that run', six words per block, i.e. 24 repeated-word and 6 novel-word trials per run). Each mark is one trial (fixation 500 ms, word 2 s, jittered ISI 0.5-1 s); the release does not say whether the mark is at fixation or word onset. Five standard runs contain 23 marks of code 1088. The condition in the extra exports is unconfirmed.",
+  "participants_note": [
+    "Paper (2.1 Participants), scope as stated there: 'Thirty adults participated in this study.' No per-subject demographics are in the release.",
+    "The paper reports reaction times for 26 participants. All 30 contributed fNIRS data."
+  ],
+  "not_converted_note": "Converted: the 123 LABNIRS csv exports of Repeat_fnirs.zip (HbO, HbR, HbT per channel, flag triggers). Not converted: the simultaneous EEG (Repeat_eeg.zip, EEGLAB .set/.fdt, g.USBamp 32 electrodes), behaviour (RTdata.mat), the per-run vendor header .mat files, the *_filter.mat files (filtered derivative of each run), the *_spm.mat files, and the optode/channel position files (*_origin.csv landmarks, *_other.csv channel coordinates; some folders hold position files named for other subjects, so their assignment is not certain). The raw .OMM recordings are not in the release.",
+  "known_gaps": [
+    "OSF lists no project licence. Written permission for this BIDS copy under CC BY 4.0 is described in the root README.",
+    "The project is accessible through the article data availability link. See the README for access and separate permission to redistribute.",
+    "trigger codes are not defined by the release (mapping derived from counts and the paper's design, see Events)",
+    "no source/detector pairs (channel k = k-th triplet); optode positions not converted; EEG and behaviour not converted",
+    "Three participants each have one extra 200-s export (the first file of the folder, before the four task runs) with 120 code-1088 marks and no 4160 marks; the paper does not describe it; converted with task label repeatextra"
+  ],
+  "hbt_separate_block": true,
+  "hbt_separate_block_evidence": "LABNIRS export triplet: max |OxyHb + DeoxyHb - TotalHb| <= 1e-6 in all 123 files (inspection of all 123 exports during conversion); MNE read_raw_snirf reads data1 only, so HbT is kept losslessly in /nirs/data2",
+  "known_issues": [
+    "Trigger codes 1088 / 4160 are mapped to repeated_word / novel_word from their counts per run (24 and 6) and the paper's design; the release does not define them",
+    "Three extra recordings are not described in the paper.",
+    "Many channels hold values pinned or repeated over several samples and magnitudes up to about 17 (saturated or poor-contact channels; median |HbO| per file 0.007-0.086); converted as exported",
+    "HbT is kept in a second SNIRF data block (/nirs/data2); MNE-Python reads HbO/HbR only"
+  ],
+  "license": "CC-BY-4.0",
+  "name": "HHH",
+  "paper_doi": "10.1117/1.NPh.13.4.045001",
+  "paper_title": "Multiscale neural signatures of long-lag repetition learning: a simultaneous fNIRS-EEG study",
+  "sidecar_extra": {
+    "TaskDescription": "Semantic judgment (living / nonliving) on visually presented English words; each run has five blocks of six words, four repeated blocks that recur in all four runs and one novel block unique to the run; fixation 500 ms, word 2 s, jittered ISI 0.5-1 s, 10-15 s between blocks (Ren et al. 2026, 2.2 Experimental Design). fNIRS recorded simultaneously with 32-channel EEG (EEG not converted).",
+    "Manufacturer": "Shimadzu",
+    "ManufacturersModelName": "LABNIRS"
+  },
+  "description": "OSF project osf.io/gkr7h ('HHH'), the data release of Ren et al. 2026 (Neurophotonics). The fNIRS part (Repeat_fnirs.zip) holds for 30 participants the Shimadzu LABNIRS Hb exports of each run (csv), vendor header and filtered .mat files and optode position files; Repeat_eeg.zip holds the simultaneous EEG and RTdata.mat the behaviour. This copy converts the fNIRS csv exports.",
+  "task_descriptions": {
+    "repeatextra": "Additional LABNIRS export with a start marker and 120 markers of code 1088. The paper does not describe this run or establish its condition."
+  },
+  "task_from_conditions": {
+    "repeat": [
+      [
+        2,
+        1088,
+        4160
+      ]
+    ],
+    "repeatextra": [
+      [
+        2,
+        1088
+      ]
+    ]
   }
- },
- "subject_regex": "^Repeat_fnirs/S(\\d+)/",
- "task": "repeat",
- "task_map": {
-  "Repeat_fnirs/S04/Repeat_S04_[datetime]\\.csv$": "repeatextra",
-  "Repeat_fnirs/S05/Repeat_S05_[datetime]\\.csv$": "repeatextra",
-  "Repeat_fnirs/S06/Repeat06_[datetime]\\.csv$": "repeatextra"
- },
- "trial_type_map": {
-  "2": "recording_start",
-  "1088": "repeated_word",
-  "4160": "novel_word"
- },
- "subjects_expected": 30,
- "subjects_evidence": "Repeat_fnirs.zip holds 30 subject folders S01..S30, each with 4 LABNIRS csv exports (S04, S05 and S06: 5); paper (2.1 Participants): 'Thirty adults participated in this study.'",
- "table_note": "Shimadzu LABNIRS Hb export per run: row 1 'CH<k>' labels (CH1..CH134), row 2 'time,flag,mark' then OxyHb/DeoxyHb/TotalHb per channel from the 4th column; time in s (step 0.123 s); column 'flag' holds the triggers, column 'mark' is 0 in every file.",
- "events_note": "Events come from column 2 ('flag') of the NIRS csv exports (onsets only, durations n/a). Codes: 2 at the first sample of every file (trial_type recording_start); 1088, 24 per task run (trial_type repeated_word); 4160, 6 per task run (trial_type novel_word). The release does not define the codes; the mapping is derived from the counts and the paper's design (2.2 Experimental Design: 'Each run consisted of five blocks: four repeated blocks (R1 to R4) that reappeared across all four runs, and one novel block (N1 to N4) unique to that run', six words per block, i.e. 24 repeated-word and 6 novel-word trials per run). Each mark is one trial (fixation 500 ms, word 2 s, jittered ISI 0.5-1 s); the release does not say whether the mark is at fixation or word onset. Five standard runs contain 23 marks of code 1088. The condition in the extra exports is unconfirmed.",
- "participants_note": [
-  "Paper (2.1 Participants), scope as stated there: 'Thirty adults participated in this study.' No per-subject demographics are in the release.",
-  "Paper (3.1): RT data were analysed for 26 participants ('four participants were excluded due to missing triggers: subjects 4, 8, 19, and 27'); the fNIRS exports of these subjects carry the same flag codes as the others and are converted."
- ],
- "not_converted_note": "Converted: the 123 LABNIRS csv exports of Repeat_fnirs.zip (HbO, HbR, HbT per channel, flag triggers). Not converted: the simultaneous EEG (Repeat_eeg.zip, EEGLAB .set/.fdt, g.USBamp 32 electrodes), behaviour (RTdata.mat), the per-run vendor header .mat files, the *_filter.mat files (filtered derivative of each run), the *_spm.mat files, and the optode/channel position files (*_origin.csv landmarks, *_other.csv channel coordinates; folders S15-S22 hold position files named for other subjects, so their assignment is not certain). The raw .OMM recordings are not in the release.",
- "known_gaps": [
-  "OSF lists no project licence. Written permission for this BIDS copy under CC BY 4.0 is described in the root README.",
-  "access: the OSF project is private; the authors share it through the view-only link printed in the article ('Code and Data Availability: All data (raw and processed EEG, fNIRS, behavioral) and analysis code are publicly available on the Open Science Framework at https://osf.io/gkr7h/overview'); that statement is the basis of this copy",
-  "trigger codes are not defined by the release (mapping derived from counts and the paper's design, see Events)",
-  "no source/detector pairs (channel k = k-th triplet); optode positions not converted; EEG and behaviour not converted",
-  "S04, S05 and S06 each have one extra 200-s export (the first file of the folder, before the four task runs) with 120 code-1088 marks and no 4160 marks; the paper does not describe it; converted with task label repeatextra"
- ],
- "hbt_separate_block": true,
- "hbt_separate_block_evidence": "LABNIRS export triplet: max |OxyHb + DeoxyHb - TotalHb| <= 1e-6 in all 123 files (inspection of all 123 exports during conversion); MNE read_raw_snirf reads data1 only, so HbT is kept losslessly in /nirs/data2",
- "known_issues": [
-  "Trigger codes 1088 / 4160 are mapped to repeated_word / novel_word from their counts per run (24 and 6) and the paper's design; the release does not define them",
-  "S04, S05, S06: an extra 200-s recording (task repeatextra) not described in the paper",
-  "Many channels hold values pinned or repeated over several samples and magnitudes up to about 17 (saturated or poor-contact channels; median |HbO| per file 0.007-0.086); converted as exported",
-  "HbT is kept in a second SNIRF data block (/nirs/data2); MNE-Python reads HbO/HbR only"
- ],
- "license": "CC-BY-4.0",
- "name": "HHH",
- "paper_doi": "10.1117/1.NPh.13.4.045001",
- "paper_title": "Multiscale neural signatures of long-lag repetition learning: a simultaneous fNIRS-EEG study",
- "sidecar_extra": {
-  "TaskDescription": "Semantic judgment (living / nonliving) on visually presented English words; each run has five blocks of six words, four repeated blocks that recur in all four runs and one novel block unique to the run; fixation 500 ms, word 2 s, jittered ISI 0.5-1 s, 10-15 s between blocks (Ren et al. 2026, 2.2 Experimental Design). fNIRS recorded simultaneously with 32-channel EEG (EEG not converted).",
-  "Manufacturer": "Shimadzu",
-  "ManufacturersModelName": "LABNIRS"
- },
- "description": "OSF project osf.io/gkr7h ('HHH'), the data release of Ren et al. 2026 (Neurophotonics). The fNIRS part (Repeat_fnirs.zip) holds per subject S01..S30 the Shimadzu LABNIRS Hb exports of each run (csv), vendor header and filtered .mat files and optode position files; Repeat_eeg.zip holds the simultaneous EEG and RTdata.mat the behaviour. This copy converts the fNIRS csv exports.",
- "task_descriptions": {
-  "repeatextra": "Additional LABNIRS export with a start marker and 120 markers of code 1088. The paper does not describe this run or establish its condition."
- }
 }
