@@ -1415,6 +1415,8 @@ def main(argv=None):
             # sidecars
             side = bw.nirs_sidecar(out, p['task'], cfg.get('sidecar_extra'))
             side.update(facts_mod.sidecar(cfg))
+            if p['task'] in cfg.get('task_descriptions', {}):
+                side['TaskDescription'] = cfg['task_descriptions'][p['task']]
             if cfg.get('epochs'):
                 # one released epoch per file (BIDS RecordingType epoched + EpochLength)
                 side['RecordingType'] = 'epoched'

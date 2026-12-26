@@ -1,5 +1,5 @@
 {
-  "TaskName": "repeat",
+  "TaskName": "repeatextra",
   "SamplingFrequency": 8.13008,
   "NIRSChannelCount": 268,
   "NIRSSourceOptodeCount": 134,
@@ -7,7 +7,7 @@
   "RecordingDuration": 200.121,
   "RecordingType": "continuous",
   "MiscChannelCount": 134,
-  "TaskDescription": "Semantic judgment (living / nonliving) on visually presented English words; each run has five blocks of six words, four repeated blocks that recur in all four runs and one novel block unique to the run; fixation 500 ms, word 2 s, jittered ISI 0.5-1 s, 10-15 s between blocks (Ren et al. 2026, 2.2 Experimental Design). fNIRS recorded simultaneously with 32-channel EEG (EEG not converted).",
+  "TaskDescription": "Additional LABNIRS export with a start marker and 120 markers of code 1088. The paper does not describe this run or establish its condition.",
   "Manufacturer": "Shimadzu",
   "ManufacturersModelName": "LABNIRS",
   "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."

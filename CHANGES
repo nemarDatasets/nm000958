@@ -1,3 +1,11 @@
+1.0.15	2026-12-26
+  - Regenerated NeuralReport for all 123 recordings.
+  - Corrected study author names against the published article.
+  - Restored HHH as the registered OSF title and identified Repeat_fnirs.zip v1 by date and checksum.
+  - Documented access through the article, the forwarded permission, the conversion scope and SNIRF metadata.
+  - Distinguished extra exports from standard task runs in the sidecars and clarified trigger interpretation.
+  - Updated the conversion configuration and removed a residual time fragment.
+
 1.0.14	2026-12-26
   - Name: title of the paper added after the registered title "HHH".
   - README: rewritten to describe only the files that are present; removed statements about files no longer in the dataset.

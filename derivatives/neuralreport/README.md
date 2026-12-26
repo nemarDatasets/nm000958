@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `HHH: Multiscale neural signatures of long-lag repetition learning (simultaneous fNIRS–EEG study)`.
+Automated signal quality and feasibility summary for `HHH`.
 
 - **QC Status**: PASSED
 - **Modality**: FNIRS

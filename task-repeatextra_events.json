@@ -11,7 +11,7 @@
     "Description": "Trial type derived from the source trigger code",
     "Levels": {
       "recording_start": "First sample of the recording (source trigger code 2)",
-      "repeated_word": "Trial from a repeated block (source trigger code 1088; meaning derived from counts per run and the design in the paper)"
+      "repeated_word": "Source code 1088. The label follows the convention used in standard runs. Its meaning in these extra exports is unconfirmed."
     }
   },
   "value": {
