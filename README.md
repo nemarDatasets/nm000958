@@ -1,4 +1,4 @@
-# HHH
+# HHH: Functional near-infrared spectroscopy (fNIRS) dataset (Ren et al., 2026)
 
 This derivative dataset contains 123 fNIRS recordings from 30 adults in a study of long-lag repetition learning. It includes haemoglobin concentration changes and trigger events. It excludes the simultaneous EEG, behavioural data and original archives.
 
