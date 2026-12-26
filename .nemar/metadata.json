@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "HHH",
-  "description": "A derivative fNIRS dataset of 123 recordings from 30 adults performing a living/nonliving judgment task on visually presented English words in a long-lag repetition learning paradigm. It contains HbO and HbR concentration changes, with HbT stored as miscellaneous channels, along with trigger events, converted to BIDS-NIRS (SNIRF) from Shimadzu LABNIRS exports. The simultaneous EEG, behavioural data and original archives are not included.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu LABNIRS system (40 emitter-detector pairs, 134 channels, wavelengths 780, 805 and 830 nm) at about 8.13 Hz. Participants judged whether words were living or nonliving across four runs, each with five blocks of six words (repeated and novel blocks). Concentration-change exports were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
+  "description": "This derivative dataset contains 123 fNIRS recordings from 30 adults performing a living/nonliving judgment task on visually presented English words, designed to study long-lag repetition learning. It provides oxygenated and deoxygenated haemoglobin concentration changes in SNIRF format with trigger-derived event tables, and excludes the simultaneous EEG and behavioural data. Quality reports and optode placement statements from the source paper are included as derivatives.",
+  "methods_description": "Data were recorded with a Shimadzu LABNIRS continuous-wave system (40 emitter-detector pairs, 134 measurement channels, wavelengths 780, 805 and 830 nm) at about 8.13 Hz. Participants judged words as living or nonliving across four runs, each with five blocks of six words (four repeated blocks and one novel block). Raw optical density was converted to HbO and HbR concentration changes using the modified Beer-Lambert law, and the LABNIRS exports were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -55,15 +55,16 @@
       "term": "repetition learning"
     },
     {
+      "term": "hemoglobin"
+    },
+    {
+      "term": "word processing"
+    },
+    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "hemoglobin concentration"
-    },
-    {
-      "term": "word judgment task"
     },
     {
       "term": "SNIRF"
@@ -115,5 +116,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "9f20b7efd30c0c88bc3414cd7ab878305ca115a835d743cf2b37a0110ef8b0d9"
+  "source_hash": "e0be9bb48b9b69afed3e824e5a5b112b957a5e15a84a9226e3e4133fc212ff59"
 }
