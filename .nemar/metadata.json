@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
-  "title": "HHH: Multiscale neural signatures of long-lag repetition learning (simultaneous fNIRS–EEG study)",
-  "description": "Simultaneous fNIRS-EEG study of long-lag repetition learning in 30 adults who made living/nonliving judgements on repeated and novel written words. This BIDS derivative release contains fNIRS recordings of oxygenated, deoxygenated and total haemoglobin concentration changes from a Shimadzu LABNIRS system, converted from an OSF project to SNIRF. It supports investigation of multiscale neural signatures of repetition learning.",
-  "methods_description": "Participants judged whether visually presented English words were living or nonliving. Each run had five blocks of six words: four repeated blocks recurring across all four runs and one novel block unique to the run. Data were recorded with a continuous-wave Shimadzu LABNIRS system (40 emitter-detector pairs, 134 channels, wavelengths 780, 805 and 830 nm) at 8.13 Hz, and haemoglobin concentration changes were computed with the modified Beer-Lambert law.",
+  "pipeline_stage": "enriched",
+  "title": "HHH",
+  "description": "A derivative fNIRS dataset of 123 recordings from 30 adults performing a long-lag repetition learning task, in which participants judged whether visually presented English words were living or nonliving. It provides haemoglobin concentration changes (HbO, HbR, HbT) recorded with a Shimadzu LABNIRS system, along with trigger events, converted to BIDS-NIRS (SNIRF). The simultaneous EEG, behavioural data and original archives are not included.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu LABNIRS device (40 emitter-detector pairs, 134 measurement channels, wavelengths 780, 805 and 830 nm) at about 8.13 Hz. Participants completed four runs of a word judgement task with repeated and novel word blocks. Concentration changes were computed from optical density using the modified Beer-Lambert law and converted unchanged to SNIRF.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -45,28 +45,38 @@
         }
       ]
     },
-    "Pugh, Kenneth": {}
+    "Pugh, Kenneth": {},
+    "Bajracharya, Aahana": {
+      "orcid": "0000-0002-7361-6020",
+      "affiliations": [
+        {
+          "name": "Yale School of Medicine, Yale Child Study Center, New Haven, Connecticut, United States"
+        }
+      ]
+    },
+    "Rueckl, Jay G.": {},
+    "Pugh, Ken": {}
   },
   "keywords": [
     {
       "term": "fNIRS"
     },
     {
-      "term": "EEG"
-    },
-    {
       "term": "repetition learning"
     },
     {
-      "term": "word reading"
+      "term": "hemoglobin concentration"
     },
     {
-      "term": "hemodynamic response"
+      "term": "word judgement task"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -118,5 +128,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "e7a52811a9a75e51480fc7047a134e92813de065d560e541c2051efd21cea1be"
+  "source_hash": "68169bb1db998b9801d8fdf12930392be0a3765eff84a8acc5ecd5c3a0b6c123"
 }
