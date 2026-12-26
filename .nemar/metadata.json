@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "HHH",
-  "description": "This derivative dataset provides fNIRS recordings from 30 adults performing a living/nonliving word judgement task designed to study long-lag repetition learning. It contains 123 SNIRF recordings of oxygenated and deoxygenated haemoglobin concentration changes with trigger-derived events, converted to BIDS-NIRS from a public OSF archive. The simultaneous EEG and behavioural data are not included.",
-  "methods_description": "Data were recorded with a Shimadzu LABNIRS continuous-wave system (40 emitter-detector pairs, 134 channels, 780/805/830 nm) at about 8.13 Hz. Participants judged whether visually presented English words were living or nonliving across four runs, each with repeated and novel word blocks. Raw optical density was converted to HbO and HbR concentration changes by the modified Beer-Lambert law. LABNIRS text exports were then converted to SNIRF 1.1 without filtering or resampling.",
+  "title": "HHH: Functional near-infrared spectroscopy (fNIRS) dataset (Ren et al., 2026)",
+  "description": "This derivative dataset provides 123 fNIRS recordings from 30 adults performing a visual word judgment task (living vs. nonliving) designed to probe long-lag repetition learning. It contains oxygenated and deoxygenated haemoglobin concentration changes from a Shimadzu LABNIRS system, along with trigger-based event tables, in BIDS-NIRS/SNIRF format. Simultaneous EEG, behavioural data and original archives are not included.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu LABNIRS system (40 emitter-detector pairs, 134 measurement channels, wavelengths 780, 805 and 830 nm) at 8.13 Hz. Participants judged whether visually presented English words were living or nonliving across four runs, each with five blocks of six words (four repeated blocks and one novel block). Optical density was converted to HbO and HbR concentration changes using the modified Beer-Lambert law, and the LABNIRS text exports were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -52,21 +52,21 @@
       "term": "fNIRS"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
       "term": "repetition learning"
     },
     {
-      "term": "word judgment task"
+      "term": "word processing"
     },
     {
       "term": "hemoglobin concentration"
     },
     {
       "term": "SNIRF"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -88,12 +88,15 @@
   ],
   "funding_references": [
     {
+      "funder_name": "National Institutes of Health, NIH R37–R01DC022097"
+    },
+    {
       "funder_name": "National Institutes of Health",
       "award_number": "R37 HD090153"
     },
     {
       "funder_name": "National Institutes of Health",
-      "award_number": "R37–R01DC022097"
+      "award_number": "R37-R01DC022097"
     }
   ],
   "resource_type_general": "Dataset",
@@ -115,5 +118,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "8ac65fd2d84f3f7938b92a32297d4cc5f2758ed24cb4ca005f12f4ff5469e58a"
+  "source_hash": "5d49903283673fce65eaef635d81666d3bc390d39a2cb40d157a76d13a47bfb0"
 }
