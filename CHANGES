@@ -1,3 +1,6 @@
+1.0.16	2026-12-26
+  - Aligned the catalog author list with the study byline and documented the file layout, rounded rate and channel counts.
+
 1.0.15	2026-12-26
   - Regenerated NeuralReport for all 123 recordings.
   - Corrected study author names against the published article.

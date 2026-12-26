@@ -36,6 +36,10 @@ The conversion used all 123 LABNIRS time series CSV files in the fNIRS archive. 
 
 The release contains no demographic data, so `participants.tsv` lists only `participant_id`. The paper analysed reaction times for 26 of the 30 participants because of missing triggers; the fNIRS recordings of all 30 are included.
 
+## File organization and BIDS directory layout
+
+Each `sub-*/nirs/` directory contains the SNIRF recordings, JSON sidecars, channel tables and event tables for one participant. The root contains `participants.tsv`, its data dictionary and the two task event dictionaries. The 268 NIRS channels per recording are the HbO and HbR channels. NeuralReport counts these channels and excludes the 134 miscellaneous HbT channels.
+
 ## Task and events
 
 Participants judged whether visually presented English words were living or nonliving. Each standard `task-repeat` run has five blocks of six words: four repeated blocks that return in all four runs, and one novel block unique to the run. Each trial has a 500 ms fixation, a 2 s word and a jittered interval of 0.5 to 1 s.
@@ -53,7 +57,7 @@ The source does not define its trigger codes. The labels for standard runs were 
 ## Recording
 
 - Device: Shimadzu LABNIRS, continuous wave, 40 emitter-detector pairs, 134 measurement channels, wavelengths 780, 805 and 830 nm (from the paper).
-- Sampling rate: 8.13008 Hz (0.123 s per sample), the same in the source files and here.
+- Sampling rate: 8.13008 Hz (8.13 Hz rounded, 0.123 s per sample), the same in the source files and here.
 - Each recording has 402 channels: 134 of oxygenated haemoglobin (HbO), 134 of deoxygenated haemoglobin (HbR) and 134 of total haemoglobin (HbT). HbT has the BIDS type `MISC`.
 - Units are given as `mM.cm`. The source does not state a unit; this one comes from the manufacturer's documentation.
 
