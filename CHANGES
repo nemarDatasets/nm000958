@@ -1,3 +1,6 @@
+1.0.18	2026-12-26
+  - Updated the historical methods reference to point to code/study.
+
 1.0.17	2026-12-26
   - Rebuild the fNIRS file list from the original archive and classify extra runs by trigger counts without storing source participant paths.
   - Document acquisition and optode limitations in code/study and clarify the units and archive access in the README.
@@ -63,7 +66,7 @@
 
 1.0.2	2026-11-09
   - dataset_description.json: EthicsApprovals added from the paper.
-  - Added a comparison of the dataset with the paper in code/paper_match.
+  - Added a comparison of the dataset with the paper. The methods documentation is now in code/study.
 
 1.0.1	2026-11-06
   - Added conversion, processing and quality-check code in code/.
