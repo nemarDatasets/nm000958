@@ -1,3 +1,7 @@
+1.0.19	2026-12-26
+  - Link directly to the article section that provides OSF access and identify both excluded files.
+  - Document the SNIRF privacy fields and include the paper’s consent statement alongside its approval statement.
+
 1.0.18	2026-12-26
   - Updated the historical methods reference to point to code/study.
 

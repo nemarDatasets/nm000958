@@ -4,9 +4,9 @@ This derivative dataset contains 123 fNIRS recordings from 30 adults in a study 
 
 ## Source
 
-[HHH](https://osf.io/gkr7h) is the registered OSF project title. To access the files, follow the OSF link in **Code and Data Availability** in the [full text of Ren et al. (2026)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13673251/). The project is private when accessed directly. The paper is “Multiscale neural signatures of long-lag repetition learning: a simultaneous fNIRS–EEG study” (https://doi.org/10.1117/1.NPh.13.4.045001). The Authors field credits the study team from that publication.
+[HHH](https://osf.io/gkr7h) is the registered OSF project title. To access the files, follow the OSF link in [Code and Data Availability, Ren et al. (2026)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13673251/#sec35). The project is private when accessed directly. The paper is “Multiscale neural signatures of long-lag repetition learning: a simultaneous fNIRS–EEG study” (https://doi.org/10.1117/1.NPh.13.4.045001). The Authors field credits the study team from that publication.
 
-The article link grants view-only access. On OSF, open Files and select `Repeat_fnirs.zip`. The conversion used `Repeat_fnirs.zip` version 1, dated 2026-04-06 (910,429,676 bytes). Its SHA-256 checksum matches the OSF file record.
+The article link grants view-only access. On OSF, open Files and select `Repeat_fnirs.zip`. The conversion used `Repeat_fnirs.zip` version 1, dated 2026-04-06 (910,429,676 bytes). To verify the download before conversion, compare its SHA-256 checksum with the value below and in `code/conversion/inputs/archive_summary.json`.
 
 `45d9a2971505e5e87b0bb9e456b80cf34956316064a461ac9a849e64b3fd817c`
 
@@ -32,7 +32,11 @@ The paper states: "This study was approved by the Institutional Review Board of 
 - `derivatives/neuralreport/`: an automated signal quality report.
 - `code/` contains conversion and quality-check scripts. See `code/README` for instructions. The converter rebuilds its input list from the archive and identifies extra runs by their trigger counts.
 
-The conversion used all 123 LABNIRS time series CSV files in the fNIRS archive. It excluded 66 position CSV files and 283 MATLAB files, including vendor headers and filtered and SPM derivatives. The separate EEG archive and reaction time file were also excluded. This revision contains no source archives, original exports or participant crosswalk. SNIRF SubjectID contains the numeric BIDS label. MeasurementDate and MeasurementTime are both `unknown`.
+The conversion used all 123 LABNIRS time series CSV files in the fNIRS archive. It excluded 66 position CSV files and 283 MATLAB files, including vendor headers and filtered and SPM derivatives. The other two OSF files, `Repeat_eeg.zip` and `RTdata.mat`, were excluded because this conversion covers fNIRS only.
+
+### Privacy of the converted files
+
+This revision contains no source archives, original exports or participant crosswalk. In all 123 SNIRF files, `SubjectID` matches the numeric part of the BIDS label. Both `MeasurementDate` and `MeasurementTime` are `unknown`. The time vectors and event onsets give elapsed seconds.
 
 The release contains no demographic data, so `participants.tsv` lists only `participant_id`. The paper analysed reaction times for 26 of the 30 participants because of missing triggers; the fNIRS recordings of all 30 are included.
 

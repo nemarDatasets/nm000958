@@ -19,7 +19,7 @@
   "ReferencesAndLinks": [
     "https://osf.io/gkr7h",
     "https://doi.org/10.1117/1.NPh.13.4.045001",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13673251/"
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13673251/#sec35"
   ],
   "GeneratedBy": [
     {
@@ -41,11 +41,11 @@
   ],
   "HowToAcknowledge": "Please cite HHH (https://osf.io/gkr7h) and Ren et al. (2026), https://doi.org/10.1117/1.NPh.13.4.045001. The Authors list credits the study team as listed in the paper.",
   "EthicsApprovals": [
-    "This study was approved by the Institutional Review Board of Yale University."
+    "This study was approved by the Institutional Review Board of Yale University. Written informed consent was obtained from all participants prior to participation."
   ],
   "Funding": [
     "National Institutes of Health, NIH/NICHD R37 HD090153",
     "National Institutes of Health, NIH R37–R01DC022097"
   ],
-  "Version": "1.0.18"
+  "Version": "1.0.19"
 }
