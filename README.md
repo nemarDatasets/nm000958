@@ -79,3 +79,7 @@ The LABNIRS text exports were written to SNIRF 1.1. Signal values were not filte
 ## Channel Quality Note
 
 Following a full scan of all 123 SNIRF recordings, 18 channels exhibiting flat/constant signal (ptp=0) or saturation at the recording ceiling/floor (>=50% of samples) across 9 runs (`sub-04`, `sub-06`, `sub-28`) are marked `status="bad"` with `status_description` in their respective `*_channels.tsv` files.
+
+## Channel QC
+
+Marked 2 flat, partial-flat (>20% 1s windows), or ceiling-saturated (>=50% samples at min/max) channels as `status=bad` in `*_channels.tsv` with `status_description`.
