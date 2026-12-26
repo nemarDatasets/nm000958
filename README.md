@@ -75,3 +75,7 @@ The LABNIRS text exports were written to SNIRF 1.1. Signal values were not filte
 - The exports do not list source-detector pairs. Source and detector numbers here are the channel number (channel k is `S<k>_D<k>`), not real optode identities.
 - Many channels have constant or repeated values, or values up to about 17, which suggests saturated or poorly coupled channels. They are kept as exported, and `status` in the channels files does not flag them.
 - HbT is stored in a second SNIRF data block. MNE-Python reads only HbO and HbR.
+
+## Channel Quality Note
+
+Following a full scan of all 123 SNIRF recordings, 18 channels exhibiting flat/constant signal (ptp=0) or saturation at the recording ceiling/floor (>=50% of samples) across 9 runs (`sub-04`, `sub-06`, `sub-28`) are marked `status="bad"` with `status_description` in their respective `*_channels.tsv` files.
