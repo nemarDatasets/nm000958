@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "HHH: Functional near-infrared spectroscopy (fNIRS) dataset (Ren et al., 2026)",
-  "description": "This derivative dataset provides 123 functional near-infrared spectroscopy (fNIRS) recordings from 30 adults performing a living/nonliving judgement task on visually presented English words, designed to study long-lag repetition learning. It contains HbO and HbR (and HbT) concentration changes from a Shimadzu LABNIRS system, converted to BIDS/SNIRF, together with trigger events and automated channel quality flags. The simultaneous EEG, behavioural data and original archives are not included.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu LABNIRS system (40 emitter-detector pairs, 134 measurement channels, wavelengths 780, 805 and 830 nm) at about 8.13 Hz. Participants judged whether words were living or nonliving across four runs, each with repeated and novel word blocks. Concentration changes were exported from LABNIRS and converted unchanged to SNIRF 1.1.",
+  "title": "HHH: Functional Near-Infrared Spectroscopy During Long-Lag Word Repetition Learning and Living/Nonliving Judgement in Adults",
+  "description": "This derivative dataset provides 123 functional near-infrared spectroscopy (fNIRS) recordings from 30 adults performing a long-lag word repetition learning task with living/nonliving judgements. It contains oxygenated and deoxygenated haemoglobin concentration changes and trigger events, converted to BIDS-NIRS (SNIRF) from the original OSF release. The simultaneous EEG, behavioural data and original archives are not included.",
+  "methods_description": "Data were recorded with a Shimadzu LABNIRS continuous-wave system (40 emitter-detector pairs, 134 measurement channels, wavelengths 780, 805 and 830 nm, sampling rate about 8.13 Hz). Participants judged whether visually presented English words were living or nonliving. Each run had five blocks of six words, four repeated blocks and one novel block. LABNIRS text exports were converted to SNIRF 1.1 without filtering, resampling or rescaling, and channel quality flags were added.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -60,13 +60,13 @@
       "term": "repetition learning"
     },
     {
-      "term": "word recognition"
+      "term": "word repetition"
+    },
+    {
+      "term": "living/nonliving judgement"
     },
     {
       "term": "hemoglobin concentration"
-    },
-    {
-      "term": "BIDS"
     }
   ],
   "related_identifiers": [
@@ -88,12 +88,15 @@
   ],
   "funding_references": [
     {
+      "funder_name": "National Institutes of Health, NIH R37–R01DC022097"
+    },
+    {
       "funder_name": "National Institutes of Health",
       "award_number": "R37 HD090153"
     },
     {
       "funder_name": "National Institutes of Health",
-      "award_number": "R37–R01DC022097"
+      "award_number": "R37-R01DC022097"
     }
   ],
   "resource_type_general": "Dataset",
@@ -116,5 +119,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "45922fa9f504597b61a7dd2a643ad7f07594ce0b166b3a4fca22a8e74f137209"
+  "source_hash": "f2fe994d8d81b1841fe935ee0e25453e4b0235693f5405c4800e62bbec07ad90"
 }
