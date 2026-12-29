@@ -1,3 +1,6 @@
+1.0.20	2026-12-29
+	- Compressed the large conversion load-check report to code/review/loadcheck.json.gz (content unchanged). No recording, event or channel file changed.
+
 1.0.19	2026-12-26
   - Regenerated the light NeuralReport and confirmed that all 123 recordings loaded.
   - Link directly to the article section that provides OSF access and identify both excluded files.
