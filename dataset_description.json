@@ -1,5 +1,5 @@
 {
-  "Name": "HHH: Functional near-infrared spectroscopy (fNIRS) dataset (Ren et al., 2026)",
+  "Name": "HHH: Functional Near-Infrared Spectroscopy During Long-Lag Word Repetition Learning and Living/Nonliving Judgement in Adults",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
@@ -47,5 +47,5 @@
     "National Institutes of Health, NIH/NICHD R37 HD090153",
     "National Institutes of Health, NIH R37–R01DC022097"
   ],
-  "Version": "1.0.21"
+  "Version": "1.0.22"
 }
