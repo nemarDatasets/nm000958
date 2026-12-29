@@ -1,3 +1,7 @@
+1.0.21	2026-12-29
+	- README: replaced the conflicting channel quality notes with one section giving the criteria, affected recordings and counts.
+	- Channel tables: marked 13 HbT channels as bad under the criteria already used for the 20 flagged HbO and HbR channels. No signal value or event changed.
+
 1.0.20	2026-12-29
 	- Compressed the large conversion load-check report to code/review/loadcheck.json.gz (content unchanged). No recording, event or channel file changed.
 

@@ -340,7 +340,7 @@ S70_D70 hbt	MISC	S70	D70	n/a	mM.cm	good	n/a
 S71_D71 hbt	MISC	S71	D71	n/a	mM.cm	good	n/a
 S72_D72 hbt	MISC	S72	D72	n/a	mM.cm	good	n/a
 S73_D73 hbt	MISC	S73	D73	n/a	mM.cm	good	n/a
-S74_D74 hbt	MISC	S74	D74	n/a	mM.cm	good	n/a
+S74_D74 hbt	MISC	S74	D74	n/a	mM.cm	bad	partial-flat >20% 1s windows
 S75_D75 hbt	MISC	S75	D75	n/a	mM.cm	good	n/a
 S76_D76 hbt	MISC	S76	D76	n/a	mM.cm	good	n/a
 S77_D77 hbt	MISC	S77	D77	n/a	mM.cm	good	n/a

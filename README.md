@@ -73,13 +73,25 @@ The LABNIRS text exports were written to SNIRF 1.1. Signal values were not filte
 
 - The recordings carry no optode positions: coordinates are `n/a` in the optodes files and NaN in the SNIRF files.
 - The exports do not list source-detector pairs. Source and detector numbers here are the channel number (channel k is `S<k>_D<k>`), not real optode identities.
-- Many channels have constant or repeated values, or values up to about 17, which suggests saturated or poorly coupled channels. They are kept as exported, and `status` in the channels files does not flag them.
+- Many channels have constant or repeated values, or values up to about 17.6, which suggests saturated or poorly coupled channels. All values are kept as exported. Only channels that meet a criterion under "Channel quality flags" have `status` set to `bad`. A channel marked `good` can still contain some clipped or repeated values.
 - HbT is stored in a second SNIRF data block. MNE-Python reads only HbO and HbR.
 
-## Channel Quality Note
+## Channel quality flags
 
-Following a full scan of all 123 SNIRF recordings, 18 channels exhibiting flat/constant signal (ptp=0) or saturation at the recording ceiling/floor (>=50% of samples) across 9 runs (`sub-04`, `sub-06`, `sub-28`) are marked `status="bad"` with `status_description` in their respective `*_channels.tsv` files.
+All 402 channels in each of the 123 recordings were checked. A channel has `status` set to `bad` in its `*_channels.tsv` file, with the reason in `status_description`, if it meets at least one criterion:
 
-## Channel QC
+- its signal is constant for the whole recording;
+- at least 50% of its samples equal its own maximum or its own minimum;
+- more than 20% of its 1 s windows are constant.
 
-Marked 2 flat, partial-flat (>20% 1s windows), or ceiling-saturated (>=50% samples at min/max) channels as `status=bad` in `*_channels.tsv` with `status_description`.
+In total, 33 channel rows in 13 recordings are marked `bad`: 10 HbO, 10 HbR and 13 HbT. All other rows are marked `good`.
+
+| Recordings | Channels marked `bad` | Rows | Reason |
+|---|---|---|---|
+| `sub-04` `task-repeat` runs 1, 2 and 4, and `task-repeatextra` | `S74_D74` HbO, HbR, HbT | 12 | at maximum or minimum |
+| `sub-04` `task-repeat` run 3 | `S74_D74` HbO, HbR, HbT | 3 | constant windows |
+| `sub-06` `task-repeatextra` | `S130_D130` HbO, HbR, HbT | 3 | at maximum or minimum |
+| `sub-28` `task-repeat` runs 1 to 4 | `S75_D75` HbO, HbR, HbT | 12 | constant signal |
+| `sub-03` `task-repeat` run 3; `sub-06` `task-repeat` runs 2 and 3 | `S3_D3` HbT only | 3 | at maximum or minimum |
+
+NeuralReport reads only HbO and HbR, so its bad channel fraction (0.0006) covers 20 of 32,964 channel rows.

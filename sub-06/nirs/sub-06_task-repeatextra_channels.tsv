@@ -396,7 +396,7 @@ S126_D126 hbt	MISC	S126	D126	n/a	mM.cm	good
 S127_D127 hbt	MISC	S127	D127	n/a	mM.cm	good	
 S128_D128 hbt	MISC	S128	D128	n/a	mM.cm	good	
 S129_D129 hbt	MISC	S129	D129	n/a	mM.cm	good	
-S130_D130 hbt	MISC	S130	D130	n/a	mM.cm	good	
+S130_D130 hbt	MISC	S130	D130	n/a	mM.cm	bad	saturated at recording ceiling/floor (>=50% of samples)
 S131_D131 hbt	MISC	S131	D131	n/a	mM.cm	good	
 S132_D132 hbt	MISC	S132	D132	n/a	mM.cm	good	
 S133_D133 hbt	MISC	S133	D133	n/a	mM.cm	good	
