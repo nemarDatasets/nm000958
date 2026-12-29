@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "HHH: Functional near-infrared spectroscopy (fNIRS) dataset (Ren et al., 2026)",
-  "description": "A derivative BIDS dataset of 123 functional near-infrared spectroscopy (fNIRS) recordings from 30 adults performing a word-judgment task designed to study long-lag repetition learning. Participants judged whether visually presented English words were living or nonliving across four runs containing repeated and novel word blocks. The release provides oxygenated, deoxygenated and total haemoglobin concentration changes with trigger events, converted to SNIRF. The simultaneous EEG and behavioural data are not included.",
-  "methods_description": "Data were recorded with a Shimadzu LABNIRS continuous-wave system (40 emitter-detector pairs, 134 measurement channels, wavelengths 780, 805 and 830 nm) at about 8.13 Hz. Raw optical density was converted to HbO and HbR concentration changes with the modified Beer-Lambert law. The LABNIRS exports were converted to SNIRF 1.1 without filtering, resampling or rescaling. Each run had five blocks of six words, with a 500 ms fixation, a 2 s word and a jittered 0.5-1 s interval.",
+  "description": "A derivative BIDS dataset of 123 fNIRS recordings from 30 adults performing a long-lag repetition learning task, in which participants judged whether visually presented English words were living or nonliving. It contains oxy- and deoxyhaemoglobin concentration changes (plus total haemoglobin) and trigger events, recorded with a Shimadzu LABNIRS continuous-wave system and converted to SNIRF. The simultaneous EEG, behavioural data and original archives are not included.",
+  "methods_description": "fNIRS was recorded with a Shimadzu LABNIRS continuous-wave system (40 emitter-detector pairs, 134 measurement channels, wavelengths 780, 805 and 830 nm) at about 8.13 Hz. Participants viewed words in blocks of repeated and novel items across four runs. Haemoglobin concentration changes were computed with the modified Beer-Lambert law. LABNIRS text exports were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -63,7 +63,7 @@
       "term": "hemoglobin concentration"
     },
     {
-      "term": "word judgment task"
+      "term": "word reading"
     },
     {
       "term": "SNIRF"
@@ -108,6 +108,7 @@
     "1.52 GB (248 files)"
   ],
   "formats": [
+    ".gz",
     ".html",
     ".json",
     ".md",
@@ -118,6 +119,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "54efd40ab1ed3c0f50ac6591ad513ec293d0a0eb6477b8c6ada057936ac7df09",
-  "name": "HHH: Functional near-infrared spectroscopy (fNIRS) dataset (Ren et al., 2026)"
+  "source_hash": "2122674fd1ff327810d1564315a7c233df30e59ab64c2eb08eb2ee3e7e98b5f3"
 }
