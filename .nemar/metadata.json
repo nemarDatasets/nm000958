@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "HHH: Functional Near-Infrared Spectroscopy During Long-Lag Word Repetition Learning and Living/Nonliving Judgement in Adults",
-  "description": "This derivative dataset provides 123 functional near-infrared spectroscopy (fNIRS) recordings from 30 adults performing a long-lag word repetition learning task with living/nonliving judgements. It contains oxygenated and deoxygenated haemoglobin concentration changes and trigger events, converted to BIDS-NIRS (SNIRF) from the original OSF release. The simultaneous EEG, behavioural data and original archives are not included.",
-  "methods_description": "Data were recorded with a Shimadzu LABNIRS continuous-wave system (40 emitter-detector pairs, 134 measurement channels, wavelengths 780, 805 and 830 nm, sampling rate about 8.13 Hz). Participants judged whether visually presented English words were living or nonliving. Each run had five blocks of six words, four repeated blocks and one novel block. LABNIRS text exports were converted to SNIRF 1.1 without filtering, resampling or rescaling, and channel quality flags were added.",
+  "description": "This derivative dataset provides 123 functional near-infrared spectroscopy (fNIRS) recordings from 30 adults performing a long-lag word repetition learning task, in which participants judged whether visually presented English words were living or nonliving. Recordings were made with a Shimadzu LABNIRS continuous-wave system and converted to SNIRF/BIDS. They include oxygenated, deoxygenated and total haemoglobin concentration changes, trigger events and channel quality flags. The simultaneous EEG and behavioural data are excluded.",
+  "methods_description": "Data were acquired with a Shimadzu LABNIRS continuous-wave system (40 emitter-detector pairs, 134 measurement channels, wavelengths 780, 805 and 830 nm) at about 8.13 Hz. Each participant completed four runs of five word blocks: four repeated blocks and one novel block per run. Haemoglobin concentration changes were computed with the modified Beer-Lambert law and exported as released. Signals were not filtered or resampled when converted to SNIRF 1.1.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -67,6 +67,9 @@
     },
     {
       "term": "hemoglobin concentration"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -105,7 +108,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.52 GB (249 files)"
+    "776 MB (125 files)"
   ],
   "formats": [
     ".gz",
@@ -119,5 +122,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "f2fe994d8d81b1841fe935ee0e25453e4b0235693f5405c4800e62bbec07ad90"
+  "source_hash": "742e69ed71d93cb2ccaa81b83d182a3476a1804f14e700f02c18b7bb29faa03a"
 }
