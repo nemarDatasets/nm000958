@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000958-blue)](https://doi.org/10.82901/nemar.nm000958)
+
 # HHH: Functional Near-Infrared Spectroscopy During Long-Lag Word Repetition Learning and Living/Nonliving Judgement in Adults
 
 This derivative dataset contains 123 fNIRS recordings from 30 adults in a study of long-lag repetition learning. It includes haemoglobin concentration changes and trigger events. It excludes the simultaneous EEG, behavioural data and original archives.
